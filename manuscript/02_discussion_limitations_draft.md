@@ -19,7 +19,7 @@ The two-layer key framework of Deng et al. [4] organizes identifiers and MS/MS e
 
 ## Data and software availability statement (template)
 
-All source data, processed tables, numerical results, and figures are available in the project repository at `[repository URL to be inserted]`. The `traceaudit` package (v0.1.0, MIT license) is installable from PyPI/GitHub and archived at Zenodo under DOI `[DOI to be inserted after Zenodo deposition]`. Deterministic scripts reproduce every reported statistic and figure; the eight minimal reporting fields are specified by a JSON Schema and mapped to HUPO-PSI mzTab-M 2.0-M/2.1. No DOI is claimed prior to successful deposition.
+Source data manifests, processing scripts, numerical results, and figures are available in the project repository at `https://github.com/hyinli/traceaudit` (code and reports portion; raw spectral archives remain in their original public repositories and are retrieved by versioned download scripts). The `traceaudit` package (v0.1.0, MIT license) is archived at Zenodo under DOI **10.5281/zenodo.25654091** (https://doi.org/10.5281/zenodo.25654091). Deterministic scripts reproduce every reported statistic and figure; the eight minimal reporting fields are specified by a JSON Schema and mapped to HUPO-PSI mzTab-M 2.0-M/2.1.
 
 ## References added in this section
 

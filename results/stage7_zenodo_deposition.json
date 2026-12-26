@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-26",
+  "environment": "production",
+  "deposition_id": 25654091,
+  "state": "done",
+  "published": true,
+  "doi": "10.5281/zenodo.25654091",
+  "doi_url": "https://doi.org/10.5281/zenodo.25654091",
+  "record_url": "https://zenodo.org/records/25654091",
+  "version": "0.1.0",
+  "license": "mit",
+  "creators": [
+    {
+      "name": "Yin, Li",
+      "affiliation": "Hainan Medical University",
+      "orcid": "0000000217513131"
+    }
+  ],
+  "files": [
+    "traceaudit-0.1.0-py3-none-any.whl",
+    "traceaudit-0.1.0.tar.gz",
+    "README.md",
+    "LICENSE",
+    "pyproject.toml",
+    ".zenodo.json",
+    "mztabm_mapping.json",
+    "traceaudit_minimal_report.schema.json"
+  ],
+  "github_repository": "https://github.com/hyinli/traceaudit",
+  "github_push_status": "pending_credentials"
+}

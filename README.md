@@ -80,17 +80,15 @@ python scripts/21_a2_release_check.py
 
 `scripts/21_a2_release_check.py` builds sdist/wheel, runs the full test suite, audits both example files, validates every emitted record against the JSON Schema, checks the mzTab-M mapping coverage, and writes `results/stage6_a2_release_check.json`.
 
-## Zenodo archival (DOI not claimed here)
+## Zenodo archival
 
-No DOI is fabricated in this repository. To archive:
-
-1. Fill in `creators` in `.zenodo.json` with the real author list and set the intended version.
-2. Create a new software deposition at https://zenodo.org (or via the Zenodo REST API with a personal access token), upload the sdist/wheel and the archived source tree, and publish.
-3. Insert the assigned DOI into the manuscript Data Availability Statement and replace the placeholder in `manuscript/04_reference_audit.json`.
+Version 0.1.0 is archived on Zenodo under DOI **10.5281/zenodo.25654091** (https://doi.org/10.5281/zenodo.25654091, record: https://zenodo.org/records/25654091). The archived files are the sdist/wheel, `README.md`, `LICENSE`, `pyproject.toml`, `.zenodo.json`, and both JSON Schema/mapping files. To issue a new version, update `.zenodo.json` and `__version__`, rebuild `dist/`, and run `python scripts/22_zenodo_deposit.py --publish` with `ZENODO_TOKEN` set.
 
 ## Citation
 
-Manuscript citation details will be added after submission/publication. Prior work that must be cited alongside this tool is listed in `manuscript/04_reference_audit.json`.
+Yin, L. (2026). traceaudit: Deterministic Traceability Auditing for Nontargeted HRMS Compound Annotations (v0.1.0). Zenodo. https://doi.org/10.5281/zenodo.25654091
+
+Manuscript citation details will be updated after submission/publication. Prior work that must be cited alongside this tool is listed in `manuscript/04_reference_audit.json`.
 
 ## License
 

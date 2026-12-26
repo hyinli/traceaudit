@@ -53,7 +53,7 @@
 
 | 项 | 状态 | 证据 / 文件 |
 |---|---|---|
-| 数据与软件可用性声明 | 已具备 | `README.md`、`pyproject.toml`、`.zenodo.json`、`schema/`、`examples/`；Zenodo DOI 待作者实际归档后补入，不得预填 |
+| 数据与软件可用性声明 | 已具备 | `README.md`、`pyproject.toml`、`.zenodo.json`、`schema/`、`examples/`；已归档于 Zenodo，DOI 10.5281/zenodo.25654091 |
 | 机器可读最小报告字段 | 已具备 | `schema/traceaudit_minimal_report.schema.json`（8 项必填） |
 | 与社区标准字段映射 | 已具备 | `schema/mztabm_mapping.json`（mzTab-M 2.0-M/2.1） |
 | 单元测试与 CI | 已具备 | 13 项单测通过；`.github/workflows/tests.yml`；`results/stage6_a2_release_check.json` |

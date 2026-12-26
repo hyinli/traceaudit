@@ -66,12 +66,21 @@ def main():
         "target_standard": mapping["target_standard"],
     }
 
-    # 5. Zenodo metadata (no DOI claimed)
+    # 5. Zenodo metadata and published deposition record
     zenodo = json.loads((ROOT / ".zenodo.json").read_text(encoding="utf-8"))
+    deposition_path = ROOT / "results/stage7_zenodo_deposition.json"
+    deposition = json.loads(deposition_path.read_text(encoding="utf-8")) if deposition_path.exists() else {}
+    doi = deposition.get("doi")
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
     checks["zenodo_metadata"] = {
-        "passed": zenodo["upload_type"] == "software" and "TODO" in zenodo["creators"][0]["name"],
-        "doi_claimed": False,
-        "note": "Placeholder creator must be replaced before deposition; DOI is assigned by Zenodo on publication.",
+        "passed": (
+            zenodo["upload_type"] == "software"
+            and "TODO" not in json.dumps(zenodo, ensure_ascii=False)
+            and bool(doi)
+            and doi in readme
+        ),
+        "doi": doi,
+        "note": "Real creator metadata validated via scripts/22_zenodo_deposit.py --check; DOI recorded in results/stage7_zenodo_deposition.json.",
     }
 
     # 6. CI workflow

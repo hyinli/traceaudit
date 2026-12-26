@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-26T10:02:11Z",
+  "generated_utc": "2026-12-26T10:37:12Z",
   "tool_version": "0.1.0",
   "all_passed": true,
   "checks": {
@@ -39,8 +39,8 @@
     },
     "zenodo_metadata": {
       "passed": true,
-      "doi_claimed": false,
-      "note": "Placeholder creator must be replaced before deposition; DOI is assigned by Zenodo on publication."
+      "doi": "10.5281/zenodo.25654091",
+      "note": "Real creator metadata validated via scripts/22_zenodo_deposit.py --check; DOI recorded in results/stage7_zenodo_deposition.json."
     },
     "ci_workflow": {
       "passed": true
