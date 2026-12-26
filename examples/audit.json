@@ -1,0 +1,405 @@
+{
+  "schema_version": "1.0",
+  "tool_version": "0.1.0",
+  "generated_utc": "2026-12-26T09:46:54Z",
+  "summary": {
+    "overall": {
+      "label": "ALL",
+      "n_records": 4,
+      "structure_id_parseable": {
+        "count": 3,
+        "total": 4,
+        "rate": 0.75,
+        "ci95_wilson": [
+          0.300642,
+          0.954413
+        ]
+      },
+      "valid_inchikey": {
+        "count": 3,
+        "total": 4,
+        "rate": 0.75,
+        "ci95_wilson": [
+          0.300642,
+          0.954413
+        ]
+      },
+      "inchikey_smiles_consistent": {
+        "count": 1,
+        "total": 4,
+        "rate": 0.25,
+        "ci95_wilson": [
+          0.045587,
+          0.699358
+        ]
+      },
+      "clean_name": {
+        "count": 3,
+        "total": 4,
+        "rate": 0.75,
+        "ci95_wilson": [
+          0.300642,
+          0.954413
+        ]
+      },
+      "evidence_or_confidence": {
+        "count": 3,
+        "total": 4,
+        "rate": 0.75,
+        "ci95_wilson": [
+          0.300642,
+          0.954413
+        ]
+      },
+      "minimal_reporting_fields": {
+        "count": 3,
+        "total": 4,
+        "rate": 0.75,
+        "ci95_wilson": [
+          0.300642,
+          0.954413
+        ]
+      },
+      "adduct_contaminated_name": {
+        "count": 1,
+        "total": 4,
+        "rate": 0.25,
+        "ci95_wilson": [
+          0.045587,
+          0.699358
+        ]
+      },
+      "name_present": {
+        "count": 4,
+        "total": 4,
+        "rate": 1.0,
+        "ci95_wilson": [
+          0.510109,
+          1.0
+        ]
+      },
+      "discrepancy_counts": {
+        "consistent": 1,
+        "stereo_lost_in_deposited_smiles": 1,
+        "layer1_connectivity_or_formula_conflict": 1,
+        "structure_not_parseable": 1
+      },
+      "minimal_fields_completeness": {
+        "count": 3,
+        "total": 4,
+        "rate": 0.75,
+        "ci95_wilson": [
+          0.300642,
+          0.954413
+        ]
+      },
+      "score": {
+        "mean": 60.0,
+        "median": 70,
+        "min": 10,
+        "max": 100,
+        "pct_below_70": {
+          "count": 2,
+          "total": 4,
+          "rate": 0.5,
+          "ci95_wilson": [
+            0.150039,
+            0.849961
+          ]
+        }
+      },
+      "authority_match_counts": {
+        "not_checked": 4
+      }
+    },
+    "by_source": {
+      "CSV": {
+        "label": "CSV",
+        "n_records": 4,
+        "structure_id_parseable": {
+          "count": 3,
+          "total": 4,
+          "rate": 0.75,
+          "ci95_wilson": [
+            0.300642,
+            0.954413
+          ]
+        },
+        "valid_inchikey": {
+          "count": 3,
+          "total": 4,
+          "rate": 0.75,
+          "ci95_wilson": [
+            0.300642,
+            0.954413
+          ]
+        },
+        "inchikey_smiles_consistent": {
+          "count": 1,
+          "total": 4,
+          "rate": 0.25,
+          "ci95_wilson": [
+            0.045587,
+            0.699358
+          ]
+        },
+        "clean_name": {
+          "count": 3,
+          "total": 4,
+          "rate": 0.75,
+          "ci95_wilson": [
+            0.300642,
+            0.954413
+          ]
+        },
+        "evidence_or_confidence": {
+          "count": 3,
+          "total": 4,
+          "rate": 0.75,
+          "ci95_wilson": [
+            0.300642,
+            0.954413
+          ]
+        },
+        "minimal_reporting_fields": {
+          "count": 3,
+          "total": 4,
+          "rate": 0.75,
+          "ci95_wilson": [
+            0.300642,
+            0.954413
+          ]
+        },
+        "adduct_contaminated_name": {
+          "count": 1,
+          "total": 4,
+          "rate": 0.25,
+          "ci95_wilson": [
+            0.045587,
+            0.699358
+          ]
+        },
+        "name_present": {
+          "count": 4,
+          "total": 4,
+          "rate": 1.0,
+          "ci95_wilson": [
+            0.510109,
+            1.0
+          ]
+        },
+        "discrepancy_counts": {
+          "consistent": 1,
+          "stereo_lost_in_deposited_smiles": 1,
+          "layer1_connectivity_or_formula_conflict": 1,
+          "structure_not_parseable": 1
+        },
+        "minimal_fields_completeness": {
+          "count": 3,
+          "total": 4,
+          "rate": 0.75,
+          "ci95_wilson": [
+            0.300642,
+            0.954413
+          ]
+        },
+        "score": {
+          "mean": 60.0,
+          "median": 70,
+          "min": 10,
+          "max": 100,
+          "pct_below_70": {
+            "count": 2,
+            "total": 4,
+            "rate": 0.5,
+            "ci95_wilson": [
+              0.150039,
+              0.849961
+            ]
+          }
+        },
+        "authority_match_counts": {
+          "not_checked": 4
+        }
+      }
+    },
+    "weights": {
+      "structure_id_parseable": 20,
+      "valid_inchikey": 20,
+      "inchikey_smiles_consistent": 30,
+      "clean_name": 10,
+      "evidence_or_confidence": 10,
+      "minimal_reporting_fields": 10
+    }
+  },
+  "records": [
+    {
+      "source": "CSV:minimal_records.csv",
+      "record_id": "Caffeine-1",
+      "compound_name": "Caffeine",
+      "inchikey_deposited": "RYYVLZVUVIJVGH-UHFFFAOYSA-N",
+      "inchikey_from_smiles": "RYYVLZVUVIJVGH-UHFFFAOYSA-N",
+      "discrepancy": "consistent",
+      "score": 100,
+      "flags": {
+        "name_present": true,
+        "structure_id_present": true,
+        "structure_id_parseable": true,
+        "valid_inchikey": true,
+        "inchikey_smiles_consistent": true,
+        "clean_name": true,
+        "adduct_contaminated_name": false,
+        "evidence_or_confidence": true,
+        "ms2_or_retention_evidence": true,
+        "minimal_reporting_fields": true,
+        "authority_match": "not_checked"
+      },
+      "field_check": {
+        "compound_name": true,
+        "smiles_or_inchi": true,
+        "inchikey_deposited": true,
+        "formula": true,
+        "exact_mass": true,
+        "confidence_or_evidence": true,
+        "ms2_or_retention_evidence": true,
+        "adduct": true
+      },
+      "minimal_reporting": {
+        "compound_name": "Caffeine",
+        "smiles_or_inchi": "Cn1cnc2c1c(=O)n(C)c(=O)n2C",
+        "inchikey_deposited": "RYYVLZVUVIJVGH-UHFFFAOYSA-N",
+        "formula": "C8H10N4O2",
+        "exact_mass": "194.0804",
+        "confidence_or_evidence": "standard",
+        "ms2_or_retention_evidence": "ms2_peaks|spectral_match|retention_time",
+        "adduct": "[M+H]+"
+      }
+    },
+    {
+      "source": "CSV:minimal_records.csv",
+      "record_id": "Quercitrin-1",
+      "compound_name": "Quercitrin",
+      "inchikey_deposited": "OXGUCUVFOIWWQJ-HQBVPOQASA-N",
+      "inchikey_from_smiles": "OXGUCUVFOIWWQJ-UHFFFAOYSA-N",
+      "discrepancy": "stereo_lost_in_deposited_smiles",
+      "score": 70,
+      "flags": {
+        "name_present": true,
+        "structure_id_present": true,
+        "structure_id_parseable": true,
+        "valid_inchikey": true,
+        "inchikey_smiles_consistent": false,
+        "clean_name": true,
+        "adduct_contaminated_name": false,
+        "evidence_or_confidence": true,
+        "ms2_or_retention_evidence": true,
+        "minimal_reporting_fields": true,
+        "authority_match": "not_checked"
+      },
+      "field_check": {
+        "compound_name": true,
+        "smiles_or_inchi": true,
+        "inchikey_deposited": true,
+        "formula": true,
+        "exact_mass": true,
+        "confidence_or_evidence": true,
+        "ms2_or_retention_evidence": true,
+        "adduct": true
+      },
+      "minimal_reporting": {
+        "compound_name": "Quercitrin",
+        "smiles_or_inchi": "CC1OC(OC2=C(OC3=CC(O)=CC(O)=C3C2=O)C2=CC(O)=C(O)C=C2)C(O)C(O)C1O",
+        "inchikey_deposited": "OXGUCUVFOIWWQJ-HQBVPOQASA-N",
+        "formula": "C21H20O11",
+        "exact_mass": "448.1006",
+        "confidence_or_evidence": "putative_annotated",
+        "ms2_or_retention_evidence": "ms2_peaks|spectral_match",
+        "adduct": "[M-H]-"
+      }
+    },
+    {
+      "source": "CSV:minimal_records.csv",
+      "record_id": "Caffeine-2",
+      "compound_name": "Caffeine [M+H]+",
+      "inchikey_deposited": "OXGUCUVFOIWWQJ-HQBVPOQASA-N",
+      "inchikey_from_smiles": "RYYVLZVUVIJVGH-UHFFFAOYSA-N",
+      "discrepancy": "layer1_connectivity_or_formula_conflict",
+      "score": 60,
+      "flags": {
+        "name_present": true,
+        "structure_id_present": true,
+        "structure_id_parseable": true,
+        "valid_inchikey": true,
+        "inchikey_smiles_consistent": false,
+        "clean_name": false,
+        "adduct_contaminated_name": true,
+        "evidence_or_confidence": true,
+        "ms2_or_retention_evidence": true,
+        "minimal_reporting_fields": true,
+        "authority_match": "not_checked"
+      },
+      "field_check": {
+        "compound_name": true,
+        "smiles_or_inchi": true,
+        "inchikey_deposited": true,
+        "formula": true,
+        "exact_mass": true,
+        "confidence_or_evidence": true,
+        "ms2_or_retention_evidence": true,
+        "adduct": false
+      },
+      "minimal_reporting": {
+        "compound_name": "Caffeine",
+        "smiles_or_inchi": "Cn1cnc2c1c(=O)n(C)c(=O)n2C",
+        "inchikey_deposited": "OXGUCUVFOIWWQJ-HQBVPOQASA-N",
+        "formula": "C8H10N4O2",
+        "exact_mass": "194.0804",
+        "confidence_or_evidence": "standard",
+        "ms2_or_retention_evidence": "ms2_peaks",
+        "adduct": null
+      }
+    },
+    {
+      "source": "CSV:minimal_records.csv",
+      "record_id": "Unknown-1",
+      "compound_name": "Unknown compound",
+      "inchikey_deposited": "",
+      "inchikey_from_smiles": "",
+      "discrepancy": "structure_not_parseable",
+      "score": 10,
+      "flags": {
+        "name_present": true,
+        "structure_id_present": false,
+        "structure_id_parseable": false,
+        "valid_inchikey": false,
+        "inchikey_smiles_consistent": false,
+        "clean_name": true,
+        "adduct_contaminated_name": false,
+        "evidence_or_confidence": false,
+        "ms2_or_retention_evidence": false,
+        "minimal_reporting_fields": false,
+        "authority_match": "not_checked"
+      },
+      "field_check": {
+        "compound_name": true,
+        "smiles_or_inchi": false,
+        "inchikey_deposited": false,
+        "formula": false,
+        "exact_mass": false,
+        "confidence_or_evidence": false,
+        "ms2_or_retention_evidence": false,
+        "adduct": false
+      },
+      "minimal_reporting": {
+        "compound_name": "Unknown compound",
+        "smiles_or_inchi": null,
+        "inchikey_deposited": null,
+        "formula": null,
+        "exact_mass": null,
+        "confidence_or_evidence": null,
+        "ms2_or_retention_evidence": null,
+        "adduct": null
+      }
+    }
+  ]
+}

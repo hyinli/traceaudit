@@ -1,0 +1,39 @@
+{
+  "title": "traceaudit: Deterministic Traceability Auditing for Nontargeted HRMS Compound Annotations",
+  "description": "Software accompanying the quantitative audit of HRMS annotation traceability across MassBank, GNPS2, PubChem and MetaboLights. Includes deterministic field-level checks, discrepancy classification, eight minimal reporting fields, a JSON Schema, and an mzTab-M crosswalk. Zenodo DOI is assigned upon deposition and must be inserted into the manuscript after archival.",
+  "upload_type": "software",
+  "version": "0.1.0",
+  "access_right": "open",
+  "license": "mit",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Yin, Li",
+      "affiliation": "Hainan Medical University",
+      "orcid": "0000-0002-1751-3131"
+    }
+  ],
+  "keywords": [
+    "HRMS",
+    "annotation traceability",
+    "InChIKey",
+    "SMILES",
+    "stereochemistry",
+    "MassBank",
+    "GNPS2",
+    "mzTab-M"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1021/acs.analchem.6c00439",
+      "relation": "isReferencedBy",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1021/acs.analchem.8b04310",
+      "relation": "isReferencedBy",
+      "scheme": "doi"
+    }
+  ],
+  "notes": "Version 0.1.0. Software accompanying the traceability audit study; deterministic field-level checks and minimal reporting specification."
+}

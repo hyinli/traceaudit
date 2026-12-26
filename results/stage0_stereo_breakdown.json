@@ -1,0 +1,212 @@
+{
+  "categories": {
+    "stereo_dropped_in_deposited_inchikey": 116,
+    "stereo_value_conflict": 324,
+    "stereo_dropped_in_deposited_smiles": 8512
+  },
+  "examples": {
+    "stereo_dropped_in_deposited_inchikey": [
+      {
+        "record_id": "MSBNK-BS-BS003083",
+        "name": "6-Prenylnaringenin",
+        "deposited": "YHWNASRGLKJRJJ-UHFFFAOYSA-N",
+        "computed": "YHWNASRGLKJRJJ-KRWDZBQOSA-N"
+      },
+      {
+        "record_id": "MSBNK-BS-BS003084",
+        "name": "6-Prenylnaringenin",
+        "deposited": "YHWNASRGLKJRJJ-UHFFFAOYSA-N",
+        "computed": "YHWNASRGLKJRJJ-KRWDZBQOSA-N"
+      },
+      {
+        "record_id": "MSBNK-BS-BS003085",
+        "name": "6-Prenylnaringenin",
+        "deposited": "YHWNASRGLKJRJJ-UHFFFAOYSA-N",
+        "computed": "YHWNASRGLKJRJJ-KRWDZBQOSA-N"
+      },
+      {
+        "record_id": "MSBNK-BS-BS003086",
+        "name": "6-Prenylnaringenin",
+        "deposited": "YHWNASRGLKJRJJ-UHFFFAOYSA-N",
+        "computed": "YHWNASRGLKJRJJ-KRWDZBQOSA-N"
+      },
+      {
+        "record_id": "MSBNK-BS-BS003087",
+        "name": "6-Prenylnaringenin",
+        "deposited": "YHWNASRGLKJRJJ-UHFFFAOYSA-N",
+        "computed": "YHWNASRGLKJRJJ-KRWDZBQOSA-N"
+      }
+    ],
+    "stereo_value_conflict": [
+      {
+        "record_id": "MSBNK-BS-BS003143",
+        "name": "Pygenic acid B b",
+        "deposited": "JXSVIVRDWWRQRT-VULHWTOISA-N",
+        "computed": "JXSVIVRDWWRQRT-UMCOSQRYSA-N"
+      },
+      {
+        "record_id": "MSBNK-BS-BS003144",
+        "name": "Pygenic acid B b",
+        "deposited": "JXSVIVRDWWRQRT-VULHWTOISA-N",
+        "computed": "JXSVIVRDWWRQRT-UMCOSQRYSA-N"
+      },
+      {
+        "record_id": "MSBNK-BS-BS003145",
+        "name": "Pygenic acid B b",
+        "deposited": "JXSVIVRDWWRQRT-VULHWTOISA-N",
+        "computed": "JXSVIVRDWWRQRT-UMCOSQRYSA-N"
+      },
+      {
+        "record_id": "MSBNK-BS-BS003146",
+        "name": "Pygenic acid B b",
+        "deposited": "JXSVIVRDWWRQRT-VULHWTOISA-N",
+        "computed": "JXSVIVRDWWRQRT-UMCOSQRYSA-N"
+      },
+      {
+        "record_id": "MSBNK-BS-BS003147",
+        "name": "Pygenic acid B b",
+        "deposited": "JXSVIVRDWWRQRT-VULHWTOISA-N",
+        "computed": "JXSVIVRDWWRQRT-UMCOSQRYSA-N"
+      }
+    ],
+    "stereo_dropped_in_deposited_smiles": [
+      {
+        "record_id": "MSBNK-BS-BS003203",
+        "name": "Quercitrin",
+        "deposited": "OXGUCUVFOIWWQJ-HQBVPOQASA-N",
+        "computed": "OXGUCUVFOIWWQJ-UHFFFAOYSA-N"
+      },
+      {
+        "record_id": "MSBNK-BS-BS003204",
+        "name": "Quercitrin",
+        "deposited": "OXGUCUVFOIWWQJ-HQBVPOQASA-N",
+        "computed": "OXGUCUVFOIWWQJ-UHFFFAOYSA-N"
+      },
+      {
+        "record_id": "MSBNK-BS-BS003205",
+        "name": "Quercitrin",
+        "deposited": "OXGUCUVFOIWWQJ-HQBVPOQASA-N",
+        "computed": "OXGUCUVFOIWWQJ-UHFFFAOYSA-N"
+      },
+      {
+        "record_id": "MSBNK-BS-BS003206",
+        "name": "Quercitrin",
+        "deposited": "OXGUCUVFOIWWQJ-HQBVPOQASA-N",
+        "computed": "OXGUCUVFOIWWQJ-UHFFFAOYSA-N"
+      },
+      {
+        "record_id": "MSBNK-BS-BS003207",
+        "name": "Quercitrin",
+        "deposited": "OXGUCUVFOIWWQJ-HQBVPOQASA-N",
+        "computed": "OXGUCUVFOIWWQJ-UHFFFAOYSA-N"
+      }
+    ]
+  },
+  "stereo_drop_rate_by_massbank_prefix": {
+    "Chubu_Univ": {
+      "dropped": 2213,
+      "stereo_bearing_smiles": 2213,
+      "rate": 1.0
+    },
+    "Fac_Eng_Univ_Tokyo": {
+      "dropped": 1979,
+      "stereo_bearing_smiles": 1995,
+      "rate": 0.99198
+    },
+    "Keio_Univ": {
+      "dropped": 768,
+      "stereo_bearing_smiles": 867,
+      "rate": 0.885813
+    },
+    "Waters": {
+      "dropped": 711,
+      "stereo_bearing_smiles": 711,
+      "rate": 1.0
+    },
+    "RIKEN": {
+      "dropped": 567,
+      "stereo_bearing_smiles": 627,
+      "rate": 0.904306
+    },
+    "Nihon_Univ": {
+      "dropped": 449,
+      "stereo_bearing_smiles": 459,
+      "rate": 0.978214
+    },
+    "PFOS_research_group": {
+      "dropped": 239,
+      "stereo_bearing_smiles": 239,
+      "rate": 1.0
+    },
+    "Eawag": {
+      "dropped": 227,
+      "stereo_bearing_smiles": 241,
+      "rate": 0.941909
+    },
+    "MPI_for_Chemical_Ecology": {
+      "dropped": 219,
+      "stereo_bearing_smiles": 220,
+      "rate": 0.995455
+    },
+    "Fukuyama_Univ": {
+      "dropped": 193,
+      "stereo_bearing_smiles": 193,
+      "rate": 1.0
+    },
+    "Fiocruz": {
+      "dropped": 186,
+      "stereo_bearing_smiles": 260,
+      "rate": 0.715385
+    },
+    "Kyoto_Univ": {
+      "dropped": 168,
+      "stereo_bearing_smiles": 169,
+      "rate": 0.994083
+    },
+    "Osaka_Univ": {
+      "dropped": 108,
+      "stereo_bearing_smiles": 111,
+      "rate": 0.972973
+    },
+    "NAIST": {
+      "dropped": 107,
+      "stereo_bearing_smiles": 125,
+      "rate": 0.856
+    },
+    "Univ_Toyama": {
+      "dropped": 104,
+      "stereo_bearing_smiles": 106,
+      "rate": 0.981132
+    },
+    "BS": {
+      "dropped": 76,
+      "stereo_bearing_smiles": 96,
+      "rate": 0.791667
+    },
+    "Univ_Connecticut": {
+      "dropped": 70,
+      "stereo_bearing_smiles": 70,
+      "rate": 1.0
+    },
+    "Metabolon": {
+      "dropped": 59,
+      "stereo_bearing_smiles": 61,
+      "rate": 0.967213
+    },
+    "Kazusa": {
+      "dropped": 45,
+      "stereo_bearing_smiles": 48,
+      "rate": 0.9375
+    },
+    "GL_Sciences_Inc": {
+      "dropped": 20,
+      "stereo_bearing_smiles": 21,
+      "rate": 0.952381
+    },
+    "RIKEN_NPDepo": {
+      "dropped": 4,
+      "stereo_bearing_smiles": 4,
+      "rate": 1.0
+    }
+  }
+}

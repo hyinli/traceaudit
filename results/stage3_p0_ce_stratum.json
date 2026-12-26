@@ -1,0 +1,55 @@
+{
+  "date_utc": "2026-12-26T08:14:32.611812+00:00",
+  "definition": "Same (layer-1 key, ion mode, precursor type, numeric collision energy); first numeric token of COLLISION_ENERGY field",
+  "result": {
+    "n_scored_queries": 0,
+    "stereo_retained_top1_accuracy": {
+      "count": 0,
+      "total": 0,
+      "rate": null,
+      "ci95_wilson": [
+        null,
+        null
+      ]
+    },
+    "stereo_stripped_random_tiebreak_accuracy": {
+      "count": 0,
+      "total": 0,
+      "rate": null,
+      "ci95_wilson": [
+        null,
+        null
+      ]
+    },
+    "accuracy_drop_pp": null,
+    "mcnemar_exact_p_two_sided": null,
+    "discordance": {
+      "both_correct": 0,
+      "retained_only": 0,
+      "stripped_only": 0,
+      "neither": 0
+    },
+    "experiment_A": {
+      "cross_pairs": 0,
+      "cross_ge_0.80": {
+        "count": 0,
+        "total": 0,
+        "rate": null,
+        "ci95_wilson": [
+          null,
+          null
+        ]
+      },
+      "same_key_pairs": 0,
+      "same_ge_0.80": {
+        "count": 0,
+        "total": 0,
+        "rate": null,
+        "ci95_wilson": [
+          null,
+          null
+        ]
+      }
+    }
+  }
+}

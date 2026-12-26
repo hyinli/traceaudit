@@ -1,0 +1,80 @@
+{
+  "mapping_version": "1.0",
+  "target_standard": "HUPO-PSI mzTab-M 2.0-M / 2.1",
+  "specification_url": "https://hupo-psi.github.io/mzTab/2_0-metabolomics-release/mzTab_format_specification_2_0-M_release.html",
+  "standard_citation": "Hoffmann N, Rein J, Sachsenberg T, et al. mzTab-M: A Data Standard for Sharing Quantitative Results in Mass Spectrometry Metabolomics. Analytical Chemistry 2019;91(5):3302-3310. DOI: 10.1021/acs.analchem.8b04310",
+  "notes": [
+    "mzTab-M uses tab-separated sections: MTD (metadata), SMH/SML (small molecule summary), SFH/SMF (feature), SEH/SME (evidence). Missing nullable values are written as 'null'.",
+    "For ambiguous identifications, mzTab-M section 5.7 requires '|'-separated identifier lists with identical element counts across database_identifier, chemical_formula, smiles, inchi, chemical_name, and uri. A traceaudit record represents one candidate; multi-candidate annotations must be split into one SML entry per candidate.",
+    "Optional columns added by a resource must follow section 5.11: prefix 'opt_' followed by the object identifier (e.g. opt_global_traceaudit_discrepancy). Their semantics must be declared in the file; identical opt_ column names in different files cannot be assumed to share meaning.",
+    "traceaudit does not alter or repair source values; this mapping is a lossless reporting crosswalk, not a format converter."
+  ],
+  "fields": [
+    {
+      "traceaudit_field": "compound_name",
+      "mztabm_section": ["SML", "SME"],
+      "mztabm_column": "chemical_name",
+      "transform": "Use clean_name() output; write 'null' when absent.",
+      "preservation": "lossless_for_single_candidate"
+    },
+    {
+      "traceaudit_field": "smiles_or_inchi",
+      "mztabm_section": ["SML", "SME"],
+      "mztabm_column": "smiles | inchi",
+      "transform": "Route to 'smiles' if the source value is SMILES, otherwise to 'inchi'; if both exist, populate both columns.",
+      "preservation": "lossless"
+    },
+    {
+      "traceaudit_field": "inchikey_deposited",
+      "mztabm_section": ["SML", "SME"],
+      "mztabm_column": "database_identifier",
+      "transform": "Prefix with 'INCHIKEY:' where repository conventions require a database namespace; write 'null' when invalid.",
+      "preservation": "lossless"
+    },
+    {
+      "traceaudit_field": "formula",
+      "mztabm_section": ["SML", "SME"],
+      "mztabm_column": "chemical_formula",
+      "transform": "Report neutral formula in Hill notation as specified in mzTab-M section 6.3.4.",
+      "preservation": "lossless"
+    },
+    {
+      "traceaudit_field": "exact_mass",
+      "mztabm_section": ["SML", "SME"],
+      "mztabm_column": "theoretical_neutral_mass | theoretical_mass_to_charge",
+      "transform": "Map neutral exact mass to SML theoretical_neutral_mass; for an SME ion row use theoretical_mass_to_charge together with charge.",
+      "preservation": "conditional_on_neutral_vs_ion"
+    },
+    {
+      "traceaudit_field": "confidence_or_evidence",
+      "mztabm_section": ["SML", "SME"],
+      "mztabm_column": "reliability; best_id_confidence_measure; best_id_confidence_value; id_confidence_measure",
+      "transform": "Map MSI-like levels to SML reliability (integer 1-4, section 6.3.11); keep verbatim confidence strings in best_id_confidence_value / id_confidence_measure and declare the coding scheme in MTD small_molecule-identification_reliability.",
+      "preservation": "requires_scheme_declaration"
+    },
+    {
+      "traceaudit_field": "ms2_or_retention_evidence",
+      "mztabm_section": ["SMF", "SME"],
+      "mztabm_column": "retention_time; spectra_ref; identification_method; ms_level; exp_mass_to_charge; opt_global_mass_error",
+      "transform": "retention_time -> SMF retention_time; ms2_peaks/spectral_match -> SME spectra_ref + identification_method + ms_level; measured mass and error -> SME exp_mass_to_charge and opt_global_mass_error.",
+      "preservation": "lossless_when_linked_to_spectra"
+    },
+    {
+      "traceaudit_field": "adduct",
+      "mztabm_section": ["SML", "SMF", "SME"],
+      "mztabm_column": "adduct_ions; adduct; adduct_ion",
+      "transform": "Map to SML adduct_ions, SMF adduct, or SME adduct_ion according to section.",
+      "preservation": "lossless"
+    }
+  ],
+  "audit_results_as_optional_columns": [
+    { "traceaudit_field": "discrepancy", "mztabm_column": "opt_global_traceaudit_discrepancy" },
+    { "traceaudit_field": "score", "mztabm_column": "opt_global_traceaudit_score" },
+    { "traceaudit_field": "field_check", "mztabm_column": "opt_global_traceaudit_minimal_fields_pass" },
+    { "traceaudit_field": "flags.authority_match", "mztabm_column": "opt_global_traceaudit_authority_match" }
+  ],
+  "unmapped_semantics": [
+    "traceaudit's composite score is a diagnostic summary, not an identification confidence measure; it must not be written into SML reliability or best_id_confidence_value.",
+    "A1 calibration showed the composite score does not predict MS2 misannotation (AUC = 0.541); report discrepancy category and spectral discriminability separately."
+  ]
+}

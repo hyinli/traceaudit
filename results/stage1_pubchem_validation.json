@@ -1,0 +1,353 @@
+{
+  "date_utc": "2026-12-26T07:39:24.074936+00:00",
+  "source": "PubChem PUG-REST compound/name/property/InChIKey",
+  "seed": 42,
+  "n_per_stratum": 200,
+  "n_names_queried": 3523,
+  "n_names_resolved_unique": 2459,
+  "n_names_ambiguous": 124,
+  "strata": {
+    "control_exact_match": {
+      "n_unique_names_sampled": 200,
+      "n_records_total": 1268,
+      "n_records_with_unambiguous_pubchem_key": 1111,
+      "pubchem_agrees_with_deposited": {
+        "count": 830,
+        "total": 1111,
+        "rate": 0.747075,
+        "ci95_wilson": [
+          0.720693,
+          0.771754
+        ]
+      },
+      "pubchem_agrees_with_smiles_computed": {
+        "count": 830,
+        "total": 1111,
+        "rate": 0.747075,
+        "ci95_wilson": [
+          0.720693,
+          0.771754
+        ]
+      },
+      "pubchem_layer1_matches_deposited": {
+        "count": 1074,
+        "total": 1111,
+        "rate": 0.966697,
+        "ci95_wilson": [
+          0.954434,
+          0.975743
+        ]
+      },
+      "pubchem_key_has_undefined_stereo": {
+        "count": 667,
+        "total": 1111,
+        "rate": 0.60036,
+        "ci95_wilson": [
+          0.571259,
+          0.628769
+        ]
+      }
+    },
+    "stereo_loss_in_inchikey": {
+      "n_unique_names_sampled": 19,
+      "n_records_total": 116,
+      "n_records_with_unambiguous_pubchem_key": 110,
+      "pubchem_agrees_with_deposited": {
+        "count": 41,
+        "total": 110,
+        "rate": 0.372727,
+        "ci95_wilson": [
+          0.288096,
+          0.465948
+        ]
+      },
+      "pubchem_agrees_with_smiles_computed": {
+        "count": 23,
+        "total": 110,
+        "rate": 0.209091,
+        "ci95_wilson": [
+          0.143564,
+          0.294251
+        ]
+      },
+      "pubchem_layer1_matches_deposited": {
+        "count": 104,
+        "total": 110,
+        "rate": 0.945455,
+        "ci95_wilson": [
+          0.886082,
+          0.974764
+        ]
+      },
+      "pubchem_key_has_undefined_stereo": {
+        "count": 47,
+        "total": 110,
+        "rate": 0.427273,
+        "ci95_wilson": [
+          0.338823,
+          0.520631
+        ]
+      }
+    },
+    "stereo_loss_in_smiles": {
+      "n_unique_names_sampled": 3238,
+      "n_records_total": 8512,
+      "n_records_with_unambiguous_pubchem_key": 6772,
+      "pubchem_agrees_with_deposited": {
+        "count": 5210,
+        "total": 6772,
+        "rate": 0.769344,
+        "ci95_wilson": [
+          0.75916,
+          0.779223
+        ]
+      },
+      "pubchem_agrees_with_smiles_computed": {
+        "count": 281,
+        "total": 6772,
+        "rate": 0.041494,
+        "ci95_wilson": [
+          0.036999,
+          0.04651
+        ]
+      },
+      "pubchem_layer1_matches_deposited": {
+        "count": 6544,
+        "total": 6772,
+        "rate": 0.966332,
+        "ci95_wilson": [
+          0.961765,
+          0.97037
+        ]
+      },
+      "pubchem_key_has_undefined_stereo": {
+        "count": 354,
+        "total": 6772,
+        "rate": 0.052274,
+        "ci95_wilson": [
+          0.047222,
+          0.057834
+        ]
+      }
+    },
+    "stereo_value_conflict": {
+      "n_unique_names_sampled": 80,
+      "n_records_total": 324,
+      "n_records_with_unambiguous_pubchem_key": 291,
+      "pubchem_agrees_with_deposited": {
+        "count": 208,
+        "total": 291,
+        "rate": 0.714777,
+        "ci95_wilson": [
+          0.660364,
+          0.763593
+        ]
+      },
+      "pubchem_agrees_with_smiles_computed": {
+        "count": 24,
+        "total": 291,
+        "rate": 0.082474,
+        "ci95_wilson": [
+          0.056047,
+          0.119781
+        ]
+      },
+      "pubchem_layer1_matches_deposited": {
+        "count": 287,
+        "total": 291,
+        "rate": 0.986254,
+        "ci95_wilson": [
+          0.965196,
+          0.994642
+        ]
+      },
+      "pubchem_key_has_undefined_stereo": {
+        "count": 11,
+        "total": 291,
+        "rate": 0.037801,
+        "ci95_wilson": [
+          0.021236,
+          0.066409
+        ]
+      }
+    }
+  },
+  "examples": {
+    "control_exact_match": [
+      {
+        "name": "quinolin-8-ol",
+        "record_id": "MSBNK-MetaboLights-ML005501",
+        "pubchem_inchikey": "MCJGNVYPOGVAJF-UHFFFAOYSA-N",
+        "deposited_inchikey": "MCJGNVYPOGVAJF-UHFFFAOYSA-N",
+        "smiles_computed_inchikey": "MCJGNVYPOGVAJF-UHFFFAOYSA-N"
+      },
+      {
+        "name": "2-Oxoadipate; 2-Oxoadipic acid",
+        "record_id": "MSBNK-Keio_Univ-KO001256",
+        "pubchem_inchikey": "FGSBNBBHOZHUBO-UHFFFAOYSA-N",
+        "deposited_inchikey": "FGSBNBBHOZHUBO-UHFFFAOYSA-N",
+        "smiles_computed_inchikey": "FGSBNBBHOZHUBO-UHFFFAOYSA-N"
+      },
+      {
+        "name": "2-Oxoadipate; 2-Oxoadipic acid",
+        "record_id": "MSBNK-Keio_Univ-KO001257",
+        "pubchem_inchikey": "FGSBNBBHOZHUBO-UHFFFAOYSA-N",
+        "deposited_inchikey": "FGSBNBBHOZHUBO-UHFFFAOYSA-N",
+        "smiles_computed_inchikey": "FGSBNBBHOZHUBO-UHFFFAOYSA-N"
+      },
+      {
+        "name": "2-Oxoadipate; 2-Oxoadipic acid",
+        "record_id": "MSBNK-Keio_Univ-KO001258",
+        "pubchem_inchikey": "FGSBNBBHOZHUBO-UHFFFAOYSA-N",
+        "deposited_inchikey": "FGSBNBBHOZHUBO-UHFFFAOYSA-N",
+        "smiles_computed_inchikey": "FGSBNBBHOZHUBO-UHFFFAOYSA-N"
+      },
+      {
+        "name": "2-Oxoadipate; 2-Oxoadipic acid",
+        "record_id": "MSBNK-Keio_Univ-KO001259",
+        "pubchem_inchikey": "FGSBNBBHOZHUBO-UHFFFAOYSA-N",
+        "deposited_inchikey": "FGSBNBBHOZHUBO-UHFFFAOYSA-N",
+        "smiles_computed_inchikey": "FGSBNBBHOZHUBO-UHFFFAOYSA-N"
+      },
+      {
+        "name": "2-Oxoadipate; 2-Oxoadipic acid",
+        "record_id": "MSBNK-Keio_Univ-KO001260",
+        "pubchem_inchikey": "FGSBNBBHOZHUBO-UHFFFAOYSA-N",
+        "deposited_inchikey": "FGSBNBBHOZHUBO-UHFFFAOYSA-N",
+        "smiles_computed_inchikey": "FGSBNBBHOZHUBO-UHFFFAOYSA-N"
+      }
+    ],
+    "stereo_loss_in_inchikey": [
+      {
+        "name": "HWESASXX",
+        "record_id": "MSBNK-Metabolon-MT000101",
+        "pubchem_inchikey": "KUZSCKDYVGVVKC-UHFFFAOYSA-N",
+        "deposited_inchikey": "KUZSCKDYVGVVKC-UHFFFAOYSA-N",
+        "smiles_computed_inchikey": "KUZSCKDYVGVVKC-PLNQFBRDSA-N"
+      },
+      {
+        "name": "6-Prenylnaringenin",
+        "record_id": "MSBNK-BS-BS003083",
+        "pubchem_inchikey": "YHWNASRGLKJRJJ-KRWDZBQOSA-N",
+        "deposited_inchikey": "YHWNASRGLKJRJJ-UHFFFAOYSA-N",
+        "smiles_computed_inchikey": "YHWNASRGLKJRJJ-KRWDZBQOSA-N"
+      },
+      {
+        "name": "6-Prenylnaringenin",
+        "record_id": "MSBNK-BS-BS003084",
+        "pubchem_inchikey": "YHWNASRGLKJRJJ-KRWDZBQOSA-N",
+        "deposited_inchikey": "YHWNASRGLKJRJJ-UHFFFAOYSA-N",
+        "smiles_computed_inchikey": "YHWNASRGLKJRJJ-KRWDZBQOSA-N"
+      },
+      {
+        "name": "6-Prenylnaringenin",
+        "record_id": "MSBNK-BS-BS003085",
+        "pubchem_inchikey": "YHWNASRGLKJRJJ-KRWDZBQOSA-N",
+        "deposited_inchikey": "YHWNASRGLKJRJJ-UHFFFAOYSA-N",
+        "smiles_computed_inchikey": "YHWNASRGLKJRJJ-KRWDZBQOSA-N"
+      },
+      {
+        "name": "6-Prenylnaringenin",
+        "record_id": "MSBNK-BS-BS003086",
+        "pubchem_inchikey": "YHWNASRGLKJRJJ-KRWDZBQOSA-N",
+        "deposited_inchikey": "YHWNASRGLKJRJJ-UHFFFAOYSA-N",
+        "smiles_computed_inchikey": "YHWNASRGLKJRJJ-KRWDZBQOSA-N"
+      },
+      {
+        "name": "6-Prenylnaringenin",
+        "record_id": "MSBNK-BS-BS003087",
+        "pubchem_inchikey": "YHWNASRGLKJRJJ-KRWDZBQOSA-N",
+        "deposited_inchikey": "YHWNASRGLKJRJJ-UHFFFAOYSA-N",
+        "smiles_computed_inchikey": "YHWNASRGLKJRJJ-KRWDZBQOSA-N"
+      }
+    ],
+    "stereo_loss_in_smiles": [
+      {
+        "name": "1,1-DICROTYLHYDRAZINE; 1,1-DI(2-BUTENYL)HYDRAZINE",
+        "record_id": "MSBNK-Fac_Eng_Univ_Tokyo-JP000395",
+        "pubchem_inchikey": "HCVMGJBOKUBGRJ-GGWOSOGESA-N",
+        "deposited_inchikey": "HCVMGJBOKUBGRJ-GGWOSOGESA-N",
+        "smiles_computed_inchikey": "HCVMGJBOKUBGRJ-UHFFFAOYSA-N"
+      },
+      {
+        "name": "1,1-DIISOPROPYL-4,4-DIMETHYL-2-TETRAZENE",
+        "record_id": "MSBNK-Fac_Eng_Univ_Tokyo-JP000415",
+        "pubchem_inchikey": "JTPWWUNKACEDTB-MDZDMXLPSA-N",
+        "deposited_inchikey": "JTPWWUNKACEDTB-MDZDMXLPSA-N",
+        "smiles_computed_inchikey": "JTPWWUNKACEDTB-UHFFFAOYSA-N"
+      },
+      {
+        "name": "1,1-DIMETHYLPHENETYL CROTONATE",
+        "record_id": "MSBNK-Fac_Eng_Univ_Tokyo-JP010911",
+        "pubchem_inchikey": "OKLPIYCKVVLHCP-XBXARRHUSA-N",
+        "deposited_inchikey": "OKLPIYCKVVLHCP-XBXARRHUSA-N",
+        "smiles_computed_inchikey": "OKLPIYCKVVLHCP-UHFFFAOYSA-N"
+      },
+      {
+        "name": "1,10-DIHYDRO-11,13-DEHYDROMATRICARIN; MONTANONE",
+        "record_id": "MSBNK-Fac_Eng_Univ_Tokyo-JP001190",
+        "pubchem_inchikey": "VETNMUXXCNEZFK-OYBMWFINSA-N",
+        "deposited_inchikey": "VETNMUXXCNEZFK-OYBMWFINSA-N",
+        "smiles_computed_inchikey": "VETNMUXXCNEZFK-UHFFFAOYSA-N"
+      },
+      {
+        "name": "1,16-Didehydro-2,6-cyclolycopene-5-ol",
+        "record_id": "MSBNK-Kyoto_Univ-CA000185",
+        "pubchem_inchikey": "FPMYHSUBVJYCMZ-AOOBVGOJSA-N",
+        "deposited_inchikey": "FPMYHSUBVJYCMZ-AOOBVGOJSA-N",
+        "smiles_computed_inchikey": "FPMYHSUBVJYCMZ-UHFFFAOYSA-N"
+      },
+      {
+        "name": "1,2,3,4,10,10-HEXACHLORO-6,7-EPOXY-1,4,4A,5,6,7,8,8A-OCTAHYDRO-ENDO,ENDO-,1,4:5,8-DIMETHAN",
+        "record_id": "MSBNK-Fac_Eng_Univ_Tokyo-JP000960",
+        "pubchem_inchikey": "DFBKLUNHFCTMDC-GKRDHZSOSA-N",
+        "deposited_inchikey": "DFBKLUNHFCTMDC-GKRDHZSOSA-N",
+        "smiles_computed_inchikey": "DFBKLUNHFCTMDC-UHFFFAOYSA-N"
+      }
+    ],
+    "stereo_value_conflict": [
+      {
+        "name": "TRIDEUTEROMETHYLISOEUGENOL",
+        "record_id": "MSBNK-Fac_Eng_Univ_Tokyo-JP009452",
+        "pubchem_inchikey": "NNWHUJCUHAELCL-BMSJAHLVSA-N",
+        "deposited_inchikey": "NNWHUJCUHAELCL-GZQATRPDSA-N",
+        "smiles_computed_inchikey": "NNWHUJCUHAELCL-BMSJAHLVSA-N"
+      },
+      {
+        "name": "Cerulenin; Helicocerin; (2R,3S,E,E)-2,3-Epoxy-4-oxo-7,10-dodecadienamide",
+        "record_id": "MSBNK-RIKEN-PR100440",
+        "pubchem_inchikey": "GVEZIHKRYBHEFX-NQQPLRFYSA-N",
+        "deposited_inchikey": "GVEZIHKRYBHEFX-NQQPLRFYSA-N",
+        "smiles_computed_inchikey": "GVEZIHKRYBHEFX-GHMZBOCLSA-N"
+      },
+      {
+        "name": "delta-Tocotrienol; 8-Methyltocotrienol; (R)-delta-Tocotrienol",
+        "record_id": "MSBNK-RIKEN-PR100479",
+        "pubchem_inchikey": "ODADKLYLWWCHNB-LDYBVBFYSA-N",
+        "deposited_inchikey": "ODADKLYLWWCHNB-LDYBVBFYSA-N",
+        "smiles_computed_inchikey": "ODADKLYLWWCHNB-HHHXNRCGSA-N"
+      },
+      {
+        "name": "Quinine",
+        "record_id": "MSBNK-Fiocruz-FIO00327",
+        "pubchem_inchikey": "LOUPRKONTZGTKE-WZBLMQSHSA-N",
+        "deposited_inchikey": "LOUPRKONTZGTKE-VOMFEXJBSA-N",
+        "smiles_computed_inchikey": "LOUPRKONTZGTKE-FOEVPDMQSA-N"
+      },
+      {
+        "name": "Quinine",
+        "record_id": "MSBNK-Fiocruz-FIO00328",
+        "pubchem_inchikey": "LOUPRKONTZGTKE-WZBLMQSHSA-N",
+        "deposited_inchikey": "LOUPRKONTZGTKE-VOMFEXJBSA-N",
+        "smiles_computed_inchikey": "LOUPRKONTZGTKE-FOEVPDMQSA-N"
+      },
+      {
+        "name": "Quinine",
+        "record_id": "MSBNK-Fiocruz-FIO00329",
+        "pubchem_inchikey": "LOUPRKONTZGTKE-WZBLMQSHSA-N",
+        "deposited_inchikey": "LOUPRKONTZGTKE-VOMFEXJBSA-N",
+        "smiles_computed_inchikey": "LOUPRKONTZGTKE-FOEVPDMQSA-N"
+      }
+    ]
+  }
+}

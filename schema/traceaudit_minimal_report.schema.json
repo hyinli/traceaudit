@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/traceaudit/traceaudit_minimal_report.schema.json",
+  "title": "traceaudit minimal annotation report (eight fields)",
+  "description": "Machine-readable schema for one audited HRMS annotation record. The eight required properties of minimal_reporting define the minimum traceability report for an annotation; null denotes an absent or non-valid field. See mztabm_mapping.json for mapping to the HUPO-PSI mzTab-M standard.",
+  "type": "object",
+  "required": ["source", "record_id", "discrepancy", "score", "flags", "field_check", "minimal_reporting"],
+  "additionalProperties": true,
+  "properties": {
+    "source": { "type": "string", "minLength": 1 },
+    "record_id": { "type": "string", "minLength": 1 },
+    "compound_name": { "type": ["string", "null"] },
+    "inchikey_deposited": { "type": ["string", "null"] },
+    "inchikey_from_smiles": { "type": ["string", "null"] },
+    "discrepancy": {
+      "type": "string",
+      "enum": [
+        "consistent",
+        "structure_not_parseable",
+        "inchikey_missing_or_invalid",
+        "layer1_connectivity_or_formula_conflict",
+        "stereo_lost_in_deposited_inchikey",
+        "stereo_lost_in_deposited_smiles",
+        "stereo_value_conflict"
+      ]
+    },
+    "score": { "type": "integer", "minimum": 0, "maximum": 100 },
+    "flags": { "type": "object" },
+    "field_check": { "type": "object" },
+    "minimal_reporting": { "$ref": "#/$defs/MinimalReportingFields" }
+  },
+  "$defs": {
+    "MinimalReportingFields": {
+      "type": "object",
+      "description": "Eight minimal reporting fields for HRMS compound annotations. All keys are mandatory; null means absent or invalid.",
+      "additionalProperties": false,
+      "required": [
+        "compound_name",
+        "smiles_or_inchi",
+        "inchikey_deposited",
+        "formula",
+        "exact_mass",
+        "confidence_or_evidence",
+        "ms2_or_retention_evidence",
+        "adduct"
+      ],
+      "properties": {
+        "compound_name": {
+          "type": ["string", "null"],
+          "minLength": 1,
+          "description": "Normalized compound name with adducts and semicolon-delimited synonyms removed."
+        },
+        "smiles_or_inchi": {
+          "type": ["string", "null"],
+          "minLength": 1,
+          "description": "Parseable SMILES or InChI used to derive the structure-based InChIKey."
+        },
+        "inchikey_deposited": {
+          "type": ["string", "null"],
+          "minLength": 1,
+          "pattern": "^[A-Z]{14}-[A-Z]{10}-[A-Z]$",
+          "description": "Deposited 27-character InChIKey; null if missing or syntactically invalid."
+        },
+        "formula": {
+          "type": ["string", "null"],
+          "minLength": 1,
+          "description": "Neutral elemental formula in Hill notation."
+        },
+        "exact_mass": {
+          "type": ["string", "null"],
+          "minLength": 1,
+          "description": "Neutral monoisotopic exact mass in Da, expressed as a decimal string."
+        },
+        "confidence_or_evidence": {
+          "type": ["string", "null"],
+          "minLength": 1,
+          "description": "Explicit identification confidence level or evidence statement (e.g., MSI level, reliability code)."
+        },
+        "ms2_or_retention_evidence": {
+          "type": ["string", "null"],
+          "minLength": 1,
+          "description": "Pipe-separated evidence types present: ms2_peaks, spectral_match, retention_time."
+        },
+        "adduct": {
+          "type": ["string", "null"],
+          "minLength": 1,
+          "description": "Ion/adduct form, e.g. [M+H]+; null if not reported."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "overall": {
+    "label": "ALL",
+    "n_records": 14333,
+    "structure_id_parseable": {
+      "count": 694,
+      "total": 14333,
+      "rate": 0.04842,
+      "ci95_wilson": [
+        0.045025,
+        0.052056
+      ]
+    },
+    "valid_inchikey": {
+      "count": 0,
+      "total": 14333,
+      "rate": 0.0,
+      "ci95_wilson": [
+        0.0,
+        0.000268
+      ]
+    },
+    "inchikey_smiles_consistent": {
+      "count": 0,
+      "total": 14333,
+      "rate": 0.0,
+      "ci95_wilson": [
+        0.0,
+        0.000268
+      ]
+    },
+    "clean_name": {
+      "count": 13419,
+      "total": 14333,
+      "rate": 0.936231,
+      "ci95_wilson": [
+        0.932113,
+        0.940116
+      ]
+    },
+    "evidence_or_confidence": {
+      "count": 0,
+      "total": 14333,
+      "rate": 0.0,
+      "ci95_wilson": [
+        0.0,
+        0.000268
+      ]
+    },
+    "minimal_reporting_fields": {
+      "count": 0,
+      "total": 14333,
+      "rate": 0.0,
+      "ci95_wilson": [
+        0.0,
+        0.000268
+      ]
+    },
+    "adduct_contaminated_name": {
+      "count": 914,
+      "total": 14333,
+      "rate": 0.063769,
+      "ci95_wilson": [
+        0.059884,
+        0.067887
+      ]
+    },
+    "name_present": {
+      "count": 14333,
+      "total": 14333,
+      "rate": 1.0,
+      "ci95_wilson": [
+        0.999732,
+        1.0
+      ]
+    },
+    "discrepancy_counts": {
+      "structure_not_parseable": 13639,
+      "inchikey_missing_or_invalid": 694
+    },
+    "minimal_fields_completeness": {
+      "count": 0,
+      "total": 14333,
+      "rate": 0.0,
+      "ci95_wilson": [
+        0.0,
+        0.000268
+      ]
+    },
+    "score": {
+      "mean": 10.331,
+      "median": 10,
+      "min": 0,
+      "max": 30,
+      "pct_below_70": {
+        "count": 14333,
+        "total": 14333,
+        "rate": 1.0,
+        "ci95_wilson": [
+          0.999732,
+          1.0
+        ]
+      }
+    },
+    "authority_match_counts": {
+      "not_checked": 14333
+    }
+  },
+  "by_source": {
+    "MetaboLights": {
+      "label": "MetaboLights",
+      "n_records": 14333,
+      "structure_id_parseable": {
+        "count": 694,
+        "total": 14333,
+        "rate": 0.04842,
+        "ci95_wilson": [
+          0.045025,
+          0.052056
+        ]
+      },
+      "valid_inchikey": {
+        "count": 0,
+        "total": 14333,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.000268
+        ]
+      },
+      "inchikey_smiles_consistent": {
+        "count": 0,
+        "total": 14333,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.000268
+        ]
+      },
+      "clean_name": {
+        "count": 13419,
+        "total": 14333,
+        "rate": 0.936231,
+        "ci95_wilson": [
+          0.932113,
+          0.940116
+        ]
+      },
+      "evidence_or_confidence": {
+        "count": 0,
+        "total": 14333,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.000268
+        ]
+      },
+      "minimal_reporting_fields": {
+        "count": 0,
+        "total": 14333,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.000268
+        ]
+      },
+      "adduct_contaminated_name": {
+        "count": 914,
+        "total": 14333,
+        "rate": 0.063769,
+        "ci95_wilson": [
+          0.059884,
+          0.067887
+        ]
+      },
+      "name_present": {
+        "count": 14333,
+        "total": 14333,
+        "rate": 1.0,
+        "ci95_wilson": [
+          0.999732,
+          1.0
+        ]
+      },
+      "discrepancy_counts": {
+        "structure_not_parseable": 13639,
+        "inchikey_missing_or_invalid": 694
+      },
+      "minimal_fields_completeness": {
+        "count": 0,
+        "total": 14333,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.000268
+        ]
+      },
+      "score": {
+        "mean": 10.331,
+        "median": 10,
+        "min": 0,
+        "max": 30,
+        "pct_below_70": {
+          "count": 14333,
+          "total": 14333,
+          "rate": 1.0,
+          "ci95_wilson": [
+            0.999732,
+            1.0
+          ]
+        }
+      },
+      "authority_match_counts": {
+        "not_checked": 14333
+      }
+    }
+  },
+  "weights": {
+    "structure_id_parseable": 20,
+    "valid_inchikey": 20,
+    "inchikey_smiles_consistent": 30,
+    "clean_name": 10,
+    "evidence_or_confidence": 10,
+    "minimal_reporting_fields": 10
+  }
+}

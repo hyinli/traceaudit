@@ -1,0 +1,28 @@
+# Discussion — Limitations and Two-Axis Reporting (working draft, Analytical Chemistry)
+
+## Why a composite score was not retained
+
+A pre-specified use case for `traceaudit` was to test whether a single weighted traceability score could flag annotations that lead to incorrect MS/MS stereoisomer hits. It could not. Against 14,141 leave-one-out queries, the score yielded an AUC of 0.541 for retained-stereochemistry misannotation and 0.482 for misannotation newly introduced by stereo stripping; thresholding at ≥90 retained 84.84% of queries with 56.61% misannotation versus 62.78% in the excluded set. The mechanistic reason is that the score penalizes SMILES stereochemistry loss, but the retrieval index and ground truth are anchored to the deposited InChIKey; penalized records are also enriched in stereoisomer-dense collision bins, where spectra are intrinsically harder to distinguish. A single weighted sum therefore conflates metadata completeness with spectral discriminability. We report the negative calibration result explicitly and replace the score-as-filter claim with a two-axis report: (i) field-level discrepancy category and eight minimal reporting fields, and (ii) spectral discriminability and collision risk, operationalized as candidate stereoisomer count and within- versus cross-key cosine distributions. This is consistent with prior observations that harmonized identification scoring requires explicit calibration against analytical ground truth [9].
+
+## Limitations
+
+1. **No instrumental reference-standard confirmation.** The leave-one-out evaluation uses the deposited InChIKey as both retrieval index and ground-truth label. The measured effect quantifies internal consistency between annotation metadata and spectral retrieval, not absolute chemical correctness; orthogonal confirmation with authenticated stereoisomer standards was outside the scope of this data-only study.
+2. **Potential circularity in GNPS2 InChIKeys.** GNPS2 `inchikey` values may be derived internally from deposited SMILES rather than independently curated. Consequently, `R_repro_stereo` (86.74% across independent libraries) should be interpreted as an upper bound on cross-source stereo reproducibility, and correctness attribution relies on the PubChem case–control analysis rather than on `R_repro` alone.
+3. **Name reproducibility depends on normalization conventions.** `R_repro_name` was 44.43% across independent GNPS2 libraries, substantially lower than stereo-key reproducibility. Synonyms, adduct notations, and library-specific naming habits all lower this value; the reported figure is specific to the deterministic normalization implemented in `traceaudit` and is not a universal constant.
+4. **Collision-energy stratification is not estimable.** MassBank `COLLISION_ENERGY` strings are heterogeneous across contributors (e.g., `30(NCE)`, `35 eV`, `20; 30; 40`), yielding zero queries with ≥2 distinct complete keys sharing a digitized collision energy within the same stereoisomer bin. No collision-energy-matched estimate is reported.
+5. **Limited coverage of published annotation tables.** The MetaboLights MAF audit covers four public studies, 11 tables, and 14,333 rows. The near-total absence of valid InChIKeys and explicit confidence levels in that sample demonstrates the risk, but its prevalence across all published metabolomics studies remains unquantified.
+6. **Library-intersection scope.** Of 2,861,777 GNPS2 spectra, 310,508 carried a valid InChIKey whose connectivity layer matched MassBank; the 5,552 independent-library shared connectivity keys represent the intersection of the two resources, not their full contents.
+
+## Relation to prior curation and reporting efforts
+
+The two-layer key framework of Deng et al. [4] organizes identifiers and MS/MS evidence by connectivity and stereo layers; our audit is complementary because it evaluates the integrity of the underlying fields rather than providing a curation target schema. Matchms-based library cleaning [10] and mzTab-M reporting [11] address reproducible spectral processing and standardized reporting, respectively; `traceaudit` supplies a field-level checker and a machine-readable eight-field minimal report with an explicit crosswalk to mzTab-M SML/SMF/SME columns. Crucially, the composite score is not mapped to `reliability` or `best_id_confidence_value`, because it is not a calibrated identification confidence measure.
+
+## Data and software availability statement (template)
+
+All source data, processed tables, numerical results, and figures are available in the project repository at `[repository URL to be inserted]`. The `traceaudit` package (v0.1.0, MIT license) is installable from PyPI/GitHub and archived at Zenodo under DOI `[DOI to be inserted after Zenodo deposition]`. Deterministic scripts reproduce every reported statistic and figure; the eight minimal reporting fields are specified by a JSON Schema and mapped to HUPO-PSI mzTab-M 2.0-M/2.1. No DOI is claimed prior to successful deposition.
+
+## References added in this section
+
+9. Alygizakis N, et al. Towards a Harmonized Identification Scoring System in LC-HRMS/MS Based Non-Target Screening (NTS) of Emerging Contaminants. *TrAC Trends Anal. Chem.* 2023;159:116944. doi:10.1016/j.trac.2023.116944
+10. Hecht M, et al. Reproducible MS/MS Library Cleaning Pipeline in Matchms. *J. Cheminformatics* 2024;16:88. doi:10.1186/s13321-024-00878-1
+11. Hoffmann N, et al. mzTab-M: A Data Standard for Sharing Quantitative Results in Mass Spectrometry Metabolomics. *Anal. Chem.* 2019;91(5):3302–3310. doi:10.1021/acs.analchem.8b04310

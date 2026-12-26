@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "traceaudit"
+version = "0.1.0"
+description = "Deterministic traceability auditing for nontargeted HRMS compound annotations"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Traceability Audit Contributors" }]
+keywords = ["HRMS", "metabolomics", "InChIKey", "SMILES", "annotation traceability", "mass spectrometry"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Topic :: Scientific/Engineering :: Chemistry",
+]
+dependencies = ["rdkit>=2023.3"]
+
+[project.optional-dependencies]
+dev = ["build>=1.0", "jsonschema>=4.0", "wheel"]
+full = ["ijson>=3.2"]
+
+[project.scripts]
+traceaudit = "traceaudit.__main__:main"
+
+[tool.setuptools]
+packages = ["traceaudit"]
+
+[tool.setuptools.package-data]
+traceaudit = ["py.typed"]

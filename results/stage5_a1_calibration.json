@@ -1,0 +1,716 @@
+{
+  "configuration": {
+    "bin_da": 0.01,
+    "transform": "sqrt",
+    "seed": 42,
+    "max_spectra_per_key": 8,
+    "denominator": "strict: >=2 distinct candidate keys after leave-one-out",
+    "alignment_key": "MassBank ACCESSION (record_id)"
+  },
+  "n_queries": 14141,
+  "n_aligned_with_audit": 14141,
+  "overall": {
+    "n": 14141,
+    "retained_misannotation": {
+      "count": 5062,
+      "total": 14141,
+      "rate": 0.357966,
+      "ci95_wilson": [
+        0.350104,
+        0.365905
+      ]
+    },
+    "stripped_misannotation": {
+      "count": 8137,
+      "total": 14141,
+      "rate": 0.575419,
+      "ci95_wilson": [
+        0.567253,
+        0.583544
+      ]
+    },
+    "new_misannotation_from_stripping": {
+      "count": 5010,
+      "total": 14141,
+      "rate": 0.354289,
+      "ci95_wilson": [
+        0.346446,
+        0.362211
+      ]
+    },
+    "corrected_by_stripping": {
+      "count": 1935,
+      "total": 14141,
+      "rate": 0.136836,
+      "ci95_wilson": [
+        0.13127,
+        0.142599
+      ]
+    },
+    "net_drop_pp": 21.745,
+    "mcnemar_exact_p_two_sided": 2.438e-308
+  },
+  "by_discrepancy": {
+    "consistent": {
+      "n": 12350,
+      "retained_misannotation": {
+        "count": 4213,
+        "total": 12350,
+        "rate": 0.341134,
+        "ci95_wilson": [
+          0.332823,
+          0.349543
+        ]
+      },
+      "stripped_misannotation": {
+        "count": 6992,
+        "total": 12350,
+        "rate": 0.566154,
+        "ci95_wilson": [
+          0.557394,
+          0.574873
+        ]
+      },
+      "new_misannotation_from_stripping": {
+        "count": 4460,
+        "total": 12350,
+        "rate": 0.361134,
+        "ci95_wilson": [
+          0.352707,
+          0.369647
+        ]
+      },
+      "corrected_by_stripping": {
+        "count": 1681,
+        "total": 12350,
+        "rate": 0.136113,
+        "ci95_wilson": [
+          0.130179,
+          0.142274
+        ]
+      },
+      "net_drop_pp": 22.502,
+      "mcnemar_exact_p_two_sided": 2.005e-285
+    },
+    "stereo_lost_in_deposited_inchikey": {
+      "n": 6,
+      "retained_misannotation": {
+        "count": 1,
+        "total": 6,
+        "rate": 0.166667,
+        "ci95_wilson": [
+          0.030053,
+          0.563503
+        ]
+      },
+      "stripped_misannotation": {
+        "count": 1,
+        "total": 6,
+        "rate": 0.166667,
+        "ci95_wilson": [
+          0.030053,
+          0.563503
+        ]
+      },
+      "new_misannotation_from_stripping": {
+        "count": 1,
+        "total": 6,
+        "rate": 0.166667,
+        "ci95_wilson": [
+          0.030053,
+          0.563503
+        ]
+      },
+      "corrected_by_stripping": {
+        "count": 1,
+        "total": 6,
+        "rate": 0.166667,
+        "ci95_wilson": [
+          0.030053,
+          0.563503
+        ]
+      },
+      "net_drop_pp": 0.0,
+      "mcnemar_exact_p_two_sided": 1.5
+    },
+    "stereo_lost_in_deposited_smiles": {
+      "n": 1663,
+      "retained_misannotation": {
+        "count": 777,
+        "total": 1663,
+        "rate": 0.467228,
+        "ci95_wilson": [
+          0.443352,
+          0.491255
+        ]
+      },
+      "stripped_misannotation": {
+        "count": 1072,
+        "total": 1663,
+        "rate": 0.644618,
+        "ci95_wilson": [
+          0.621305,
+          0.667265
+        ]
+      },
+      "new_misannotation_from_stripping": {
+        "count": 525,
+        "total": 1663,
+        "rate": 0.315695,
+        "ci95_wilson": [
+          0.293802,
+          0.338436
+        ]
+      },
+      "corrected_by_stripping": {
+        "count": 230,
+        "total": 1663,
+        "rate": 0.138304,
+        "ci95_wilson": [
+          0.122544,
+          0.155732
+        ]
+      },
+      "net_drop_pp": 17.739,
+      "mcnemar_exact_p_two_sided": 2.183e-27
+    },
+    "stereo_value_conflict": {
+      "n": 122,
+      "retained_misannotation": {
+        "count": 71,
+        "total": 122,
+        "rate": 0.581967,
+        "ci95_wilson": [
+          0.493252,
+          0.665678
+        ]
+      },
+      "stripped_misannotation": {
+        "count": 72,
+        "total": 122,
+        "rate": 0.590164,
+        "ci95_wilson": [
+          0.501441,
+          0.673382
+        ]
+      },
+      "new_misannotation_from_stripping": {
+        "count": 24,
+        "total": 122,
+        "rate": 0.196721,
+        "ci95_wilson": [
+          0.135911,
+          0.276047
+        ]
+      },
+      "corrected_by_stripping": {
+        "count": 23,
+        "total": 122,
+        "rate": 0.188525,
+        "ci95_wilson": [
+          0.129037,
+          0.267028
+        ]
+      },
+      "net_drop_pp": 0.82,
+      "mcnemar_exact_p_two_sided": 1.0
+    }
+  },
+  "by_score": {
+    "50": {
+      "n": 56,
+      "retained_misannotation": {
+        "count": 30,
+        "total": 56,
+        "rate": 0.535714,
+        "ci95_wilson": [
+          0.407042,
+          0.659801
+        ]
+      },
+      "stripped_misannotation": {
+        "count": 34,
+        "total": 56,
+        "rate": 0.607143,
+        "ci95_wilson": [
+          0.476334,
+          0.724196
+        ]
+      },
+      "new_misannotation_from_stripping": {
+        "count": 12,
+        "total": 56,
+        "rate": 0.214286,
+        "ci95_wilson": [
+          0.127059,
+          0.338195
+        ]
+      },
+      "corrected_by_stripping": {
+        "count": 8,
+        "total": 56,
+        "rate": 0.142857,
+        "ci95_wilson": [
+          0.074208,
+          0.257359
+        ]
+      },
+      "net_drop_pp": 7.143,
+      "mcnemar_exact_p_two_sided": 0.5034
+    },
+    "60": {
+      "n": 1730,
+      "retained_misannotation": {
+        "count": 816,
+        "total": 1730,
+        "rate": 0.471676,
+        "ci95_wilson": [
+          0.448242,
+          0.495236
+        ]
+      },
+      "stripped_misannotation": {
+        "count": 1108,
+        "total": 1730,
+        "rate": 0.640462,
+        "ci95_wilson": [
+          0.617562,
+          0.662741
+        ]
+      },
+      "new_misannotation_from_stripping": {
+        "count": 537,
+        "total": 1730,
+        "rate": 0.310405,
+        "ci95_wilson": [
+          0.289043,
+          0.332606
+        ]
+      },
+      "corrected_by_stripping": {
+        "count": 245,
+        "total": 1730,
+        "rate": 0.141618,
+        "ci95_wilson": [
+          0.125982,
+          0.158843
+        ]
+      },
+      "net_drop_pp": 16.879,
+      "mcnemar_exact_p_two_sided": 6.184e-26
+    },
+    "70": {
+      "n": 5,
+      "retained_misannotation": {
+        "count": 3,
+        "total": 5,
+        "rate": 0.6,
+        "ci95_wilson": [
+          0.230724,
+          0.882379
+        ]
+      },
+      "stripped_misannotation": {
+        "count": 3,
+        "total": 5,
+        "rate": 0.6,
+        "ci95_wilson": [
+          0.230724,
+          0.882379
+        ]
+      },
+      "new_misannotation_from_stripping": {
+        "count": 1,
+        "total": 5,
+        "rate": 0.2,
+        "ci95_wilson": [
+          0.036224,
+          0.624465
+        ]
+      },
+      "corrected_by_stripping": {
+        "count": 1,
+        "total": 5,
+        "rate": 0.2,
+        "ci95_wilson": [
+          0.036224,
+          0.624465
+        ]
+      },
+      "net_drop_pp": 0.0,
+      "mcnemar_exact_p_two_sided": 1.5
+    },
+    "80": {
+      "n": 353,
+      "retained_misannotation": {
+        "count": 217,
+        "total": 353,
+        "rate": 0.614731,
+        "ci95_wilson": [
+          0.562987,
+          0.664004
+        ]
+      },
+      "stripped_misannotation": {
+        "count": 201,
+        "total": 353,
+        "rate": 0.569405,
+        "ci95_wilson": [
+          0.517277,
+          0.620039
+        ]
+      },
+      "new_misannotation_from_stripping": {
+        "count": 72,
+        "total": 353,
+        "rate": 0.203966,
+        "ci95_wilson": [
+          0.165224,
+          0.249082
+        ]
+      },
+      "corrected_by_stripping": {
+        "count": 88,
+        "total": 353,
+        "rate": 0.249292,
+        "ci95_wilson": [
+          0.207025,
+          0.296957
+        ]
+      },
+      "net_drop_pp": -4.533,
+      "mcnemar_exact_p_two_sided": 0.2356
+    },
+    "90": {
+      "n": 8529,
+      "retained_misannotation": {
+        "count": 2812,
+        "total": 8529,
+        "rate": 0.329699,
+        "ci95_wilson": [
+          0.3198,
+          0.33975
+        ]
+      },
+      "stripped_misannotation": {
+        "count": 4821,
+        "total": 8529,
+        "rate": 0.565248,
+        "ci95_wilson": [
+          0.5547,
+          0.575737
+        ]
+      },
+      "new_misannotation_from_stripping": {
+        "count": 3142,
+        "total": 8529,
+        "rate": 0.36839,
+        "ci95_wilson": [
+          0.358214,
+          0.378684
+        ]
+      },
+      "corrected_by_stripping": {
+        "count": 1133,
+        "total": 8529,
+        "rate": 0.132841,
+        "ci95_wilson": [
+          0.125803,
+          0.140209
+        ]
+      },
+      "net_drop_pp": 23.555,
+      "mcnemar_exact_p_two_sided": 2.089e-215
+    },
+    "100": {
+      "n": 3468,
+      "retained_misannotation": {
+        "count": 1184,
+        "total": 3468,
+        "rate": 0.341407,
+        "ci95_wilson": [
+          0.325809,
+          0.357357
+        ]
+      },
+      "stripped_misannotation": {
+        "count": 1970,
+        "total": 3468,
+        "rate": 0.568051,
+        "ci95_wilson": [
+          0.551498,
+          0.584453
+        ]
+      },
+      "new_misannotation_from_stripping": {
+        "count": 1246,
+        "total": 3468,
+        "rate": 0.359285,
+        "ci95_wilson": [
+          0.34348,
+          0.375401
+        ]
+      },
+      "corrected_by_stripping": {
+        "count": 460,
+        "total": 3468,
+        "rate": 0.132641,
+        "ci95_wilson": [
+          0.121758,
+          0.144338
+        ]
+      },
+      "net_drop_pp": 22.664,
+      "mcnemar_exact_p_two_sided": 1.423e-83
+    }
+  },
+  "screening_thresholds": [
+    {
+      "min_score": 100,
+      "coverage": {
+        "count": 3468,
+        "total": 14141,
+        "rate": 0.245244,
+        "ci95_wilson": [
+          0.238223,
+          0.252404
+        ]
+      },
+      "kept_stripped_misannotation": {
+        "count": 1970,
+        "total": 3468,
+        "rate": 0.568051,
+        "ci95_wilson": [
+          0.551498,
+          0.584453
+        ]
+      },
+      "excluded_stripped_misannotation": {
+        "count": 6167,
+        "total": 10673,
+        "rate": 0.577813,
+        "ci95_wilson": [
+          0.568417,
+          0.587154
+        ]
+      },
+      "kept_retained_misannotation": {
+        "count": 1184,
+        "total": 3468,
+        "rate": 0.341407,
+        "ci95_wilson": [
+          0.325809,
+          0.357357
+        ]
+      },
+      "kept_new_misannotation_from_stripping": {
+        "count": 1246,
+        "total": 3468,
+        "rate": 0.359285,
+        "ci95_wilson": [
+          0.34348,
+          0.375401
+        ]
+      }
+    },
+    {
+      "min_score": 90,
+      "coverage": {
+        "count": 11997,
+        "total": 14141,
+        "rate": 0.848384,
+        "ci95_wilson": [
+          0.842378,
+          0.854201
+        ]
+      },
+      "kept_stripped_misannotation": {
+        "count": 6791,
+        "total": 11997,
+        "rate": 0.566058,
+        "ci95_wilson": [
+          0.55717,
+          0.574904
+        ]
+      },
+      "excluded_stripped_misannotation": {
+        "count": 1346,
+        "total": 2144,
+        "rate": 0.627799,
+        "ci95_wilson": [
+          0.607126,
+          0.648014
+        ]
+      },
+      "kept_retained_misannotation": {
+        "count": 3996,
+        "total": 11997,
+        "rate": 0.333083,
+        "ci95_wilson": [
+          0.324704,
+          0.341569
+        ]
+      },
+      "kept_new_misannotation_from_stripping": {
+        "count": 4388,
+        "total": 11997,
+        "rate": 0.365758,
+        "ci95_wilson": [
+          0.357184,
+          0.374418
+        ]
+      }
+    },
+    {
+      "min_score": 80,
+      "coverage": {
+        "count": 12350,
+        "total": 14141,
+        "rate": 0.873347,
+        "ci95_wilson": [
+          0.867764,
+          0.878727
+        ]
+      },
+      "kept_stripped_misannotation": {
+        "count": 6992,
+        "total": 12350,
+        "rate": 0.566154,
+        "ci95_wilson": [
+          0.557394,
+          0.574873
+        ]
+      },
+      "excluded_stripped_misannotation": {
+        "count": 1145,
+        "total": 1791,
+        "rate": 0.639308,
+        "ci95_wilson": [
+          0.616792,
+          0.661227
+        ]
+      },
+      "kept_retained_misannotation": {
+        "count": 4213,
+        "total": 12350,
+        "rate": 0.341134,
+        "ci95_wilson": [
+          0.332823,
+          0.349543
+        ]
+      },
+      "kept_new_misannotation_from_stripping": {
+        "count": 4460,
+        "total": 12350,
+        "rate": 0.361134,
+        "ci95_wilson": [
+          0.352707,
+          0.369647
+        ]
+      }
+    },
+    {
+      "min_score": 70,
+      "coverage": {
+        "count": 12355,
+        "total": 14141,
+        "rate": 0.873701,
+        "ci95_wilson": [
+          0.868124,
+          0.879074
+        ]
+      },
+      "kept_stripped_misannotation": {
+        "count": 6995,
+        "total": 12355,
+        "rate": 0.566168,
+        "ci95_wilson": [
+          0.557409,
+          0.574885
+        ]
+      },
+      "excluded_stripped_misannotation": {
+        "count": 1142,
+        "total": 1786,
+        "rate": 0.639418,
+        "ci95_wilson": [
+          0.616871,
+          0.661366
+        ]
+      },
+      "kept_retained_misannotation": {
+        "count": 4216,
+        "total": 12355,
+        "rate": 0.341238,
+        "ci95_wilson": [
+          0.332929,
+          0.349647
+        ]
+      },
+      "kept_new_misannotation_from_stripping": {
+        "count": 4461,
+        "total": 12355,
+        "rate": 0.361068,
+        "ci95_wilson": [
+          0.352643,
+          0.36958
+        ]
+      }
+    },
+    {
+      "min_score": 60,
+      "coverage": {
+        "count": 14085,
+        "total": 14141,
+        "rate": 0.99604,
+        "ci95_wilson": [
+          0.994861,
+          0.996949
+        ]
+      },
+      "kept_stripped_misannotation": {
+        "count": 8103,
+        "total": 14085,
+        "rate": 0.575293,
+        "ci95_wilson": [
+          0.56711,
+          0.583434
+        ]
+      },
+      "excluded_stripped_misannotation": {
+        "count": 34,
+        "total": 56,
+        "rate": 0.607143,
+        "ci95_wilson": [
+          0.476334,
+          0.724196
+        ]
+      },
+      "kept_retained_misannotation": {
+        "count": 5032,
+        "total": 14085,
+        "rate": 0.357259,
+        "ci95_wilson": [
+          0.349386,
+          0.365211
+        ]
+      },
+      "kept_new_misannotation_from_stripping": {
+        "count": 4998,
+        "total": 14085,
+        "rate": 0.354846,
+        "ci95_wilson": [
+          0.346984,
+          0.362786
+        ]
+      }
+    }
+  ],
+  "predictive_performance": {
+    "auc_low_score_for_stripped_misannotation": 0.515827,
+    "auc_low_score_for_retained_misannotation": 0.541246,
+    "auc_low_score_for_new_misannotation_from_stripping": 0.482298,
+    "brier_empirical_score_bins_stripped_misannotation": 0.243714
+  },
+  "interpretation_caveat": "Audit scores reflect metadata completeness, not MS2 spectral quality; a low score may flag correct stereo keys whose SMILES lost stereo, so screening must be evaluated on measured misannotation, not assumed beneficial."
+}

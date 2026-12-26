@@ -1,0 +1,134 @@
+{
+  "n_queries": 14141,
+  "defect_vs_consistent_retained_misannotation": {
+    "defect": {
+      "count": 777,
+      "total": 1663,
+      "rate": 0.467228,
+      "ci95_wilson": [
+        0.443352,
+        0.491255
+      ]
+    },
+    "consistent": {
+      "count": 4213,
+      "total": 12350,
+      "rate": 0.341134,
+      "ci95_wilson": [
+        0.332823,
+        0.349543
+      ]
+    },
+    "test": {
+      "diff_pp": 12.609,
+      "z": 10.0813,
+      "p_two_sided": 6.686e-24
+    }
+  },
+  "by_candidate_key_count": {
+    "2": {
+      "n": 10235,
+      "defect_retained_misannotation": {
+        "count": 346,
+        "total": 911,
+        "rate": 0.379802,
+        "ci95_wilson": [
+          0.348853,
+          0.411761
+        ]
+      },
+      "consistent_retained_misannotation": {
+        "count": 2767,
+        "total": 9243,
+        "rate": 0.299362,
+        "ci95_wilson": [
+          0.29011,
+          0.30878
+        ]
+      },
+      "diff": {
+        "diff_pp": 8.044,
+        "z": 5.024,
+        "p_two_sided": 5.059e-07
+      },
+      "auc_low_score_for_retained_err": 0.521987
+    },
+    "3": {
+      "n": 2336,
+      "defect_retained_misannotation": {
+        "count": 147,
+        "total": 308,
+        "rate": 0.477273,
+        "ci95_wilson": [
+          0.422115,
+          0.532991
+        ]
+      },
+      "consistent_retained_misannotation": {
+        "count": 852,
+        "total": 2015,
+        "rate": 0.422829,
+        "ci95_wilson": [
+          0.401426,
+          0.444525
+        ]
+      },
+      "diff": {
+        "diff_pp": 5.444,
+        "z": 1.7975,
+        "p_two_sided": 0.07226
+      },
+      "auc_low_score_for_retained_err": 0.533759
+    },
+    "4+": {
+      "n": 1570,
+      "defect_retained_misannotation": {
+        "count": 284,
+        "total": 444,
+        "rate": 0.63964,
+        "ci95_wilson": [
+          0.59396,
+          0.682923
+        ]
+      },
+      "consistent_retained_misannotation": {
+        "count": 594,
+        "total": 1092,
+        "rate": 0.543956,
+        "ci95_wilson": [
+          0.514313,
+          0.573291
+        ]
+      },
+      "diff": {
+        "diff_pp": 9.568,
+        "z": 3.4354,
+        "p_two_sided": 0.0005917
+      },
+      "auc_low_score_for_retained_err": 0.549789
+    }
+  },
+  "feature_predictive_performance": {
+    "low_traceaudit_score": {
+      "auc_retained_misannotation": 0.541246,
+      "auc_stripped_misannotation": 0.515827,
+      "auc_new_misannotation_from_stripping": 0.482298
+    },
+    "n_candidate_keys": {
+      "auc_retained_misannotation": 0.586557,
+      "auc_stripped_misannotation": 0.595202,
+      "auc_new_misannotation_from_stripping": 0.501958
+    },
+    "best_cosine": {
+      "auc_retained_misannotation": 0.533818,
+      "auc_stripped_misannotation": 0.504132,
+      "auc_new_misannotation_from_stripping": 0.483359
+    },
+    "negative_best_cosine": {
+      "auc_retained_misannotation": 0.466182,
+      "auc_stripped_misannotation": 0.495868,
+      "auc_new_misannotation_from_stripping": 0.516641
+    }
+  },
+  "conclusion": "Composite traceaudit score does not calibrate empirical MS2 misannotation (AUC~0.52); the specific discrepancy class (SMILES stereo loss) and collision/cosine features carry the signal, supporting a two-axis audit (metadata integrity + spectral discriminability) rather than a single scalar score."
+}

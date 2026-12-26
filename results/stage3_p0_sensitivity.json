@@ -1,0 +1,630 @@
+{
+  "date_utc": "2026-12-26T08:07:42.121875+00:00",
+  "hypothesis": "H1: stereo-stripping accuracy drop is independent of spectral similarity parameters",
+  "n_retained_spectra": 19308,
+  "seed": 42,
+  "configs": {
+    "cosine_bin0.005_sqrt": {
+      "n_scored_queries": 13516,
+      "stereo_retained_top1_accuracy": {
+        "count": 8646,
+        "total": 13516,
+        "rate": 0.639686,
+        "ci95_wilson": [
+          0.631554,
+          0.647739
+        ]
+      },
+      "stereo_stripped_random_tiebreak_accuracy": {
+        "count": 5764,
+        "total": 13516,
+        "rate": 0.426458,
+        "ci95_wilson": [
+          0.418142,
+          0.434815
+        ]
+      },
+      "accuracy_drop_pp": 21.323,
+      "mcnemar_exact_p_two_sided": 2.018e-285,
+      "discordance": {
+        "both_correct": 3911,
+        "retained_only": 4735,
+        "stripped_only": 1853,
+        "neither": 3017
+      },
+      "experiment_A": {
+        "cross_pairs": 40711,
+        "cross_ge_0.80": {
+          "count": 4972,
+          "total": 40711,
+          "rate": 0.122129,
+          "ci95_wilson": [
+            0.118984,
+            0.125346
+          ]
+        },
+        "same_key_pairs": 34693,
+        "same_ge_0.80": {
+          "count": 7069,
+          "total": 34693,
+          "rate": 0.203759,
+          "ci95_wilson": [
+            0.199553,
+            0.20803
+          ]
+        }
+      }
+    },
+    "cosine_bin0.005_raw": {
+      "n_scored_queries": 13516,
+      "stereo_retained_top1_accuracy": {
+        "count": 8268,
+        "total": 13516,
+        "rate": 0.611719,
+        "ci95_wilson": [
+          0.603473,
+          0.619903
+        ]
+      },
+      "stereo_stripped_random_tiebreak_accuracy": {
+        "count": 5764,
+        "total": 13516,
+        "rate": 0.426458,
+        "ci95_wilson": [
+          0.418142,
+          0.434815
+        ]
+      },
+      "accuracy_drop_pp": 18.526,
+      "mcnemar_exact_p_two_sided": 9.009e-217,
+      "discordance": {
+        "both_correct": 3761,
+        "retained_only": 4507,
+        "stripped_only": 2003,
+        "neither": 3245
+      },
+      "experiment_A": {
+        "cross_pairs": 40711,
+        "cross_ge_0.80": {
+          "count": 7821,
+          "total": 40711,
+          "rate": 0.19211,
+          "ci95_wilson": [
+            0.188312,
+            0.195966
+          ]
+        },
+        "same_key_pairs": 34693,
+        "same_ge_0.80": {
+          "count": 9330,
+          "total": 34693,
+          "rate": 0.26893,
+          "ci95_wilson": [
+            0.26429,
+            0.273622
+          ]
+        }
+      }
+    },
+    "cosine_bin0.005_log1p": {
+      "n_scored_queries": 13516,
+      "stereo_retained_top1_accuracy": {
+        "count": 9162,
+        "total": 13516,
+        "rate": 0.677863,
+        "ci95_wilson": [
+          0.669936,
+          0.68569
+        ]
+      },
+      "stereo_stripped_random_tiebreak_accuracy": {
+        "count": 5764,
+        "total": 13516,
+        "rate": 0.426458,
+        "ci95_wilson": [
+          0.418142,
+          0.434815
+        ]
+      },
+      "accuracy_drop_pp": 25.141,
+      "mcnemar_exact_p_two_sided": 0.0,
+      "discordance": {
+        "both_correct": 4144,
+        "retained_only": 5018,
+        "stripped_only": 1620,
+        "neither": 2734
+      },
+      "experiment_A": {
+        "cross_pairs": 40711,
+        "cross_ge_0.80": {
+          "count": 2511,
+          "total": 40711,
+          "rate": 0.061679,
+          "ci95_wilson": [
+            0.059383,
+            0.064057
+          ]
+        },
+        "same_key_pairs": 34693,
+        "same_ge_0.80": {
+          "count": 4162,
+          "total": 34693,
+          "rate": 0.119967,
+          "ci95_wilson": [
+            0.11659,
+            0.123428
+          ]
+        }
+      }
+    },
+    "cosine_bin0.01_sqrt": {
+      "n_scored_queries": 14141,
+      "stereo_retained_top1_accuracy": {
+        "count": 9079,
+        "total": 14141,
+        "rate": 0.642034,
+        "ci95_wilson": [
+          0.634095,
+          0.649896
+        ]
+      },
+      "stereo_stripped_random_tiebreak_accuracy": {
+        "count": 6004,
+        "total": 14141,
+        "rate": 0.424581,
+        "ci95_wilson": [
+          0.416456,
+          0.432747
+        ]
+      },
+      "accuracy_drop_pp": 21.745,
+      "mcnemar_exact_p_two_sided": 2.438e-308,
+      "discordance": {
+        "both_correct": 4069,
+        "retained_only": 5010,
+        "stripped_only": 1935,
+        "neither": 3127
+      },
+      "experiment_A": {
+        "cross_pairs": 44541,
+        "cross_ge_0.80": {
+          "count": 5593,
+          "total": 44541,
+          "rate": 0.12557,
+          "ci95_wilson": [
+            0.122525,
+            0.128679
+          ]
+        },
+        "same_key_pairs": 36100,
+        "same_ge_0.80": {
+          "count": 7822,
+          "total": 36100,
+          "rate": 0.216676,
+          "ci95_wilson": [
+            0.212456,
+            0.220956
+          ]
+        }
+      }
+    },
+    "cosine_bin0.01_raw": {
+      "n_scored_queries": 14141,
+      "stereo_retained_top1_accuracy": {
+        "count": 8691,
+        "total": 14141,
+        "rate": 0.614596,
+        "ci95_wilson": [
+          0.606544,
+          0.622585
+        ]
+      },
+      "stereo_stripped_random_tiebreak_accuracy": {
+        "count": 6004,
+        "total": 14141,
+        "rate": 0.424581,
+        "ci95_wilson": [
+          0.416456,
+          0.432747
+        ]
+      },
+      "accuracy_drop_pp": 19.001,
+      "mcnemar_exact_p_two_sided": 3.552e-236,
+      "discordance": {
+        "both_correct": 3907,
+        "retained_only": 4784,
+        "stripped_only": 2097,
+        "neither": 3353
+      },
+      "experiment_A": {
+        "cross_pairs": 44541,
+        "cross_ge_0.80": {
+          "count": 8618,
+          "total": 44541,
+          "rate": 0.193485,
+          "ci95_wilson": [
+            0.189843,
+            0.19718
+          ]
+        },
+        "same_key_pairs": 36100,
+        "same_ge_0.80": {
+          "count": 9988,
+          "total": 36100,
+          "rate": 0.276676,
+          "ci95_wilson": [
+            0.272085,
+            0.281314
+          ]
+        }
+      }
+    },
+    "cosine_bin0.01_log1p": {
+      "n_scored_queries": 14141,
+      "stereo_retained_top1_accuracy": {
+        "count": 9656,
+        "total": 14141,
+        "rate": 0.682837,
+        "ci95_wilson": [
+          0.675118,
+          0.690457
+        ]
+      },
+      "stereo_stripped_random_tiebreak_accuracy": {
+        "count": 6004,
+        "total": 14141,
+        "rate": 0.424581,
+        "ci95_wilson": [
+          0.416456,
+          0.432747
+        ]
+      },
+      "accuracy_drop_pp": 25.826,
+      "mcnemar_exact_p_two_sided": 0.0,
+      "discordance": {
+        "both_correct": 4331,
+        "retained_only": 5325,
+        "stripped_only": 1673,
+        "neither": 2812
+      },
+      "experiment_A": {
+        "cross_pairs": 44541,
+        "cross_ge_0.80": {
+          "count": 2715,
+          "total": 44541,
+          "rate": 0.060955,
+          "ci95_wilson": [
+            0.058771,
+            0.063215
+          ]
+        },
+        "same_key_pairs": 36100,
+        "same_ge_0.80": {
+          "count": 4606,
+          "total": 36100,
+          "rate": 0.12759,
+          "ci95_wilson": [
+            0.124188,
+            0.131071
+          ]
+        }
+      }
+    },
+    "cosine_bin0.02_sqrt": {
+      "n_scored_queries": 14789,
+      "stereo_retained_top1_accuracy": {
+        "count": 9569,
+        "total": 14789,
+        "rate": 0.647035,
+        "ci95_wilson": [
+          0.639296,
+          0.654698
+        ]
+      },
+      "stereo_stripped_random_tiebreak_accuracy": {
+        "count": 6272,
+        "total": 14789,
+        "rate": 0.424099,
+        "ci95_wilson": [
+          0.416155,
+          0.432083
+        ]
+      },
+      "accuracy_drop_pp": 22.294,
+      "mcnemar_exact_p_two_sided": 0.0,
+      "discordance": {
+        "both_correct": 4284,
+        "retained_only": 5285,
+        "stripped_only": 1988,
+        "neither": 3232
+      },
+      "experiment_A": {
+        "cross_pairs": 49859,
+        "cross_ge_0.80": {
+          "count": 6275,
+          "total": 49859,
+          "rate": 0.125855,
+          "ci95_wilson": [
+            0.122972,
+            0.128795
+          ]
+        },
+        "same_key_pairs": 37575,
+        "same_ge_0.80": {
+          "count": 8674,
+          "total": 37575,
+          "rate": 0.230845,
+          "ci95_wilson": [
+            0.226612,
+            0.235133
+          ]
+        }
+      }
+    },
+    "cosine_bin0.02_raw": {
+      "n_scored_queries": 14789,
+      "stereo_retained_top1_accuracy": {
+        "count": 9139,
+        "total": 14789,
+        "rate": 0.617959,
+        "ci95_wilson": [
+          0.610099,
+          0.625759
+        ]
+      },
+      "stereo_stripped_random_tiebreak_accuracy": {
+        "count": 6272,
+        "total": 14789,
+        "rate": 0.424099,
+        "ci95_wilson": [
+          0.416155,
+          0.432083
+        ]
+      },
+      "accuracy_drop_pp": 19.386,
+      "mcnemar_exact_p_two_sided": 2.141e-258,
+      "discordance": {
+        "both_correct": 4123,
+        "retained_only": 5016,
+        "stripped_only": 2149,
+        "neither": 3501
+      },
+      "experiment_A": {
+        "cross_pairs": 49859,
+        "cross_ge_0.80": {
+          "count": 9577,
+          "total": 49859,
+          "rate": 0.192082,
+          "ci95_wilson": [
+            0.188648,
+            0.195563
+          ]
+        },
+        "same_key_pairs": 37575,
+        "same_ge_0.80": {
+          "count": 10788,
+          "total": 37575,
+          "rate": 0.287106,
+          "ci95_wilson": [
+            0.282553,
+            0.291702
+          ]
+        }
+      }
+    },
+    "cosine_bin0.02_log1p": {
+      "n_scored_queries": 14789,
+      "stereo_retained_top1_accuracy": {
+        "count": 10200,
+        "total": 14789,
+        "rate": 0.689702,
+        "ci95_wilson": [
+          0.682197,
+          0.697108
+        ]
+      },
+      "stereo_stripped_random_tiebreak_accuracy": {
+        "count": 6272,
+        "total": 14789,
+        "rate": 0.424099,
+        "ci95_wilson": [
+          0.416155,
+          0.432083
+        ]
+      },
+      "accuracy_drop_pp": 26.56,
+      "mcnemar_exact_p_two_sided": 0.0,
+      "discordance": {
+        "both_correct": 4560,
+        "retained_only": 5640,
+        "stripped_only": 1712,
+        "neither": 2877
+      },
+      "experiment_A": {
+        "cross_pairs": 49859,
+        "cross_ge_0.80": {
+          "count": 2938,
+          "total": 49859,
+          "rate": 0.058926,
+          "ci95_wilson": [
+            0.056893,
+            0.061027
+          ]
+        },
+        "same_key_pairs": 37575,
+        "same_ge_0.80": {
+          "count": 5163,
+          "total": 37575,
+          "rate": 0.137405,
+          "ci95_wilson": [
+            0.133961,
+            0.140923
+          ]
+        }
+      }
+    },
+    "modified_cosine_bin0.01_sqrt": {
+      "n_scored_queries": 14141,
+      "stereo_retained_top1_accuracy": {
+        "count": 9079,
+        "total": 14141,
+        "rate": 0.642034,
+        "ci95_wilson": [
+          0.634095,
+          0.649896
+        ]
+      },
+      "stereo_stripped_random_tiebreak_accuracy": {
+        "count": 6004,
+        "total": 14141,
+        "rate": 0.424581,
+        "ci95_wilson": [
+          0.416456,
+          0.432747
+        ]
+      },
+      "accuracy_drop_pp": 21.745,
+      "mcnemar_exact_p_two_sided": 2.438e-308,
+      "discordance": {
+        "both_correct": 4069,
+        "retained_only": 5010,
+        "stripped_only": 1935,
+        "neither": 3127
+      },
+      "experiment_A": {
+        "cross_pairs": 44541,
+        "cross_ge_0.80": {
+          "count": 5593,
+          "total": 44541,
+          "rate": 0.12557,
+          "ci95_wilson": [
+            0.122525,
+            0.128679
+          ]
+        },
+        "same_key_pairs": 36100,
+        "same_ge_0.80": {
+          "count": 7822,
+          "total": 36100,
+          "rate": 0.216676,
+          "ci95_wilson": [
+            0.212456,
+            0.220956
+          ]
+        }
+      }
+    }
+  },
+  "strata_baseline": {
+    "ce_matched": {
+      "n_scored_queries": 0,
+      "stereo_retained_top1_accuracy": {
+        "count": 0,
+        "total": 0,
+        "rate": null,
+        "ci95_wilson": [
+          null,
+          null
+        ]
+      },
+      "stereo_stripped_random_tiebreak_accuracy": {
+        "count": 0,
+        "total": 0,
+        "rate": null,
+        "ci95_wilson": [
+          null,
+          null
+        ]
+      },
+      "accuracy_drop_pp": null,
+      "mcnemar_exact_p_two_sided": null,
+      "discordance": {
+        "both_correct": 0,
+        "retained_only": 0,
+        "stripped_only": 0,
+        "neither": 0
+      },
+      "experiment_A": {
+        "cross_pairs": 0,
+        "cross_ge_0.80": {
+          "count": 0,
+          "total": 0,
+          "rate": null,
+          "ci95_wilson": [
+            null,
+            null
+          ]
+        },
+        "same_key_pairs": 0,
+        "same_ge_0.80": {
+          "count": 0,
+          "total": 0,
+          "rate": null,
+          "ci95_wilson": [
+            null,
+            null
+          ]
+        }
+      }
+    },
+    "instrument_matched": {
+      "n_scored_queries": 8520,
+      "stereo_retained_top1_accuracy": {
+        "count": 5193,
+        "total": 8520,
+        "rate": 0.609507,
+        "ci95_wilson": [
+          0.599101,
+          0.619815
+        ]
+      },
+      "stereo_stripped_random_tiebreak_accuracy": {
+        "count": 3727,
+        "total": 8520,
+        "rate": 0.437441,
+        "ci95_wilson": [
+          0.426938,
+          0.448001
+        ]
+      },
+      "accuracy_drop_pp": 17.207,
+      "mcnemar_exact_p_two_sided": 6.065e-119,
+      "discordance": {
+        "both_correct": 2419,
+        "retained_only": 2774,
+        "stripped_only": 1308,
+        "neither": 2019
+      },
+      "experiment_A": {
+        "cross_pairs": 24050,
+        "cross_ge_0.80": {
+          "count": 3828,
+          "total": 24050,
+          "rate": 0.159168,
+          "ci95_wilson": [
+            0.154599,
+            0.163846
+          ]
+        },
+        "same_key_pairs": 18840,
+        "same_ge_0.80": {
+          "count": 4108,
+          "total": 18840,
+          "rate": 0.218047,
+          "ci95_wilson": [
+            0.212208,
+            0.224
+          ]
+        }
+      }
+    }
+  },
+  "summary": {
+    "n_configs": 9,
+    "drop_pp_min": 18.526,
+    "drop_pp_max": 26.56,
+    "drop_pp_mean": 22.2,
+    "all_configs_significant": true,
+    "note_denominator": "Stricter than stage2: only queries with >=2 distinct candidate keys after leave-one-out are scored (14,141 vs 18,277 in stage2); this yields a larger drop (21.7 vs 16.7 pp) and is internally consistent across all 9 configs."
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "overall": {
+    "label": "ALL",
+    "n_records": 146624,
+    "structure_id_parseable": {
+      "count": 145501,
+      "total": 146624,
+      "rate": 0.992341,
+      "ci95_wilson": [
+        0.991882,
+        0.992774
+      ]
+    },
+    "valid_inchikey": {
+      "count": 144541,
+      "total": 146624,
+      "rate": 0.985794,
+      "ci95_wilson": [
+        0.985175,
+        0.986387
+      ]
+    },
+    "inchikey_smiles_consistent": {
+      "count": 135589,
+      "total": 146624,
+      "rate": 0.924739,
+      "ci95_wilson": [
+        0.923378,
+        0.926079
+      ]
+    },
+    "clean_name": {
+      "count": 118145,
+      "total": 146624,
+      "rate": 0.805768,
+      "ci95_wilson": [
+        0.803736,
+        0.807785
+      ]
+    },
+    "evidence_or_confidence": {
+      "count": 85384,
+      "total": 146624,
+      "rate": 0.582333,
+      "ci95_wilson": [
+        0.579807,
+        0.584855
+      ]
+    },
+    "minimal_reporting_fields": {
+      "count": 145059,
+      "total": 146624,
+      "rate": 0.989326,
+      "ci95_wilson": [
+        0.988787,
+        0.98984
+      ]
+    },
+    "adduct_contaminated_name": {
+      "count": 28479,
+      "total": 146624,
+      "rate": 0.194232,
+      "ci95_wilson": [
+        0.192215,
+        0.196264
+      ]
+    },
+    "name_present": {
+      "count": 146624,
+      "total": 146624,
+      "rate": 1.0,
+      "ci95_wilson": [
+        0.999974,
+        1.0
+      ]
+    },
+    "discrepancy_counts": {
+      "consistent": 135589,
+      "inchikey_missing_or_invalid": 960,
+      "structure_not_parseable": 1123,
+      "stereo_lost_in_deposited_inchikey": 116,
+      "stereo_value_conflict": 324,
+      "stereo_lost_in_deposited_smiles": 8512
+    },
+    "minimal_fields_completeness": {
+      "count": 145059,
+      "total": 146624,
+      "rate": 0.989326,
+      "ci95_wilson": [
+        0.988787,
+        0.98984
+      ]
+    },
+    "score": {
+      "mean": 91.079,
+      "median": 90,
+      "min": 10,
+      "max": 100,
+      "pct_below_70": {
+        "count": 10993,
+        "total": 146624,
+        "rate": 0.074974,
+        "ci95_wilson": [
+          0.073637,
+          0.076333
+        ]
+      }
+    },
+    "authority_match_counts": {
+      "indeterminate": 132194,
+      "deposited_inchikey": 9515,
+      "smiles_computed_inchikey": 345,
+      "both_disagree": 4570
+    }
+  },
+  "by_source": {
+    "CSV": {
+      "label": "CSV",
+      "n_records": 146624,
+      "structure_id_parseable": {
+        "count": 145501,
+        "total": 146624,
+        "rate": 0.992341,
+        "ci95_wilson": [
+          0.991882,
+          0.992774
+        ]
+      },
+      "valid_inchikey": {
+        "count": 144541,
+        "total": 146624,
+        "rate": 0.985794,
+        "ci95_wilson": [
+          0.985175,
+          0.986387
+        ]
+      },
+      "inchikey_smiles_consistent": {
+        "count": 135589,
+        "total": 146624,
+        "rate": 0.924739,
+        "ci95_wilson": [
+          0.923378,
+          0.926079
+        ]
+      },
+      "clean_name": {
+        "count": 118145,
+        "total": 146624,
+        "rate": 0.805768,
+        "ci95_wilson": [
+          0.803736,
+          0.807785
+        ]
+      },
+      "evidence_or_confidence": {
+        "count": 85384,
+        "total": 146624,
+        "rate": 0.582333,
+        "ci95_wilson": [
+          0.579807,
+          0.584855
+        ]
+      },
+      "minimal_reporting_fields": {
+        "count": 145059,
+        "total": 146624,
+        "rate": 0.989326,
+        "ci95_wilson": [
+          0.988787,
+          0.98984
+        ]
+      },
+      "adduct_contaminated_name": {
+        "count": 28479,
+        "total": 146624,
+        "rate": 0.194232,
+        "ci95_wilson": [
+          0.192215,
+          0.196264
+        ]
+      },
+      "name_present": {
+        "count": 146624,
+        "total": 146624,
+        "rate": 1.0,
+        "ci95_wilson": [
+          0.999974,
+          1.0
+        ]
+      },
+      "discrepancy_counts": {
+        "consistent": 135589,
+        "inchikey_missing_or_invalid": 960,
+        "structure_not_parseable": 1123,
+        "stereo_lost_in_deposited_inchikey": 116,
+        "stereo_value_conflict": 324,
+        "stereo_lost_in_deposited_smiles": 8512
+      },
+      "minimal_fields_completeness": {
+        "count": 145059,
+        "total": 146624,
+        "rate": 0.989326,
+        "ci95_wilson": [
+          0.988787,
+          0.98984
+        ]
+      },
+      "score": {
+        "mean": 91.079,
+        "median": 90,
+        "min": 10,
+        "max": 100,
+        "pct_below_70": {
+          "count": 10993,
+          "total": 146624,
+          "rate": 0.074974,
+          "ci95_wilson": [
+            0.073637,
+            0.076333
+          ]
+        }
+      },
+      "authority_match_counts": {
+        "indeterminate": 132194,
+        "deposited_inchikey": 9515,
+        "smiles_computed_inchikey": 345,
+        "both_disagree": 4570
+      }
+    }
+  },
+  "weights": {
+    "structure_id_parseable": 20,
+    "valid_inchikey": 20,
+    "inchikey_smiles_consistent": 30,
+    "clean_name": 10,
+    "evidence_or_confidence": 10,
+    "minimal_reporting_fields": 10
+  }
+}

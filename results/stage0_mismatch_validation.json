@@ -1,0 +1,476 @@
+{
+  "mismatch_types": {
+    "layer1_same_stereo_or_protonation_diff": 8952
+  },
+  "by_source": {
+    "MassBank": {
+      "mismatch": 8952,
+      "compared": 142864,
+      "rate": 0.062661
+    },
+    "GNPS2": {
+      "mismatch": 0,
+      "compared": 1677,
+      "rate": 0.0
+    }
+  },
+  "by_massbank_prefix": {
+    "Chubu_Univ": {
+      "mismatch": 2213,
+      "compared": 2563,
+      "rate": 0.863441
+    },
+    "Fac_Eng_Univ_Tokyo": {
+      "mismatch": 1995,
+      "compared": 11719,
+      "rate": 0.170236
+    },
+    "Keio_Univ": {
+      "mismatch": 929,
+      "compared": 4780,
+      "rate": 0.194351
+    },
+    "Waters": {
+      "mismatch": 711,
+      "compared": 2992,
+      "rate": 0.237634
+    },
+    "RIKEN": {
+      "mismatch": 631,
+      "compared": 11935,
+      "rate": 0.05287
+    },
+    "Nihon_Univ": {
+      "mismatch": 459,
+      "compared": 706,
+      "rate": 0.650142
+    },
+    "Eawag": {
+      "mismatch": 279,
+      "compared": 20222,
+      "rate": 0.013797
+    },
+    "Fiocruz": {
+      "mismatch": 260,
+      "compared": 1107,
+      "rate": 0.234869
+    },
+    "PFOS_research_group": {
+      "mismatch": 239,
+      "compared": 413,
+      "rate": 0.578692
+    },
+    "MPI_for_Chemical_Ecology": {
+      "mismatch": 220,
+      "compared": 691,
+      "rate": 0.318379
+    },
+    "Fukuyama_Univ": {
+      "mismatch": 193,
+      "compared": 340,
+      "rate": 0.567647
+    },
+    "Kyoto_Univ": {
+      "mismatch": 169,
+      "compared": 184,
+      "rate": 0.918478
+    },
+    "NAIST": {
+      "mismatch": 125,
+      "compared": 621,
+      "rate": 0.201288
+    },
+    "Osaka_Univ": {
+      "mismatch": 112,
+      "compared": 449,
+      "rate": 0.249443
+    },
+    "Univ_Toyama": {
+      "mismatch": 106,
+      "compared": 253,
+      "rate": 0.418972
+    },
+    "BS": {
+      "mismatch": 101,
+      "compared": 1254,
+      "rate": 0.080542
+    },
+    "Univ_Connecticut": {
+      "mismatch": 70,
+      "compared": 510,
+      "rate": 0.137255
+    },
+    "Metabolon": {
+      "mismatch": 63,
+      "compared": 149,
+      "rate": 0.422819
+    },
+    "Kazusa": {
+      "mismatch": 50,
+      "compared": 273,
+      "rate": 0.18315
+    },
+    "GL_Sciences_Inc": {
+      "mismatch": 23,
+      "compared": 174,
+      "rate": 0.132184
+    },
+    "RIKEN_NPDepo": {
+      "mismatch": 4,
+      "compared": 1956,
+      "rate": 0.002045
+    },
+    "AAFC": {
+      "mismatch": 0,
+      "compared": 950,
+      "rate": 0.0
+    },
+    "ACES_SU": {
+      "mismatch": 0,
+      "compared": 1507,
+      "rate": 0.0
+    },
+    "AGILENT": {
+      "mismatch": 0,
+      "compared": 63,
+      "rate": 0.0
+    },
+    "Antwerp_Univ": {
+      "mismatch": 0,
+      "compared": 1762,
+      "rate": 0.0
+    }
+  },
+  "samples": [
+    {
+      "record_id": "MSBNK-BS-BS003083",
+      "source": "MassBank",
+      "name": "6-Prenylnaringenin",
+      "smiles": "C(C(=C(C(C1=C(C(=C2C(=C1O[H])C(=O)C([C@]([H])(O2)C3=C(C(=C(C(=C3[H])[H])O[H])[H])[H])([H])[H])[H])O[H])([H])[H])[H])C([H])([H])[H])([H])([H])[H]",
+      "deposited": "YHWNASRGLKJRJJ-UHFFFAOYSA-N",
+      "computed": "YHWNASRGLKJRJJ-KRWDZBQOSA-N",
+      "type": "layer1_same_stereo_or_protonation_diff",
+      "formula": "C20H20O5",
+      "license": "CC BY-NC-SA"
+    },
+    {
+      "record_id": "MSBNK-BS-BS003084",
+      "source": "MassBank",
+      "name": "6-Prenylnaringenin",
+      "smiles": "C(C(=C(C(C1=C(C(=C2C(=C1O[H])C(=O)C([C@]([H])(O2)C3=C(C(=C(C(=C3[H])[H])O[H])[H])[H])([H])[H])[H])O[H])([H])[H])[H])C([H])([H])[H])([H])([H])[H]",
+      "deposited": "YHWNASRGLKJRJJ-UHFFFAOYSA-N",
+      "computed": "YHWNASRGLKJRJJ-KRWDZBQOSA-N",
+      "type": "layer1_same_stereo_or_protonation_diff",
+      "formula": "C20H20O5",
+      "license": "CC BY-NC-SA"
+    },
+    {
+      "record_id": "MSBNK-BS-BS003085",
+      "source": "MassBank",
+      "name": "6-Prenylnaringenin",
+      "smiles": "C(C(=C(C(C1=C(C(=C2C(=C1O[H])C(=O)C([C@]([H])(O2)C3=C(C(=C(C(=C3[H])[H])O[H])[H])[H])([H])[H])[H])O[H])([H])[H])[H])C([H])([H])[H])([H])([H])[H]",
+      "deposited": "YHWNASRGLKJRJJ-UHFFFAOYSA-N",
+      "computed": "YHWNASRGLKJRJJ-KRWDZBQOSA-N",
+      "type": "layer1_same_stereo_or_protonation_diff",
+      "formula": "C20H20O5",
+      "license": "CC BY-NC-SA"
+    },
+    {
+      "record_id": "MSBNK-BS-BS003086",
+      "source": "MassBank",
+      "name": "6-Prenylnaringenin",
+      "smiles": "C(C(=C(C(C1=C(C(=C2C(=C1O[H])C(=O)C([C@]([H])(O2)C3=C(C(=C(C(=C3[H])[H])O[H])[H])[H])([H])[H])[H])O[H])([H])[H])[H])C([H])([H])[H])([H])([H])[H]",
+      "deposited": "YHWNASRGLKJRJJ-UHFFFAOYSA-N",
+      "computed": "YHWNASRGLKJRJJ-KRWDZBQOSA-N",
+      "type": "layer1_same_stereo_or_protonation_diff",
+      "formula": "C20H20O5",
+      "license": "CC BY-NC-SA"
+    },
+    {
+      "record_id": "MSBNK-BS-BS003087",
+      "source": "MassBank",
+      "name": "6-Prenylnaringenin",
+      "smiles": "C(C(=C(C(C1=C(C(=C2C(=C1O[H])C(=O)C([C@]([H])(O2)C3=C(C(=C(C(=C3[H])[H])O[H])[H])[H])([H])[H])[H])O[H])([H])[H])[H])C([H])([H])[H])([H])([H])[H]",
+      "deposited": "YHWNASRGLKJRJJ-UHFFFAOYSA-N",
+      "computed": "YHWNASRGLKJRJJ-KRWDZBQOSA-N",
+      "type": "layer1_same_stereo_or_protonation_diff",
+      "formula": "C20H20O5",
+      "license": "CC BY-NC-SA"
+    },
+    {
+      "record_id": "MSBNK-BS-BS003143",
+      "source": "MassBank",
+      "name": "Pygenic acid B b",
+      "smiles": "O(C(=O)[C@]12C(C([C@@]([H])(C([H])([H])[H])[C@]([H])(C([H])([H])[H])[C@@]1([H])C3=C(C([C@]4([H])[C@@]5(C([H])([H])[H])C([C@@]([H])(O[H])[C@@]([H])(O[H])[C@](C([",
+      "deposited": "JXSVIVRDWWRQRT-VULHWTOISA-N",
+      "computed": "JXSVIVRDWWRQRT-UMCOSQRYSA-N",
+      "type": "layer1_same_stereo_or_protonation_diff",
+      "formula": "C30H48O5",
+      "license": "CC BY-NC-SA"
+    },
+    {
+      "record_id": "MSBNK-BS-BS003144",
+      "source": "MassBank",
+      "name": "Pygenic acid B b",
+      "smiles": "O(C(=O)[C@]12C(C([C@@]([H])(C([H])([H])[H])[C@]([H])(C([H])([H])[H])[C@@]1([H])C3=C(C([C@]4([H])[C@@]5(C([H])([H])[H])C([C@@]([H])(O[H])[C@@]([H])(O[H])[C@](C([",
+      "deposited": "JXSVIVRDWWRQRT-VULHWTOISA-N",
+      "computed": "JXSVIVRDWWRQRT-UMCOSQRYSA-N",
+      "type": "layer1_same_stereo_or_protonation_diff",
+      "formula": "C30H48O5",
+      "license": "CC BY-NC-SA"
+    },
+    {
+      "record_id": "MSBNK-BS-BS003145",
+      "source": "MassBank",
+      "name": "Pygenic acid B b",
+      "smiles": "O(C(=O)[C@]12C(C([C@@]([H])(C([H])([H])[H])[C@]([H])(C([H])([H])[H])[C@@]1([H])C3=C(C([C@]4([H])[C@@]5(C([H])([H])[H])C([C@@]([H])(O[H])[C@@]([H])(O[H])[C@](C([",
+      "deposited": "JXSVIVRDWWRQRT-VULHWTOISA-N",
+      "computed": "JXSVIVRDWWRQRT-UMCOSQRYSA-N",
+      "type": "layer1_same_stereo_or_protonation_diff",
+      "formula": "C30H48O5",
+      "license": "CC BY-NC-SA"
+    },
+    {
+      "record_id": "MSBNK-BS-BS003146",
+      "source": "MassBank",
+      "name": "Pygenic acid B b",
+      "smiles": "O(C(=O)[C@]12C(C([C@@]([H])(C([H])([H])[H])[C@]([H])(C([H])([H])[H])[C@@]1([H])C3=C(C([C@]4([H])[C@@]5(C([H])([H])[H])C([C@@]([H])(O[H])[C@@]([H])(O[H])[C@](C([",
+      "deposited": "JXSVIVRDWWRQRT-VULHWTOISA-N",
+      "computed": "JXSVIVRDWWRQRT-UMCOSQRYSA-N",
+      "type": "layer1_same_stereo_or_protonation_diff",
+      "formula": "C30H48O5",
+      "license": "CC BY-NC-SA"
+    },
+    {
+      "record_id": "MSBNK-BS-BS003147",
+      "source": "MassBank",
+      "name": "Pygenic acid B b",
+      "smiles": "O(C(=O)[C@]12C(C([C@@]([H])(C([H])([H])[H])[C@]([H])(C([H])([H])[H])[C@@]1([H])C3=C(C([C@]4([H])[C@@]5(C([H])([H])[H])C([C@@]([H])(O[H])[C@@]([H])(O[H])[C@](C([",
+      "deposited": "JXSVIVRDWWRQRT-VULHWTOISA-N",
+      "computed": "JXSVIVRDWWRQRT-UMCOSQRYSA-N",
+      "type": "layer1_same_stereo_or_protonation_diff",
+      "formula": "C30H48O5",
+      "license": "CC BY-NC-SA"
+    },
+    {
+      "record_id": "MSBNK-BS-BS003148",
+      "source": "MassBank",
+      "name": "Pygenic acid B b",
+      "smiles": "O(C(=O)[C@]12C(C([C@@]([H])(C([H])([H])[H])[C@]([H])(C([H])([H])[H])[C@@]1([H])C3=C(C([C@]4([H])[C@@]5(C([H])([H])[H])C([C@@]([H])(O[H])[C@@]([H])(O[H])[C@](C([",
+      "deposited": "JXSVIVRDWWRQRT-VULHWTOISA-N",
+      "computed": "JXSVIVRDWWRQRT-UMCOSQRYSA-N",
+      "type": "layer1_same_stereo_or_protonation_diff",
+      "formula": "C30H48O5",
+      "license": "CC BY-NC-SA"
+    },
+    {
+      "record_id": "MSBNK-BS-BS003149",
+      "source": "MassBank",
+      "name": "Pygenic acid B b",
+      "smiles": "O(C(=O)[C@]12C(C([C@@]([H])(C([H])([H])[H])[C@]([H])(C([H])([H])[H])[C@@]1([H])C3=C(C([C@]4([H])[C@@]5(C([H])([H])[H])C([C@@]([H])(O[H])[C@@]([H])(O[H])[C@](C([",
+      "deposited": "JXSVIVRDWWRQRT-VULHWTOISA-N",
+      "computed": "JXSVIVRDWWRQRT-UMCOSQRYSA-N",
+      "type": "layer1_same_stereo_or_protonation_diff",
+      "formula": "C30H48O5",
+      "license": "CC BY-NC-SA"
+    },
+    {
+      "record_id": "MSBNK-BS-BS003174",
+      "source": "MassBank",
+      "name": "18-Beta-glycyrrhetinic acid",
+      "smiles": "C([C@]12C(C([C@@](C([C@@]1([H])C3=C(C(=O)C4([C@]5(C(C([C@@]([H])(C([C@]5([H])C(C([C@]4([C@@]3(C(C2([H])[H])([H])[H])C([H])([H])[H])C([H])([H])[H])([H])[H])([H])",
+      "deposited": "MPDGHEJMBKOTSU-YKLVYJNSSA-N",
+      "computed": "MPDGHEJMBKOTSU-HDCNTZMNSA-N",
+      "type": "layer1_same_stereo_or_protonation_diff",
+      "formula": "C30H46O4",
+      "license": "CC BY-NC-SA"
+    },
+    {
+      "record_id": "MSBNK-BS-BS003175",
+      "source": "MassBank",
+      "name": "18-Beta-glycyrrhetinic acid",
+      "smiles": "C([C@]12C(C([C@@](C([C@@]1([H])C3=C(C(=O)C4([C@]5(C(C([C@@]([H])(C([C@]5([H])C(C([C@]4([C@@]3(C(C2([H])[H])([H])[H])C([H])([H])[H])C([H])([H])[H])([H])[H])([H])",
+      "deposited": "MPDGHEJMBKOTSU-YKLVYJNSSA-N",
+      "computed": "MPDGHEJMBKOTSU-HDCNTZMNSA-N",
+      "type": "layer1_same_stereo_or_protonation_diff",
+      "formula": "C30H46O4",
+      "license": "CC BY-NC-SA"
+    },
+    {
+      "record_id": "MSBNK-BS-BS003176",
+      "source": "MassBank",
+      "name": "18-Beta-glycyrrhetinic acid",
+      "smiles": "C([C@]12C(C([C@@](C([C@@]1([H])C3=C(C(=O)C4([C@]5(C(C([C@@]([H])(C([C@]5([H])C(C([C@]4([C@@]3(C(C2([H])[H])([H])[H])C([H])([H])[H])C([H])([H])[H])([H])[H])([H])",
+      "deposited": "MPDGHEJMBKOTSU-YKLVYJNSSA-N",
+      "computed": "MPDGHEJMBKOTSU-HDCNTZMNSA-N",
+      "type": "layer1_same_stereo_or_protonation_diff",
+      "formula": "C30H46O4",
+      "license": "CC BY-NC-SA"
+    },
+    {
+      "record_id": "MSBNK-BS-BS003177",
+      "source": "MassBank",
+      "name": "18-Beta-glycyrrhetinic acid",
+      "smiles": "C([C@]12C(C([C@@](C([C@@]1([H])C3=C(C(=O)C4([C@]5(C(C([C@@]([H])(C([C@]5([H])C(C([C@]4([C@@]3(C(C2([H])[H])([H])[H])C([H])([H])[H])C([H])([H])[H])([H])[H])([H])",
+      "deposited": "MPDGHEJMBKOTSU-YKLVYJNSSA-N",
+      "computed": "MPDGHEJMBKOTSU-HDCNTZMNSA-N",
+      "type": "layer1_same_stereo_or_protonation_diff",
+      "formula": "C30H46O4",
+      "license": "CC BY-NC-SA"
+    },
+    {
+      "record_id": "MSBNK-BS-BS003178",
+      "source": "MassBank",
+      "name": "18-Beta-glycyrrhetinic acid",
+      "smiles": "C([C@]12C(C([C@@](C([C@@]1([H])C3=C(C(=O)C4([C@]5(C(C([C@@]([H])(C([C@]5([H])C(C([C@]4([C@@]3(C(C2([H])[H])([H])[H])C([H])([H])[H])C([H])([H])[H])([H])[H])([H])",
+      "deposited": "MPDGHEJMBKOTSU-YKLVYJNSSA-N",
+      "computed": "MPDGHEJMBKOTSU-HDCNTZMNSA-N",
+      "type": "layer1_same_stereo_or_protonation_diff",
+      "formula": "C30H46O4",
+      "license": "CC BY-NC-SA"
+    },
+    {
+      "record_id": "MSBNK-BS-BS003179",
+      "source": "MassBank",
+      "name": "18-Beta-glycyrrhetinic acid",
+      "smiles": "C([C@]12C(C([C@@](C([C@@]1([H])C3=C(C(=O)C4([C@]5(C(C([C@@]([H])(C([C@]5([H])C(C([C@]4([C@@]3(C(C2([H])[H])([H])[H])C([H])([H])[H])C([H])([H])[H])([H])[H])([H])",
+      "deposited": "MPDGHEJMBKOTSU-YKLVYJNSSA-N",
+      "computed": "MPDGHEJMBKOTSU-HDCNTZMNSA-N",
+      "type": "layer1_same_stereo_or_protonation_diff",
+      "formula": "C30H46O4",
+      "license": "CC BY-NC-SA"
+    },
+    {
+      "record_id": "MSBNK-BS-BS003180",
+      "source": "MassBank",
+      "name": "18-Beta-glycyrrhetinic acid",
+      "smiles": "C([C@]12C(C([C@@](C([C@@]1([H])C3=C(C(=O)C4([C@]5(C(C([C@@]([H])(C([C@]5([H])C(C([C@]4([C@@]3(C(C2([H])[H])([H])[H])C([H])([H])[H])C([H])([H])[H])([H])[H])([H])",
+      "deposited": "MPDGHEJMBKOTSU-YKLVYJNSSA-N",
+      "computed": "MPDGHEJMBKOTSU-HDCNTZMNSA-N",
+      "type": "layer1_same_stereo_or_protonation_diff",
+      "formula": "C30H46O4",
+      "license": "CC BY-NC-SA"
+    },
+    {
+      "record_id": "MSBNK-BS-BS003203",
+      "source": "MassBank",
+      "name": "Quercitrin",
+      "smiles": "C(C1(C(C(C(C(O1)(OC2=C(OC3=C(C(=C(C(=C3C2=O)O[H])[H])O[H])[H])C4=C(C(=C(C(=C4[H])[H])O[H])O[H])[H])[H])(O[H])[H])(O[H])[H])(O[H])[H])[H])([H])([H])[H]",
+      "deposited": "OXGUCUVFOIWWQJ-HQBVPOQASA-N",
+      "computed": "OXGUCUVFOIWWQJ-UHFFFAOYSA-N",
+      "type": "layer1_same_stereo_or_protonation_diff",
+      "formula": "C21H20O11",
+      "license": "CC BY-NC-SA"
+    },
+    {
+      "record_id": "MSBNK-BS-BS003204",
+      "source": "MassBank",
+      "name": "Quercitrin",
+      "smiles": "C(C1(C(C(C(C(O1)(OC2=C(OC3=C(C(=C(C(=C3C2=O)O[H])[H])O[H])[H])C4=C(C(=C(C(=C4[H])[H])O[H])O[H])[H])[H])(O[H])[H])(O[H])[H])(O[H])[H])[H])([H])([H])[H]",
+      "deposited": "OXGUCUVFOIWWQJ-HQBVPOQASA-N",
+      "computed": "OXGUCUVFOIWWQJ-UHFFFAOYSA-N",
+      "type": "layer1_same_stereo_or_protonation_diff",
+      "formula": "C21H20O11",
+      "license": "CC BY-NC-SA"
+    },
+    {
+      "record_id": "MSBNK-BS-BS003205",
+      "source": "MassBank",
+      "name": "Quercitrin",
+      "smiles": "C(C1(C(C(C(C(O1)(OC2=C(OC3=C(C(=C(C(=C3C2=O)O[H])[H])O[H])[H])C4=C(C(=C(C(=C4[H])[H])O[H])O[H])[H])[H])(O[H])[H])(O[H])[H])(O[H])[H])[H])([H])([H])[H]",
+      "deposited": "OXGUCUVFOIWWQJ-HQBVPOQASA-N",
+      "computed": "OXGUCUVFOIWWQJ-UHFFFAOYSA-N",
+      "type": "layer1_same_stereo_or_protonation_diff",
+      "formula": "C21H20O11",
+      "license": "CC BY-NC-SA"
+    },
+    {
+      "record_id": "MSBNK-BS-BS003206",
+      "source": "MassBank",
+      "name": "Quercitrin",
+      "smiles": "C(C1(C(C(C(C(O1)(OC2=C(OC3=C(C(=C(C(=C3C2=O)O[H])[H])O[H])[H])C4=C(C(=C(C(=C4[H])[H])O[H])O[H])[H])[H])(O[H])[H])(O[H])[H])(O[H])[H])[H])([H])([H])[H]",
+      "deposited": "OXGUCUVFOIWWQJ-HQBVPOQASA-N",
+      "computed": "OXGUCUVFOIWWQJ-UHFFFAOYSA-N",
+      "type": "layer1_same_stereo_or_protonation_diff",
+      "formula": "C21H20O11",
+      "license": "CC BY-NC-SA"
+    },
+    {
+      "record_id": "MSBNK-BS-BS003207",
+      "source": "MassBank",
+      "name": "Quercitrin",
+      "smiles": "C(C1(C(C(C(C(O1)(OC2=C(OC3=C(C(=C(C(=C3C2=O)O[H])[H])O[H])[H])C4=C(C(=C(C(=C4[H])[H])O[H])O[H])[H])[H])(O[H])[H])(O[H])[H])(O[H])[H])[H])([H])([H])[H]",
+      "deposited": "OXGUCUVFOIWWQJ-HQBVPOQASA-N",
+      "computed": "OXGUCUVFOIWWQJ-UHFFFAOYSA-N",
+      "type": "layer1_same_stereo_or_protonation_diff",
+      "formula": "C21H20O11",
+      "license": "CC BY-NC-SA"
+    },
+    {
+      "record_id": "MSBNK-BS-BS003224",
+      "source": "MassBank",
+      "name": "Isorhoifolin",
+      "smiles": "C(C1(C(C(C(C(O1)(OC(C2(C(C(C(C(O2)(OC3=C(C(=C4C(=C3[H])OC(=C(C4=O)[H])C5=C(C(=C(C(=C5[H])[H])O[H])[H])[H])O[H])[H])[H])(O[H])[H])(O[H])[H])(O[H])[H])[H])([H])[H",
+      "deposited": "FKIYLTVJPDLUDL-SLNHTJRHSA-N",
+      "computed": "FKIYLTVJPDLUDL-UHFFFAOYSA-N",
+      "type": "layer1_same_stereo_or_protonation_diff",
+      "formula": "C27H30O14",
+      "license": "CC BY-NC-SA"
+    },
+    {
+      "record_id": "MSBNK-BS-BS003225",
+      "source": "MassBank",
+      "name": "Isorhoifolin",
+      "smiles": "C(C1(C(C(C(C(O1)(OC(C2(C(C(C(C(O2)(OC3=C(C(=C4C(=C3[H])OC(=C(C4=O)[H])C5=C(C(=C(C(=C5[H])[H])O[H])[H])[H])O[H])[H])[H])(O[H])[H])(O[H])[H])(O[H])[H])[H])([H])[H",
+      "deposited": "FKIYLTVJPDLUDL-SLNHTJRHSA-N",
+      "computed": "FKIYLTVJPDLUDL-UHFFFAOYSA-N",
+      "type": "layer1_same_stereo_or_protonation_diff",
+      "formula": "C27H30O14",
+      "license": "CC BY-NC-SA"
+    },
+    {
+      "record_id": "MSBNK-BS-BS003226",
+      "source": "MassBank",
+      "name": "Isorhoifolin",
+      "smiles": "C(C1(C(C(C(C(O1)(OC(C2(C(C(C(C(O2)(OC3=C(C(=C4C(=C3[H])OC(=C(C4=O)[H])C5=C(C(=C(C(=C5[H])[H])O[H])[H])[H])O[H])[H])[H])(O[H])[H])(O[H])[H])(O[H])[H])[H])([H])[H",
+      "deposited": "FKIYLTVJPDLUDL-SLNHTJRHSA-N",
+      "computed": "FKIYLTVJPDLUDL-UHFFFAOYSA-N",
+      "type": "layer1_same_stereo_or_protonation_diff",
+      "formula": "C27H30O14",
+      "license": "CC BY-NC-SA"
+    },
+    {
+      "record_id": "MSBNK-BS-BS003227",
+      "source": "MassBank",
+      "name": "Isorhoifolin",
+      "smiles": "C(C1(C(C(C(C(O1)(OC(C2(C(C(C(C(O2)(OC3=C(C(=C4C(=C3[H])OC(=C(C4=O)[H])C5=C(C(=C(C(=C5[H])[H])O[H])[H])[H])O[H])[H])[H])(O[H])[H])(O[H])[H])(O[H])[H])[H])([H])[H",
+      "deposited": "FKIYLTVJPDLUDL-SLNHTJRHSA-N",
+      "computed": "FKIYLTVJPDLUDL-UHFFFAOYSA-N",
+      "type": "layer1_same_stereo_or_protonation_diff",
+      "formula": "C27H30O14",
+      "license": "CC BY-NC-SA"
+    },
+    {
+      "record_id": "MSBNK-BS-BS003228",
+      "source": "MassBank",
+      "name": "Isorhoifolin",
+      "smiles": "C(C1(C(C(C(C(O1)(OC(C2(C(C(C(C(O2)(OC3=C(C(=C4C(=C3[H])OC(=C(C4=O)[H])C5=C(C(=C(C(=C5[H])[H])O[H])[H])[H])O[H])[H])[H])(O[H])[H])(O[H])[H])(O[H])[H])[H])([H])[H",
+      "deposited": "FKIYLTVJPDLUDL-SLNHTJRHSA-N",
+      "computed": "FKIYLTVJPDLUDL-UHFFFAOYSA-N",
+      "type": "layer1_same_stereo_or_protonation_diff",
+      "formula": "C27H30O14",
+      "license": "CC BY-NC-SA"
+    },
+    {
+      "record_id": "MSBNK-BS-BS003229",
+      "source": "MassBank",
+      "name": "Isorhoifolin",
+      "smiles": "C(C1(C(C(C(C(O1)(OC(C2(C(C(C(C(O2)(OC3=C(C(=C4C(=C3[H])OC(=C(C4=O)[H])C5=C(C(=C(C(=C5[H])[H])O[H])[H])[H])O[H])[H])[H])(O[H])[H])(O[H])[H])(O[H])[H])[H])([H])[H",
+      "deposited": "FKIYLTVJPDLUDL-SLNHTJRHSA-N",
+      "computed": "FKIYLTVJPDLUDL-UHFFFAOYSA-N",
+      "type": "layer1_same_stereo_or_protonation_diff",
+      "formula": "C27H30O14",
+      "license": "CC BY-NC-SA"
+    }
+  ]
+}

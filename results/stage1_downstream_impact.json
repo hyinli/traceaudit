@@ -1,0 +1,247 @@
+{
+  "n_records_eligible": 144541,
+  "n_connectivity_buckets": 18437,
+  "connectivity_bucket_collision": {
+    "count": 1789,
+    "total": 18437,
+    "rate": 0.097033,
+    "ci95_wilson": [
+      0.092844,
+      0.10139
+    ]
+  },
+  "record_collision_exposure": {
+    "count": 41842,
+    "total": 144541,
+    "rate": 0.289482,
+    "ci95_wilson": [
+      0.287149,
+      0.291825
+    ]
+  },
+  "stereo_bearing_record_collision_exposure": {
+    "count": 24678,
+    "total": 144541,
+    "rate": 0.170734,
+    "ci95_wilson": [
+      0.168803,
+      0.172682
+    ]
+  },
+  "expected_top1_stereo_error_all_collided_records": 0.573577,
+  "expected_top1_stereo_error_stereo_bearing_records": 0.582771,
+  "name_level_stereo_ambiguity": {
+    "count": 920,
+    "total": 29251,
+    "rate": 0.031452,
+    "ci95_wilson": [
+      0.029512,
+      0.033514
+    ]
+  },
+  "deposited_vs_smiles_key_disagreement": {
+    "count": 8952,
+    "total": 144541,
+    "rate": 0.061934,
+    "ci95_wilson": [
+      0.060703,
+      0.063188
+    ]
+  },
+  "dominant_stereo_loss_in_smiles": {
+    "count": 8512,
+    "total": 144541,
+    "rate": 0.05889,
+    "ci95_wilson": [
+      0.057688,
+      0.060115
+    ]
+  },
+  "assumptions": [
+    "Connectivity bucket = first 14 characters (layer 1) of deposited InChIKey.",
+    "Expected top-1 error assumes random tie-breaking among the k distinct full InChIKeys in the bucket; it is a baseline risk indicator, not an empirical error rate of any named annotation tool.",
+    "Eligible records require parseable SMILES/InChI and a valid deposited InChIKey with matching layer 1."
+  ],
+  "top_collision_examples": [
+    {
+      "layer1": "BHQCQFFYRZLCQQ",
+      "n_distinct_full_keys": 17,
+      "full_keys": [
+        "BHQCQFFYRZLCQQ-BJOVICNYSA-N",
+        "BHQCQFFYRZLCQQ-HZYSRDACSA-N",
+        "BHQCQFFYRZLCQQ-IDIMTOGTSA-N",
+        "BHQCQFFYRZLCQQ-JWQTVRMOSA-N",
+        "BHQCQFFYRZLCQQ-NSYKHXCCSA-N"
+      ],
+      "example_names": [
+        "(4R)-4-[(3R,5S,7R,8R,9S,10S,12S,13R,14S,17R)-3,7,12-trihydro",
+        "3-Cholic acid; 3-Epicholic acid; (4R)-4-[(3S,5S,7R,8R,9S,10S",
+        "3a,7a,12b-Trihydroxy-5b-cholanoic acid; Cholate; 4-(3,7,12-t",
+        "3alpha,7alpha,12alpha-Trihydroxy-5alpha-cholan-24-oic acid; ",
+        "3alpha,7alpha,12alpha-Trihydroxy-5beta-cholan-24-oic acid so"
+      ]
+    },
+    {
+      "layer1": "DLYVTEULDNMQAR",
+      "n_distinct_full_keys": 16,
+      "full_keys": [
+        "DLYVTEULDNMQAR-AAXWLKRGSA-N",
+        "DLYVTEULDNMQAR-ALWRDVSSSA-N",
+        "DLYVTEULDNMQAR-FBNWQFKWSA-N",
+        "DLYVTEULDNMQAR-GVFWELEYSA-N",
+        "DLYVTEULDNMQAR-HLFBMUMPSA-N"
+      ],
+      "example_names": [
+        "3alpha,7alpha,12alpha-Trihydroxy-5alpha-cholan-24-oic acid M",
+        "3alpha,7alpha,12alpha-Trihydroxy-5beta-cholan-24-oic acid Me",
+        "3alpha,7alpha,12beta-Trihydroxy-5alpha-cholan-24-oic acid Me",
+        "3alpha,7alpha,12beta-Trihydroxy-5beta-cholan-24-oic acid Met",
+        "3alpha,7beta,12alpha-Trihydroxy-5alpha-cholan-24-oic acid Me"
+      ]
+    },
+    {
+      "layer1": "WQZGKKKJIJFFOK",
+      "n_distinct_full_keys": 11,
+      "full_keys": [
+        "WQZGKKKJIJFFOK-DVKNGEFBSA-N",
+        "WQZGKKKJIJFFOK-GASJEMHNSA-N",
+        "WQZGKKKJIJFFOK-HOWGCPQDSA-N",
+        "WQZGKKKJIJFFOK-IVMDWMLBSA-N",
+        "WQZGKKKJIJFFOK-PHYPRBDBSA-N"
+      ],
+      "example_names": [
+        "ALLOSE",
+        "ALPHA-D-GLUCOSE",
+        "Allose",
+        "D-(+)-Allose",
+        "D-(+)-Galactose"
+      ]
+    },
+    {
+      "layer1": "DKPMWHFRUGMUKF",
+      "n_distinct_full_keys": 11,
+      "full_keys": [
+        "DKPMWHFRUGMUKF-CRKPLTDNSA-N",
+        "DKPMWHFRUGMUKF-GDYCBZMLSA-N",
+        "DKPMWHFRUGMUKF-HJNWHKLXSA-N",
+        "DKPMWHFRUGMUKF-HPGNVJJPSA-N",
+        "DKPMWHFRUGMUKF-JDDNAIEOSA-N"
+      ],
+      "example_names": [
+        "3a,6a,7a-Trihydroxy-5b-cholan-24-oic acid; Hyocholic acid; G",
+        "3a,6a,7b-(OH)3-5a-cholanic acid; 3a,6a,7b-Trihydroxy-5a-chol",
+        "3a,6a,7b-Trihydroxy-5b-cholan-24-oic acid; omega-Muricholic ",
+        "3a,6b,7a-Trihydroxy-5b-cholan-24-oic acid; alpha-Muricholic ",
+        "3a,6b,7b-Trihydroxy-5a-cholan-24-oic acid; 3alpha,6beta,7bet"
+      ]
+    },
+    {
+      "layer1": "LOUPRKONTZGTKE",
+      "n_distinct_full_keys": 9,
+      "full_keys": [
+        "LOUPRKONTZGTKE-FEBSWUBLSA-N",
+        "LOUPRKONTZGTKE-FQZPYLGXSA-N",
+        "LOUPRKONTZGTKE-LHHVKLHASA-N",
+        "LOUPRKONTZGTKE-NBGVHYBESA-N",
+        "LOUPRKONTZGTKE-UHFFFAOYSA-N"
+      ],
+      "example_names": [
+        "QUINIDINE; CONQUININE",
+        "QUININE",
+        "Quinidine",
+        "Quinidine anhydrous; 6`-Methoxycinchonan-9-ol; (5-ethenyl-1-",
+        "Quinidine; (S)-[(2R,4S,5R)-5-ethenyl-1-azabicyclo[2.2.2]octa"
+      ]
+    },
+    {
+      "layer1": "RUDATBOHQWOJDD",
+      "n_distinct_full_keys": 9,
+      "full_keys": [
+        "RUDATBOHQWOJDD-BSWAIDMHSA-N",
+        "RUDATBOHQWOJDD-DNMBCGTGSA-N",
+        "RUDATBOHQWOJDD-IKAPKQLESA-N",
+        "RUDATBOHQWOJDD-IMRDPUKRSA-N",
+        "RUDATBOHQWOJDD-JGFDLHJZSA-N"
+      ],
+      "example_names": [
+        "3alpha,7alpha-Dihydroxy-5alpha-cholan-24-oic acid; Allocheno",
+        "3alpha,7alpha-Dihydroxy-5beta-cholan-24-oic acid; Chenodeoxy",
+        "3alpha,7beta-Dihydroxy-5alpha-cholan-24-oic acid; Alloursode",
+        "3alpha,7beta-Dihydroxy-5beta-cholan-24-oic acid; Ursodeoxych",
+        "3beta,7alpha-Dihydroxy-5alpha-cholan-24-oic acid"
+      ]
+    },
+    {
+      "layer1": "ZHUOOEGSSFNTNP",
+      "n_distinct_full_keys": 9,
+      "full_keys": [
+        "ZHUOOEGSSFNTNP-HUNMOIQUSA-N",
+        "ZHUOOEGSSFNTNP-JMKDMENQSA-N",
+        "ZHUOOEGSSFNTNP-PLQQDRFXSA-N",
+        "ZHUOOEGSSFNTNP-QFSGMOSZSA-N",
+        "ZHUOOEGSSFNTNP-UHFFFAOYSA-N"
+      ],
+      "example_names": [
+        "3alpha,12alpha-Dihydroxy-5alpha-cholan-24-oic acid Methyl es",
+        "3alpha,12alpha-Dihydroxy-5beta-cholan-24-oic acid Methyl est",
+        "3alpha,12beta-Dihydroxy-5alpha-cholan-24-oic acid Methyl est",
+        "3alpha,12beta-Dihydroxy-5beta-cholan-24-oic acid Methyl este",
+        "3beta,12alpha-Dihydroxy-5alpha-cholan-24-oic acid Methyl est"
+      ]
+    },
+    {
+      "layer1": "KXGVEGMKQFWNSR",
+      "n_distinct_full_keys": 8,
+      "full_keys": [
+        "KXGVEGMKQFWNSR-BYGCHKRWSA-N",
+        "KXGVEGMKQFWNSR-LLQZFEROSA-N",
+        "KXGVEGMKQFWNSR-MFSKYVBHSA-N",
+        "KXGVEGMKQFWNSR-OFYXWCICSA-N",
+        "KXGVEGMKQFWNSR-QVJCARKASA-N"
+      ],
+      "example_names": [
+        "3alpha,12alpha-Dihydroxy-5alpha-cholan-24-oic acid; Allodeox",
+        "3alpha,12alpha-Dihydroxy-5beta-cholan-24-oic acid; Deoxychol",
+        "3alpha,12alpha-Dihydroxy-5beta-cholanate; Deoxycholic Acid; ",
+        "3alpha,12beta-Dihydroxy-5alpha-cholan-24-oic acid; Allo-isod",
+        "3alpha,12beta-Dihydroxy-5beta-cholan-24-oic acid; Lagodeoxyc"
+      ]
+    },
+    {
+      "layer1": "XEYBRNLFEZDVAW",
+      "n_distinct_full_keys": 8,
+      "full_keys": [
+        "XEYBRNLFEZDVAW-ARSRFYASSA-N",
+        "XEYBRNLFEZDVAW-CLQOMRTCSA-N",
+        "XEYBRNLFEZDVAW-GKEZHNTDSA-N",
+        "XEYBRNLFEZDVAW-OBUVHCMGSA-N",
+        "XEYBRNLFEZDVAW-OCRAOYQOSA-N"
+      ],
+      "example_names": [
+        "11-beta-Prostaglandin E2",
+        "15(R)-Prostaglandin E2",
+        "5-trans Prostaglandin E2",
+        "8-iso Prostaglandin E2",
+        "PGE2-[3,3,4,4-d4]; Prostaglandin E2-[3,3,4,4-d4]; 9-Dehydro-"
+      ]
+    },
+    {
+      "layer1": "GUBGYTABKSRVRQ",
+      "n_distinct_full_keys": 8,
+      "full_keys": [
+        "GUBGYTABKSRVRQ-ASMJPISFSA-N",
+        "GUBGYTABKSRVRQ-DCSYEGIMSA-N",
+        "GUBGYTABKSRVRQ-DKBJLJRDSA-N",
+        "GUBGYTABKSRVRQ-PICCSMPSSA-N",
+        "GUBGYTABKSRVRQ-QRZGKKJRSA-N"
+      ],
+      "example_names": [
+        "Alfa-lactose; alpha-Lactose; (2R,3R,4S,5R,6S)-2-(hydroxymeth",
+        "Alpha-Lactose",
+        "CELLOBIOSE",
+        "Cellobiose",
+        "Cellose; Glc(beta1-4)Glc; 4-O-beta-D-Glucopyranosyl-D-glucos"
+      ]
+    }
+  ]
+}

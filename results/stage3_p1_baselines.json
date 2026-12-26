@@ -1,0 +1,157 @@
+{
+  "date_utc": "2026-12-26T08:16:35.963609+00:00",
+  "hypothesis": "H2: traceaudit detects stereo/metadata defects missed by incumbent format/formula-level checks",
+  "baselines": {
+    "B1_massbank_formula_only_validator": {
+      "source": "MassBank-data issue #63 (2019), maintainer: only molecular sum formula compared; InChI/SMILES identity not checked",
+      "pass_all_massbank": {
+        "count": 139691,
+        "total": 144947,
+        "rate": 0.963738,
+        "ci95_wilson": [
+          0.962764,
+          0.964689
+        ]
+      },
+      "pass_conflict_records": {
+        "count": 8857,
+        "total": 11035,
+        "rate": 0.802628,
+        "ci95_wilson": [
+          0.795097,
+          0.809948
+        ]
+      },
+      "pass_main_class_smiles_stereo_loss": {
+        "count": 8417,
+        "total": 8512,
+        "rate": 0.988839,
+        "ci95_wilson": [
+          0.986377,
+          0.990861
+        ]
+      },
+      "traceaudit_flags_main_class": {
+        "count": 8512,
+        "total": 8512,
+        "rate": 1.0,
+        "ci95_wilson": [
+          0.999549,
+          1.0
+        ]
+      }
+    },
+    "B2_connectivity_layer_only": {
+      "source": "Metabolites 2026, 16(7):435 two-layer structural key framework (stereo key / connectivity key)",
+      "layer1_agreement_on_conflicts": {
+        "count": 10075,
+        "total": 11035,
+        "rate": 0.913004,
+        "ci95_wilson": [
+          0.907601,
+          0.91812
+        ]
+      },
+      "layer1_agreement_on_main_class": {
+        "count": 8512,
+        "total": 8512,
+        "rate": 1.0,
+        "ci95_wilson": [
+          0.999549,
+          1.0
+        ]
+      },
+      "interpretation": "Connectivity-level key validation is blind to the stereo-layer defect by construction; it is a complementary organization layer, not an audit."
+    },
+    "B3_pubchem_name_lookup_remediation": {
+      "n_authority_resolvable_main_class_records": 6772,
+      "deposited_key_matches_pubchem_no_remediation_needed": {
+        "count": 5210,
+        "total": 6772,
+        "rate": 0.769344,
+        "ci95_wilson": [
+          0.75916,
+          0.779223
+        ]
+      },
+      "smiles_key_matches_pubchem_remediation_by_smiles_recompute": {
+        "count": 281,
+        "total": 6772,
+        "rate": 0.041494,
+        "ci95_wilson": [
+          0.036999,
+          0.04651
+        ]
+      },
+      "both_disagree_unresolved_by_name_lookup": {
+        "count": 1281,
+        "total": 6772,
+        "rate": 0.189161,
+        "ci95_wilson": [
+          0.180011,
+          0.198664
+        ]
+      },
+      "note": "Deposited-key match means the SMILES is the defective field; recomputing InChIKey from SMILES would corrupt the correct stereo key."
+    },
+    "B4_maf_format_vs_traceability": {
+      "n_maf_rows": 14333,
+      "format_level_required_columns_present": {
+        "count": 14333,
+        "total": 14333,
+        "rate": 1.0,
+        "ci95_wilson": [
+          0.999732,
+          1.0
+        ]
+      },
+      "valid_inchikey": {
+        "count": 0,
+        "total": 14333,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.000268
+        ]
+      },
+      "parseable_structure_id": {
+        "count": 694,
+        "total": 14333,
+        "rate": 0.04842,
+        "ci95_wilson": [
+          0.045025,
+          0.052056
+        ]
+      },
+      "explicit_confidence": {
+        "count": 0,
+        "total": 14333,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.000268
+        ]
+      },
+      "minimal_reporting_fields": {
+        "count": 0,
+        "total": 14333,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.000268
+        ]
+      },
+      "mean_traceaudit_score": 10.331,
+      "maf_rows_with_name_in_existing_pubchem_map": {
+        "count": 309,
+        "total": 14333,
+        "rate": 0.021559,
+        "ci95_wilson": [
+          0.019306,
+          0.024068
+        ]
+      },
+      "pubchem_map_lookup_note": "Lower bound: lookup map was built from MassBank names only."
+    }
+  }
+}

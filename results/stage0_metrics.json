@@ -1,0 +1,588 @@
+{
+  "overall": {
+    "label": "ALL",
+    "n_records": 146624,
+    "name_present": {
+      "count": 146624,
+      "total": 146624,
+      "rate": 1.0,
+      "ci95_wilson": [
+        0.999974,
+        1.0
+      ]
+    },
+    "structure_id_present": {
+      "count": 146624,
+      "total": 146624,
+      "rate": 1.0,
+      "ci95_wilson": [
+        0.999974,
+        1.0
+      ]
+    },
+    "valid_inchikey_present": {
+      "count": 144541,
+      "total": 146624,
+      "rate": 0.985794,
+      "ci95_wilson": [
+        0.985175,
+        0.986387
+      ]
+    },
+    "smiles_or_inchikey_mismatch": {
+      "compared": 144541,
+      "count": 8952,
+      "total": 146624,
+      "rate": 0.061054,
+      "ci95_wilson": [
+        0.05984,
+        0.062291
+      ]
+    },
+    "adduct_contaminated_name": {
+      "count": 28479,
+      "total": 146624,
+      "rate": 0.194232,
+      "ci95_wilson": [
+        0.192215,
+        0.196264
+      ]
+    },
+    "confidence_field_present": {
+      "count": 85384,
+      "total": 146624,
+      "rate": 0.582333,
+      "ci95_wilson": [
+        0.579807,
+        0.584855
+      ]
+    },
+    "exact_mass_present": {
+      "count": 146624,
+      "total": 146624,
+      "rate": 1.0,
+      "ci95_wilson": [
+        0.999974,
+        1.0
+      ]
+    },
+    "formula_present": {
+      "count": 146624,
+      "total": 146624,
+      "rate": 1.0,
+      "ci95_wilson": [
+        0.999974,
+        1.0
+      ]
+    },
+    "name_to_multiple_inchikey": {
+      "name_pairs": 30786,
+      "count": 1888,
+      "total": 146624,
+      "rate": 0.012876,
+      "ci95_wilson": [
+        0.012312,
+        0.013466
+      ]
+    },
+    "inchikey_to_multiple_names": {
+      "key_pairs": 20777,
+      "count": 14905,
+      "total": 146624,
+      "rate": 0.101655,
+      "ci95_wilson": [
+        0.100118,
+        0.103212
+      ]
+    }
+  },
+  "by_source": {
+    "MassBank": {
+      "label": "MassBank",
+      "n_records": 144947,
+      "name_present": {
+        "count": 144947,
+        "total": 144947,
+        "rate": 1.0,
+        "ci95_wilson": [
+          0.999973,
+          1.0
+        ]
+      },
+      "structure_id_present": {
+        "count": 144947,
+        "total": 144947,
+        "rate": 1.0,
+        "ci95_wilson": [
+          0.999973,
+          1.0
+        ]
+      },
+      "valid_inchikey_present": {
+        "count": 142864,
+        "total": 144947,
+        "rate": 0.985629,
+        "ci95_wilson": [
+          0.985004,
+          0.986229
+        ]
+      },
+      "smiles_or_inchikey_mismatch": {
+        "compared": 142864,
+        "count": 8952,
+        "total": 144947,
+        "rate": 0.061761,
+        "ci95_wilson": [
+          0.060533,
+          0.063011
+        ]
+      },
+      "adduct_contaminated_name": {
+        "count": 28473,
+        "total": 144947,
+        "rate": 0.196437,
+        "ci95_wilson": [
+          0.1944,
+          0.198491
+        ]
+      },
+      "confidence_field_present": {
+        "count": 83707,
+        "total": 144947,
+        "rate": 0.577501,
+        "ci95_wilson": [
+          0.574956,
+          0.580042
+        ]
+      },
+      "exact_mass_present": {
+        "count": 144947,
+        "total": 144947,
+        "rate": 1.0,
+        "ci95_wilson": [
+          0.999973,
+          1.0
+        ]
+      },
+      "formula_present": {
+        "count": 144947,
+        "total": 144947,
+        "rate": 1.0,
+        "ci95_wilson": [
+          0.999973,
+          1.0
+        ]
+      },
+      "name_to_multiple_inchikey": {
+        "name_pairs": 30098,
+        "count": 1721,
+        "total": 144947,
+        "rate": 0.011873,
+        "ci95_wilson": [
+          0.011328,
+          0.012444
+        ]
+      },
+      "inchikey_to_multiple_names": {
+        "key_pairs": 20505,
+        "count": 14286,
+        "total": 144947,
+        "rate": 0.09856,
+        "ci95_wilson": [
+          0.097036,
+          0.100105
+        ]
+      }
+    },
+    "GNPS2": {
+      "label": "GNPS2",
+      "n_records": 1677,
+      "name_present": {
+        "count": 1677,
+        "total": 1677,
+        "rate": 1.0,
+        "ci95_wilson": [
+          0.997715,
+          1.0
+        ]
+      },
+      "structure_id_present": {
+        "count": 1677,
+        "total": 1677,
+        "rate": 1.0,
+        "ci95_wilson": [
+          0.997715,
+          1.0
+        ]
+      },
+      "valid_inchikey_present": {
+        "count": 1677,
+        "total": 1677,
+        "rate": 1.0,
+        "ci95_wilson": [
+          0.997715,
+          1.0
+        ]
+      },
+      "smiles_or_inchikey_mismatch": {
+        "compared": 1677,
+        "count": 0,
+        "total": 1677,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.002285
+        ]
+      },
+      "adduct_contaminated_name": {
+        "count": 6,
+        "total": 1677,
+        "rate": 0.003578,
+        "ci95_wilson": [
+          0.001641,
+          0.007784
+        ]
+      },
+      "confidence_field_present": {
+        "count": 1677,
+        "total": 1677,
+        "rate": 1.0,
+        "ci95_wilson": [
+          0.997715,
+          1.0
+        ]
+      },
+      "exact_mass_present": {
+        "count": 1677,
+        "total": 1677,
+        "rate": 1.0,
+        "ci95_wilson": [
+          0.997715,
+          1.0
+        ]
+      },
+      "formula_present": {
+        "count": 1677,
+        "total": 1677,
+        "rate": 1.0,
+        "ci95_wilson": [
+          0.997715,
+          1.0
+        ]
+      },
+      "name_to_multiple_inchikey": {
+        "name_pairs": 1281,
+        "count": 44,
+        "total": 1677,
+        "rate": 0.026237,
+        "ci95_wilson": [
+          0.019602,
+          0.035038
+        ]
+      },
+      "inchikey_to_multiple_names": {
+        "key_pairs": 1273,
+        "count": 15,
+        "total": 1677,
+        "rate": 0.008945,
+        "ci95_wilson": [
+          0.005428,
+          0.014706
+        ]
+      }
+    }
+  },
+  "by_gnps_library": {
+    "CASMI": {
+      "label": "CASMI",
+      "n_records": 529,
+      "name_present": {
+        "count": 529,
+        "total": 529,
+        "rate": 1.0,
+        "ci95_wilson": [
+          0.992791,
+          1.0
+        ]
+      },
+      "structure_id_present": {
+        "count": 529,
+        "total": 529,
+        "rate": 1.0,
+        "ci95_wilson": [
+          0.992791,
+          1.0
+        ]
+      },
+      "valid_inchikey_present": {
+        "count": 529,
+        "total": 529,
+        "rate": 1.0,
+        "ci95_wilson": [
+          0.992791,
+          1.0
+        ]
+      },
+      "smiles_or_inchikey_mismatch": {
+        "compared": 529,
+        "count": 0,
+        "total": 529,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.007209
+        ]
+      },
+      "adduct_contaminated_name": {
+        "count": 6,
+        "total": 529,
+        "rate": 0.011342,
+        "ci95_wilson": [
+          0.005208,
+          0.024522
+        ]
+      },
+      "confidence_field_present": {
+        "count": 529,
+        "total": 529,
+        "rate": 1.0,
+        "ci95_wilson": [
+          0.992791,
+          1.0
+        ]
+      },
+      "exact_mass_present": {
+        "count": 529,
+        "total": 529,
+        "rate": 1.0,
+        "ci95_wilson": [
+          0.992791,
+          1.0
+        ]
+      },
+      "formula_present": {
+        "count": 529,
+        "total": 529,
+        "rate": 1.0,
+        "ci95_wilson": [
+          0.992791,
+          1.0
+        ]
+      },
+      "name_to_multiple_inchikey": {
+        "name_pairs": 458,
+        "count": 4,
+        "total": 529,
+        "rate": 0.007561,
+        "ci95_wilson": [
+          0.002944,
+          0.019279
+        ]
+      },
+      "inchikey_to_multiple_names": {
+        "key_pairs": 457,
+        "count": 2,
+        "total": 529,
+        "rate": 0.003781,
+        "ci95_wilson": [
+          0.001037,
+          0.013679
+        ]
+      }
+    },
+    "GNPS-EMBL-MCF": {
+      "label": "GNPS-EMBL-MCF",
+      "n_records": 492,
+      "name_present": {
+        "count": 492,
+        "total": 492,
+        "rate": 1.0,
+        "ci95_wilson": [
+          0.992253,
+          1.0
+        ]
+      },
+      "structure_id_present": {
+        "count": 492,
+        "total": 492,
+        "rate": 1.0,
+        "ci95_wilson": [
+          0.992253,
+          1.0
+        ]
+      },
+      "valid_inchikey_present": {
+        "count": 492,
+        "total": 492,
+        "rate": 1.0,
+        "ci95_wilson": [
+          0.992253,
+          1.0
+        ]
+      },
+      "smiles_or_inchikey_mismatch": {
+        "compared": 492,
+        "count": 0,
+        "total": 492,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.007747
+        ]
+      },
+      "adduct_contaminated_name": {
+        "count": 0,
+        "total": 492,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.007747
+        ]
+      },
+      "confidence_field_present": {
+        "count": 492,
+        "total": 492,
+        "rate": 1.0,
+        "ci95_wilson": [
+          0.992253,
+          1.0
+        ]
+      },
+      "exact_mass_present": {
+        "count": 492,
+        "total": 492,
+        "rate": 1.0,
+        "ci95_wilson": [
+          0.992253,
+          1.0
+        ]
+      },
+      "formula_present": {
+        "count": 492,
+        "total": 492,
+        "rate": 1.0,
+        "ci95_wilson": [
+          0.992253,
+          1.0
+        ]
+      },
+      "name_to_multiple_inchikey": {
+        "name_pairs": 355,
+        "count": 28,
+        "total": 492,
+        "rate": 0.056911,
+        "ci95_wilson": [
+          0.039665,
+          0.081022
+        ]
+      },
+      "inchikey_to_multiple_names": {
+        "key_pairs": 348,
+        "count": 13,
+        "total": 492,
+        "rate": 0.026423,
+        "ci95_wilson": [
+          0.015505,
+          0.044678
+        ]
+      }
+    },
+    "GNPS-SELLECKCHEM-FDA-PART2": {
+      "label": "GNPS-SELLECKCHEM-FDA-PART2",
+      "n_records": 656,
+      "name_present": {
+        "count": 656,
+        "total": 656,
+        "rate": 1.0,
+        "ci95_wilson": [
+          0.994178,
+          1.0
+        ]
+      },
+      "structure_id_present": {
+        "count": 656,
+        "total": 656,
+        "rate": 1.0,
+        "ci95_wilson": [
+          0.994178,
+          1.0
+        ]
+      },
+      "valid_inchikey_present": {
+        "count": 656,
+        "total": 656,
+        "rate": 1.0,
+        "ci95_wilson": [
+          0.994178,
+          1.0
+        ]
+      },
+      "smiles_or_inchikey_mismatch": {
+        "compared": 656,
+        "count": 0,
+        "total": 656,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.005822
+        ]
+      },
+      "adduct_contaminated_name": {
+        "count": 0,
+        "total": 656,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.005822
+        ]
+      },
+      "confidence_field_present": {
+        "count": 656,
+        "total": 656,
+        "rate": 1.0,
+        "ci95_wilson": [
+          0.994178,
+          1.0
+        ]
+      },
+      "exact_mass_present": {
+        "count": 656,
+        "total": 656,
+        "rate": 1.0,
+        "ci95_wilson": [
+          0.994178,
+          1.0
+        ]
+      },
+      "formula_present": {
+        "count": 656,
+        "total": 656,
+        "rate": 1.0,
+        "ci95_wilson": [
+          0.994178,
+          1.0
+        ]
+      },
+      "name_to_multiple_inchikey": {
+        "name_pairs": 535,
+        "count": 2,
+        "total": 656,
+        "rate": 0.003049,
+        "ci95_wilson": [
+          0.000836,
+          0.011047
+        ]
+      },
+      "inchikey_to_multiple_names": {
+        "key_pairs": 535,
+        "count": 0,
+        "total": 656,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.005822
+        ]
+      }
+    }
+  }
+}

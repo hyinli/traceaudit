@@ -1,0 +1,49 @@
+{
+  "generated_utc": "2026-12-26T10:02:11Z",
+  "tool_version": "0.1.0",
+  "all_passed": true,
+  "checks": {
+    "unit_tests": {
+      "passed": true,
+      "run": 13,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "build": {
+      "passed": true,
+      "returncode": 0,
+      "artifacts": [
+        "traceaudit-0.1.0-py3-none-any.whl",
+        "traceaudit-0.1.0.tar.gz"
+      ]
+    },
+    "json_schema": {
+      "passed": true,
+      "validated_records": 4,
+      "required_fields_match_core": true
+    },
+    "mztabm_mapping": {
+      "passed": true,
+      "mapped_fields": [
+        "adduct",
+        "compound_name",
+        "confidence_or_evidence",
+        "exact_mass",
+        "formula",
+        "inchikey_deposited",
+        "ms2_or_retention_evidence",
+        "smiles_or_inchi"
+      ],
+      "target_standard": "HUPO-PSI mzTab-M 2.0-M / 2.1"
+    },
+    "zenodo_metadata": {
+      "passed": true,
+      "doi_claimed": false,
+      "note": "Placeholder creator must be replaced before deposition; DOI is assigned by Zenodo on publication."
+    },
+    "ci_workflow": {
+      "passed": true
+    }
+  }
+}

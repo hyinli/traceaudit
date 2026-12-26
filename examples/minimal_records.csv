@@ -1,0 +1,5 @@
+﻿source,record_id,compound_name,smiles,inchi,inchikey_deposited,confidence_raw,formula,exact_mass,adduct,has_ms2_peaks,has_spectral_match_field,has_retention_time
+CSV:example,Caffeine-1,Caffeine,Cn1cnc2c1c(=O)n(C)c(=O)n2C,,RYYVLZVUVIJVGH-UHFFFAOYSA-N,standard,C8H10N4O2,194.0804,[M+H]+,True,True,True
+CSV:example,Quercitrin-1,Quercitrin,CC1OC(OC2=C(OC3=CC(O)=CC(O)=C3C2=O)C2=CC(O)=C(O)C=C2)C(O)C(O)C1O,,OXGUCUVFOIWWQJ-HQBVPOQASA-N,putative_annotated,C21H20O11,448.1006,[M-H]-,True,True,False
+CSV:example,Caffeine-2,Caffeine [M+H]+,Cn1cnc2c1c(=O)n(C)c(=O)n2C,,OXGUCUVFOIWWQJ-HQBVPOQASA-N,standard,C8H10N4O2,194.0804,,True,False,False
+CSV:example,Unknown-1,Unknown compound,,,,,,,,False,False,False

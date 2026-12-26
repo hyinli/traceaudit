@@ -1,0 +1,3957 @@
+{
+  "definition": {
+    "unit": "unique InChIKey connectivity layer (first 14 chars) shared between S1=MassBank and S2=GNPS2 library",
+    "R_repro_stereo": "fraction of shared connectivity keys with >=1 identical full InChIKey (first 14 chars) across sources",
+    "R_repro_stereo_exact_set": "fraction where the set of stereo keys is identical on both sides",
+    "R_repro_name": "fraction with >=1 identical normalized compound name across sources",
+    "R_repro_full": "fraction with both R_repro_stereo and R_repro_name",
+    "caveat": "Measures cross-source reproducibility, NOT chemical correctness; GNPS2 inchikey may be derived internally from its SMILES, so agreement is an upper bound on independent corroboration."
+  },
+  "s1_massbank": {
+    "records": 144947,
+    "unique_connectivity_keys": 18574,
+    "primary_defect_connectivity_keys": 2714
+  },
+  "s2_gnps2": {
+    "records": 2861777,
+    "libraries_total": 114,
+    "libraries_with_legal_inchikey_matching_s1": 88,
+    "records_with_legal_inchikey_matching_s1": 310508
+  },
+  "primary_independent": {
+    "library": "INDEPENDENT_LIBS",
+    "is_import_library": false,
+    "n_shared_connectivity_keys": 5552,
+    "n_gnps2_matched_spectra": 239080,
+    "R_repro_stereo": {
+      "count": 4816,
+      "total": 5552,
+      "rate": 0.867435,
+      "ci95_wilson": [
+        0.858261,
+        0.876101
+      ]
+    },
+    "R_repro_stereo_exact_set": {
+      "count": 3394,
+      "total": 5552,
+      "rate": 0.611311,
+      "ci95_wilson": [
+        0.598416,
+        0.624052
+      ]
+    },
+    "R_repro_name": {
+      "count": 2467,
+      "total": 5552,
+      "rate": 0.444344,
+      "ci95_wilson": [
+        0.431317,
+        0.457449
+      ]
+    },
+    "R_repro_full": {
+      "count": 2317,
+      "total": 5552,
+      "rate": 0.417327,
+      "ci95_wilson": [
+        0.404418,
+        0.430351
+      ]
+    },
+    "libraries_included": [
+      "3-HYDROXY-ACYL-AMIDES-LIBRARY",
+      "AASDB",
+      "BERKELEY-LAB",
+      "BILELIB19",
+      "BIRMINGHAM-UHPLC-MS-NEG",
+      "BIRMINGHAM-UHPLC-MS-POS",
+      "BMDMS-NP",
+      "CASMI",
+      "CEMBIO_OXYLIPINS",
+      "CMMC-FOOD-BIOMARKERS",
+      "DEREPLICATOR_IDENTIFIED_LIBRARY",
+      "DMIM-DRUG-METABOLITE-LIBRARY",
+      "ECG-ACYL-AMIDES-C4-C24-LIBRARY",
+      "ECRFS_DB",
+      "ELIXDB-LICHEN-DATABASE",
+      "GLUCURONIDE-REACTIONS-NEGATIVE",
+      "GLUCURONIDE-REACTIONS-POSITIVE",
+      "GNPS-ALKYLAMINES-LIBRARY",
+      "GNPS-COLLECTIONS-MISC",
+      "GNPS-COLLECTIONS-PESTICIDES-NEGATIVE",
+      "GNPS-COLLECTIONS-PESTICIDES-POSITIVE",
+      "GNPS-EMBL-MCF",
+      "GNPS-IIMN-PROPOGATED",
+      "GNPS-IOBA-NHC",
+      "GNPS-ION-MOBILITY-LIBRARY",
+      "GNPS-ION-MOBILITY-LIBRARY-FILTERED",
+      "GNPS-LIBRARY",
+      "GNPS-LIPID-MAPS-STANDARDS-SPECTRA-DB",
+      "GNPS-MSMLS",
+      "GNPS-N-ACYL-LIPIDS-MASSQL",
+      "GNPS-NIH-CLINICALCOLLECTION1",
+      "GNPS-NIH-CLINICALCOLLECTION2",
+      "GNPS-NIH-NATURALPRODUCTSLIBRARY",
+      "GNPS-NIH-NATURALPRODUCTSLIBRARY_ROUND2_NEGATIVE",
+      "GNPS-NIH-NATURALPRODUCTSLIBRARY_ROUND2_POSITIVE",
+      "GNPS-NIH-SMALLMOLECULEPHARMACOLOGICALLYACTIVE",
+      "GNPS-NIST14-MATCHES",
+      "GNPS-NUTRI-METAB-FEM-NEG",
+      "GNPS-NUTRI-METAB-FEM-POS",
+      "GNPS-REFRAME-DRUG-CCS-LIBRARY",
+      "GNPS-SAM-SIK-KANG-LEGACY-LIBRARY",
+      "GNPS-SCIEX-LIBRARY",
+      "GNPS-SELLECKCHEM-FDA-PART2",
+      "GNPS-SYNTHESIS-CARNITINES",
+      "GNPS-XENORHABDUS-PHOTORHABDUS-COMPOUNDS-LIBRARY",
+      "HCE-CELL-LYSATE-LIPIDS",
+      "HMDB",
+      "IQAMDB",
+      "LDB_NEGATIVE",
+      "LDB_POSITIVE",
+      "LEAFBOT",
+      "MCE-DRUG",
+      "MIADB",
+      "MMV_NEGATIVE",
+      "MMV_POSITIVE",
+      "MSNLIB-NEGATIVE",
+      "MSNLIB-POSITIVE",
+      "MULTIPLEX-SYNTHESIS-LIBRARY-ALL-PARTITION-1",
+      "MULTIPLEX-SYNTHESIS-LIBRARY-ALL-PARTITION-2",
+      "MULTIPLEX-SYNTHESIS-LIBRARY-ALL-PARTITION-3",
+      "MULTIPLEX-SYNTHESIS-LIBRARY-ALL-PARTITION-4",
+      "MULTIPLEX-SYNTHESIS-LIBRARY-ALL-PARTITION-5",
+      "MULTIPLEX-SYNTHESIS-LIBRARY-ALL-PARTITION-6",
+      "MULTIPLEX-SYNTHESIS-LIBRARY-ALL-PARTITION-7",
+      "MULTIPLEX-SYNTHESIS-LIBRARY-FILTERED-PARTITION-1",
+      "MULTIPLEX-SYNTHESIS-LIBRARY-FILTERED-PARTITION-2",
+      "MULTIPLEX-SYNTHESIS-LIBRARY-FILTERED-PARTITION-3",
+      "MULTIPLEX-SYNTHESIS-LIBRARY-FILTERED-PARTITION-4",
+      "NEO-MSMS",
+      "PHENOLICSDB",
+      "PNNL-LIPIDS-POSITIVE",
+      "PSU-MSMLS",
+      "PYRROLIZIDINE-ALKALOID-SPECTRAL-LIBRARY",
+      "REFRAME-NEGATIVE-LIBRARY",
+      "REFRAME-POSITIVE-LIBRARY",
+      "RESPECT",
+      "SUMNER",
+      "TUEBINGEN-NATURAL-PRODUCT-COLLECTION",
+      "UM-NPDC",
+      "USER-CONTRIBUTED-GNPS2",
+      "WFSR-LIBRARY",
+      "WINE-DB-ORBITRAP",
+      "WINE-DB-QTOF",
+      "XANTHONES-DB",
+      "ZENOTOF-STEROID-LIBRARY"
+    ]
+  },
+  "import_propagation_control": {
+    "library": "IMPORT_LIBS",
+    "is_import_library": false,
+    "n_shared_connectivity_keys": 5863,
+    "n_gnps2_matched_spectra": 71428,
+    "R_repro_stereo": {
+      "count": 5666,
+      "total": 5863,
+      "rate": 0.966399,
+      "ci95_wilson": [
+        0.961473,
+        0.970715
+      ]
+    },
+    "R_repro_stereo_exact_set": {
+      "count": 4919,
+      "total": 5863,
+      "rate": 0.83899,
+      "ci95_wilson": [
+        0.829361,
+        0.848176
+      ]
+    },
+    "R_repro_name": {
+      "count": 2083,
+      "total": 5863,
+      "rate": 0.355279,
+      "ci95_wilson": [
+        0.343127,
+        0.367621
+      ]
+    },
+    "R_repro_full": {
+      "count": 2039,
+      "total": 5863,
+      "rate": 0.347774,
+      "ci95_wilson": [
+        0.335687,
+        0.360061
+      ]
+    },
+    "libraries_included": [
+      "MASSBANK",
+      "MASSBANKEU",
+      "MONA"
+    ]
+  },
+  "defect_propagation": {
+    "independent": {
+      "n_defect_conns_observed_in_gnps2": 718,
+      "gnps2_matches_massbank_stereo_bearing_key": {
+        "count": 543,
+        "total": 718,
+        "rate": 0.756267,
+        "ci95_wilson": [
+          0.723554,
+          0.786253
+        ]
+      },
+      "gnps2_matches_massbank_stereo_stripped_key": {
+        "count": 58,
+        "total": 718,
+        "rate": 0.08078,
+        "ci95_wilson": [
+          0.063007,
+          0.103014
+        ]
+      },
+      "gnps2_matches_neither": {
+        "count": 117,
+        "total": 718,
+        "rate": 0.162953,
+        "ci95_wilson": [
+          0.137744,
+          0.191748
+        ]
+      }
+    },
+    "import_control": {
+      "n_defect_conns_observed_in_gnps2": 1048,
+      "gnps2_matches_massbank_stereo_bearing_key": {
+        "count": 934,
+        "total": 1048,
+        "rate": 0.891221,
+        "ci95_wilson": [
+          0.870922,
+          0.908663
+        ]
+      },
+      "gnps2_matches_massbank_stereo_stripped_key": {
+        "count": 80,
+        "total": 1048,
+        "rate": 0.076336,
+        "ci95_wilson": [
+          0.061762,
+          0.094005
+        ]
+      },
+      "gnps2_matches_neither": {
+        "count": 34,
+        "total": 1048,
+        "rate": 0.032443,
+        "ci95_wilson": [
+          0.023308,
+          0.044993
+        ]
+      }
+    }
+  },
+  "by_library": {
+    "MASSBANK": {
+      "library": "MASSBANK",
+      "is_import_library": true,
+      "n_shared_connectivity_keys": 5181,
+      "n_gnps2_matched_spectra": 47140,
+      "R_repro_stereo": {
+        "count": 5093,
+        "total": 5181,
+        "rate": 0.983015,
+        "ci95_wilson": [
+          0.979122,
+          0.986192
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 4447,
+        "total": 5181,
+        "rate": 0.858329,
+        "ci95_wilson": [
+          0.848568,
+          0.867559
+        ]
+      },
+      "R_repro_name": {
+        "count": 1804,
+        "total": 5181,
+        "rate": 0.348195,
+        "ci95_wilson": [
+          0.33534,
+          0.361276
+        ]
+      },
+      "R_repro_full": {
+        "count": 1791,
+        "total": 5181,
+        "rate": 0.345686,
+        "ci95_wilson": [
+          0.332855,
+          0.358746
+        ]
+      }
+    },
+    "MONA": {
+      "library": "MONA",
+      "is_import_library": true,
+      "n_shared_connectivity_keys": 2256,
+      "n_gnps2_matched_spectra": 23108,
+      "R_repro_stereo": {
+        "count": 2050,
+        "total": 2256,
+        "rate": 0.908688,
+        "ci95_wilson": [
+          0.896097,
+          0.91989
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 1558,
+        "total": 2256,
+        "rate": 0.690603,
+        "ci95_wilson": [
+          0.671218,
+          0.70934
+        ]
+      },
+      "R_repro_name": {
+        "count": 1039,
+        "total": 2256,
+        "rate": 0.46055,
+        "ci95_wilson": [
+          0.440066,
+          0.481167
+        ]
+      },
+      "R_repro_full": {
+        "count": 980,
+        "total": 2256,
+        "rate": 0.434397,
+        "ci95_wilson": [
+          0.414072,
+          0.454946
+        ]
+      }
+    },
+    "MSNLIB-POSITIVE": {
+      "library": "MSNLIB-POSITIVE",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 1786,
+      "n_gnps2_matched_spectra": 22978,
+      "R_repro_stereo": {
+        "count": 1521,
+        "total": 1786,
+        "rate": 0.851624,
+        "ci95_wilson": [
+          0.834384,
+          0.867355
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 1091,
+        "total": 1786,
+        "rate": 0.610862,
+        "ci95_wilson": [
+          0.588036,
+          0.633213
+        ]
+      },
+      "R_repro_name": {
+        "count": 940,
+        "total": 1786,
+        "rate": 0.526316,
+        "ci95_wilson": [
+          0.503127,
+          0.549391
+        ]
+      },
+      "R_repro_full": {
+        "count": 859,
+        "total": 1786,
+        "rate": 0.480963,
+        "ci95_wilson": [
+          0.457857,
+          0.504151
+        ]
+      }
+    },
+    "MSNLIB-NEGATIVE": {
+      "library": "MSNLIB-NEGATIVE",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 1356,
+      "n_gnps2_matched_spectra": 16245,
+      "R_repro_stereo": {
+        "count": 1066,
+        "total": 1356,
+        "rate": 0.786136,
+        "ci95_wilson": [
+          0.763519,
+          0.807136
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 705,
+        "total": 1356,
+        "rate": 0.519912,
+        "ci95_wilson": [
+          0.493301,
+          0.546409
+        ]
+      },
+      "R_repro_name": {
+        "count": 706,
+        "total": 1356,
+        "rate": 0.520649,
+        "ci95_wilson": [
+          0.494038,
+          0.547143
+        ]
+      },
+      "R_repro_full": {
+        "count": 613,
+        "total": 1356,
+        "rate": 0.452065,
+        "ci95_wilson": [
+          0.425747,
+          0.478653
+        ]
+      }
+    },
+    "GNPS-LIBRARY": {
+      "library": "GNPS-LIBRARY",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 1338,
+      "n_gnps2_matched_spectra": 5126,
+      "R_repro_stereo": {
+        "count": 1137,
+        "total": 1338,
+        "rate": 0.849776,
+        "ci95_wilson": [
+          0.829631,
+          0.867918
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 728,
+        "total": 1338,
+        "rate": 0.544096,
+        "ci95_wilson": [
+          0.517321,
+          0.570618
+        ]
+      },
+      "R_repro_name": {
+        "count": 784,
+        "total": 1338,
+        "rate": 0.585949,
+        "ci95_wilson": [
+          0.559348,
+          0.612059
+        ]
+      },
+      "R_repro_full": {
+        "count": 713,
+        "total": 1338,
+        "rate": 0.532885,
+        "ci95_wilson": [
+          0.506096,
+          0.559486
+        ]
+      }
+    },
+    "REFRAME-POSITIVE-LIBRARY": {
+      "library": "REFRAME-POSITIVE-LIBRARY",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 1238,
+      "n_gnps2_matched_spectra": 1632,
+      "R_repro_stereo": {
+        "count": 1005,
+        "total": 1238,
+        "rate": 0.811793,
+        "ci95_wilson": [
+          0.789068,
+          0.83259
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 789,
+        "total": 1238,
+        "rate": 0.637318,
+        "ci95_wilson": [
+          0.61015,
+          0.663637
+        ]
+      },
+      "R_repro_name": {
+        "count": 631,
+        "total": 1238,
+        "rate": 0.509693,
+        "ci95_wilson": [
+          0.481859,
+          0.537467
+        ]
+      },
+      "R_repro_full": {
+        "count": 543,
+        "total": 1238,
+        "rate": 0.438611,
+        "ci95_wilson": [
+          0.411201,
+          0.4664
+        ]
+      }
+    },
+    "MCE-DRUG": {
+      "library": "MCE-DRUG",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 1022,
+      "n_gnps2_matched_spectra": 7910,
+      "R_repro_stereo": {
+        "count": 928,
+        "total": 1022,
+        "rate": 0.908023,
+        "ci95_wilson": [
+          0.888745,
+          0.924246
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 693,
+        "total": 1022,
+        "rate": 0.678082,
+        "ci95_wilson": [
+          0.648817,
+          0.706014
+        ]
+      },
+      "R_repro_name": {
+        "count": 562,
+        "total": 1022,
+        "rate": 0.549902,
+        "ci95_wilson": [
+          0.519271,
+          0.58016
+        ]
+      },
+      "R_repro_full": {
+        "count": 535,
+        "total": 1022,
+        "rate": 0.523483,
+        "ci95_wilson": [
+          0.492832,
+          0.553959
+        ]
+      }
+    },
+    "GNPS-NIST14-MATCHES": {
+      "library": "GNPS-NIST14-MATCHES",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 1018,
+      "n_gnps2_matched_spectra": 3813,
+      "R_repro_stereo": {
+        "count": 828,
+        "total": 1018,
+        "rate": 0.81336,
+        "ci95_wilson": [
+          0.788263,
+          0.8361
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 501,
+        "total": 1018,
+        "rate": 0.492141,
+        "ci95_wilson": [
+          0.461518,
+          0.522824
+        ]
+      },
+      "R_repro_name": {
+        "count": 479,
+        "total": 1018,
+        "rate": 0.47053,
+        "ci95_wilson": [
+          0.440038,
+          0.501245
+        ]
+      },
+      "R_repro_full": {
+        "count": 460,
+        "total": 1018,
+        "rate": 0.451866,
+        "ci95_wilson": [
+          0.421532,
+          0.482562
+        ]
+      }
+    },
+    "BERKELEY-LAB": {
+      "library": "BERKELEY-LAB",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 1014,
+      "n_gnps2_matched_spectra": 7560,
+      "R_repro_stereo": {
+        "count": 834,
+        "total": 1014,
+        "rate": 0.822485,
+        "ci95_wilson": [
+          0.797762,
+          0.844774
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 487,
+        "total": 1014,
+        "rate": 0.480276,
+        "ci95_wilson": [
+          0.449657,
+          0.511044
+        ]
+      },
+      "R_repro_name": {
+        "count": 565,
+        "total": 1014,
+        "rate": 0.557199,
+        "ci95_wilson": [
+          0.526467,
+          0.587499
+        ]
+      },
+      "R_repro_full": {
+        "count": 534,
+        "total": 1014,
+        "rate": 0.526627,
+        "ci95_wilson": [
+          0.495853,
+          0.5572
+        ]
+      }
+    },
+    "DMIM-DRUG-METABOLITE-LIBRARY": {
+      "library": "DMIM-DRUG-METABOLITE-LIBRARY",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 1010,
+      "n_gnps2_matched_spectra": 2900,
+      "R_repro_stereo": {
+        "count": 934,
+        "total": 1010,
+        "rate": 0.924752,
+        "ci95_wilson": [
+          0.906826,
+          0.93946
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 713,
+        "total": 1010,
+        "rate": 0.705941,
+        "ci95_wilson": [
+          0.677104,
+          0.733217
+        ]
+      },
+      "R_repro_name": {
+        "count": 577,
+        "total": 1010,
+        "rate": 0.571287,
+        "ci95_wilson": [
+          0.540553,
+          0.601481
+        ]
+      },
+      "R_repro_full": {
+        "count": 544,
+        "total": 1010,
+        "rate": 0.538614,
+        "ci95_wilson": [
+          0.507782,
+          0.569153
+        ]
+      }
+    },
+    "GNPS-ION-MOBILITY-LIBRARY": {
+      "library": "GNPS-ION-MOBILITY-LIBRARY",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 800,
+      "n_gnps2_matched_spectra": 3192,
+      "R_repro_stereo": {
+        "count": 634,
+        "total": 800,
+        "rate": 0.7925,
+        "ci95_wilson": [
+          0.763034,
+          0.81917
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 471,
+        "total": 800,
+        "rate": 0.58875,
+        "ci95_wilson": [
+          0.554307,
+          0.622344
+        ]
+      },
+      "R_repro_name": {
+        "count": 427,
+        "total": 800,
+        "rate": 0.53375,
+        "ci95_wilson": [
+          0.499102,
+          0.568075
+        ]
+      },
+      "R_repro_full": {
+        "count": 370,
+        "total": 800,
+        "rate": 0.4625,
+        "ci95_wilson": [
+          0.428211,
+          0.497147
+        ]
+      }
+    },
+    "BMDMS-NP": {
+      "library": "BMDMS-NP",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 798,
+      "n_gnps2_matched_spectra": 81936,
+      "R_repro_stereo": {
+        "count": 616,
+        "total": 798,
+        "rate": 0.77193,
+        "ci95_wilson": [
+          0.741556,
+          0.799698
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 331,
+        "total": 798,
+        "rate": 0.414787,
+        "ci95_wilson": [
+          0.381091,
+          0.449299
+        ]
+      },
+      "R_repro_name": {
+        "count": 504,
+        "total": 798,
+        "rate": 0.631579,
+        "ci95_wilson": [
+          0.597555,
+          0.664342
+        ]
+      },
+      "R_repro_full": {
+        "count": 420,
+        "total": 798,
+        "rate": 0.526316,
+        "ci95_wilson": [
+          0.49163,
+          0.56075
+        ]
+      }
+    },
+    "GNPS-NIH-SMALLMOLECULEPHARMACOLOGICALLYACTIVE": {
+      "library": "GNPS-NIH-SMALLMOLECULEPHARMACOLOGICALLYACTIVE",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 786,
+      "n_gnps2_matched_spectra": 1006,
+      "R_repro_stereo": {
+        "count": 708,
+        "total": 786,
+        "rate": 0.900763,
+        "ci95_wilson": [
+          0.877873,
+          0.919756
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 542,
+        "total": 786,
+        "rate": 0.689567,
+        "ci95_wilson": [
+          0.656366,
+          0.720925
+        ]
+      },
+      "R_repro_name": {
+        "count": 389,
+        "total": 786,
+        "rate": 0.494911,
+        "ci95_wilson": [
+          0.460068,
+          0.529804
+        ]
+      },
+      "R_repro_full": {
+        "count": 367,
+        "total": 786,
+        "rate": 0.466921,
+        "ci95_wilson": [
+          0.432288,
+          0.501876
+        ]
+      }
+    },
+    "GNPS-REFRAME-DRUG-CCS-LIBRARY": {
+      "library": "GNPS-REFRAME-DRUG-CCS-LIBRARY",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 766,
+      "n_gnps2_matched_spectra": 1001,
+      "R_repro_stereo": {
+        "count": 605,
+        "total": 766,
+        "rate": 0.789817,
+        "ci95_wilson": [
+          0.759554,
+          0.817189
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 463,
+        "total": 766,
+        "rate": 0.604439,
+        "ci95_wilson": [
+          0.569373,
+          0.638462
+        ]
+      },
+      "R_repro_name": {
+        "count": 389,
+        "total": 766,
+        "rate": 0.507833,
+        "ci95_wilson": [
+          0.472478,
+          0.543109
+        ]
+      },
+      "R_repro_full": {
+        "count": 330,
+        "total": 766,
+        "rate": 0.430809,
+        "ci95_wilson": [
+          0.396173,
+          0.466136
+        ]
+      }
+    },
+    "WFSR-LIBRARY": {
+      "library": "WFSR-LIBRARY",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 689,
+      "n_gnps2_matched_spectra": 5064,
+      "R_repro_stereo": {
+        "count": 607,
+        "total": 689,
+        "rate": 0.880987,
+        "ci95_wilson": [
+          0.854671,
+          0.903078
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 488,
+        "total": 689,
+        "rate": 0.708273,
+        "ci95_wilson": [
+          0.673251,
+          0.740985
+        ]
+      },
+      "R_repro_name": {
+        "count": 354,
+        "total": 689,
+        "rate": 0.513788,
+        "ci95_wilson": [
+          0.476495,
+          0.550928
+        ]
+      },
+      "R_repro_full": {
+        "count": 332,
+        "total": 689,
+        "rate": 0.481858,
+        "ci95_wilson": [
+          0.444752,
+          0.519165
+        ]
+      }
+    },
+    "MASSBANKEU": {
+      "library": "MASSBANKEU",
+      "is_import_library": true,
+      "n_shared_connectivity_keys": 608,
+      "n_gnps2_matched_spectra": 1180,
+      "R_repro_stereo": {
+        "count": 605,
+        "total": 608,
+        "rate": 0.995066,
+        "ci95_wilson": [
+          0.985594,
+          0.998321
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 540,
+        "total": 608,
+        "rate": 0.888158,
+        "ci95_wilson": [
+          0.860629,
+          0.910813
+        ]
+      },
+      "R_repro_name": {
+        "count": 282,
+        "total": 608,
+        "rate": 0.463816,
+        "ci95_wilson": [
+          0.424528,
+          0.503558
+        ]
+      },
+      "R_repro_full": {
+        "count": 281,
+        "total": 608,
+        "rate": 0.462171,
+        "ci95_wilson": [
+          0.422903,
+          0.501914
+        ]
+      }
+    },
+    "HMDB": {
+      "library": "HMDB",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 581,
+      "n_gnps2_matched_spectra": 1721,
+      "R_repro_stereo": {
+        "count": 540,
+        "total": 581,
+        "rate": 0.929432,
+        "ci95_wilson": [
+          0.905665,
+          0.947558
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 323,
+        "total": 581,
+        "rate": 0.555938,
+        "ci95_wilson": [
+          0.515301,
+          0.595841
+        ]
+      },
+      "R_repro_name": {
+        "count": 383,
+        "total": 581,
+        "rate": 0.659208,
+        "ci95_wilson": [
+          0.619735,
+          0.69659
+        ]
+      },
+      "R_repro_full": {
+        "count": 370,
+        "total": 581,
+        "rate": 0.636833,
+        "ci95_wilson": [
+          0.596948,
+          0.67492
+        ]
+      }
+    },
+    "REFRAME-NEGATIVE-LIBRARY": {
+      "library": "REFRAME-NEGATIVE-LIBRARY",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 532,
+      "n_gnps2_matched_spectra": 637,
+      "R_repro_stereo": {
+        "count": 432,
+        "total": 532,
+        "rate": 0.81203,
+        "ci95_wilson": [
+          0.776638,
+          0.842948
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 316,
+        "total": 532,
+        "rate": 0.593985,
+        "ci95_wilson": [
+          0.551725,
+          0.634897
+        ]
+      },
+      "R_repro_name": {
+        "count": 280,
+        "total": 532,
+        "rate": 0.526316,
+        "ci95_wilson": [
+          0.48385,
+          0.568404
+        ]
+      },
+      "R_repro_full": {
+        "count": 240,
+        "total": 532,
+        "rate": 0.451128,
+        "ci95_wilson": [
+          0.409344,
+          0.493612
+        ]
+      }
+    },
+    "BIRMINGHAM-UHPLC-MS-POS": {
+      "library": "BIRMINGHAM-UHPLC-MS-POS",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 479,
+      "n_gnps2_matched_spectra": 6289,
+      "R_repro_stereo": {
+        "count": 449,
+        "total": 479,
+        "rate": 0.93737,
+        "ci95_wilson": [
+          0.912,
+          0.95578
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 250,
+        "total": 479,
+        "rate": 0.521921,
+        "ci95_wilson": [
+          0.477191,
+          0.566302
+        ]
+      },
+      "R_repro_name": {
+        "count": 344,
+        "total": 479,
+        "rate": 0.718163,
+        "ci95_wilson": [
+          0.676261,
+          0.756593
+        ]
+      },
+      "R_repro_full": {
+        "count": 335,
+        "total": 479,
+        "rate": 0.699374,
+        "ci95_wilson": [
+          0.656858,
+          0.738717
+        ]
+      }
+    },
+    "BIRMINGHAM-UHPLC-MS-NEG": {
+      "library": "BIRMINGHAM-UHPLC-MS-NEG",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 457,
+      "n_gnps2_matched_spectra": 6164,
+      "R_repro_stereo": {
+        "count": 423,
+        "total": 457,
+        "rate": 0.925602,
+        "ci95_wilson": [
+          0.897834,
+          0.946274
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 228,
+        "total": 457,
+        "rate": 0.498906,
+        "ci95_wilson": [
+          0.453265,
+          0.544565
+        ]
+      },
+      "R_repro_name": {
+        "count": 318,
+        "total": 457,
+        "rate": 0.695842,
+        "ci95_wilson": [
+          0.652176,
+          0.736244
+        ]
+      },
+      "R_repro_full": {
+        "count": 310,
+        "total": 457,
+        "rate": 0.678337,
+        "ci95_wilson": [
+          0.634177,
+          0.719524
+        ]
+      }
+    },
+    "CASMI": {
+      "library": "CASMI",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 443,
+      "n_gnps2_matched_spectra": 515,
+      "R_repro_stereo": {
+        "count": 436,
+        "total": 443,
+        "rate": 0.984199,
+        "ci95_wilson": [
+          0.967747,
+          0.992325
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 375,
+        "total": 443,
+        "rate": 0.846501,
+        "ci95_wilson": [
+          0.809967,
+          0.877077
+        ]
+      },
+      "R_repro_name": {
+        "count": 271,
+        "total": 443,
+        "rate": 0.611738,
+        "ci95_wilson": [
+          0.56558,
+          0.655975
+        ]
+      },
+      "R_repro_full": {
+        "count": 268,
+        "total": 443,
+        "rate": 0.604966,
+        "ci95_wilson": [
+          0.558728,
+          0.649399
+        ]
+      }
+    },
+    "GNPS-NIH-NATURALPRODUCTSLIBRARY_ROUND2_POSITIVE": {
+      "library": "GNPS-NIH-NATURALPRODUCTSLIBRARY_ROUND2_POSITIVE",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 436,
+      "n_gnps2_matched_spectra": 889,
+      "R_repro_stereo": {
+        "count": 246,
+        "total": 436,
+        "rate": 0.56422,
+        "ci95_wilson": [
+          0.517316,
+          0.610003
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 130,
+        "total": 436,
+        "rate": 0.298165,
+        "ci95_wilson": [
+          0.257141,
+          0.342715
+        ]
+      },
+      "R_repro_name": {
+        "count": 181,
+        "total": 436,
+        "rate": 0.415138,
+        "ci95_wilson": [
+          0.369824,
+          0.461934
+        ]
+      },
+      "R_repro_full": {
+        "count": 148,
+        "total": 436,
+        "rate": 0.33945,
+        "ci95_wilson": [
+          0.296577,
+          0.385127
+        ]
+      }
+    },
+    "GNPS-SELLECKCHEM-FDA-PART2": {
+      "library": "GNPS-SELLECKCHEM-FDA-PART2",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 408,
+      "n_gnps2_matched_spectra": 493,
+      "R_repro_stereo": {
+        "count": 314,
+        "total": 408,
+        "rate": 0.769608,
+        "ci95_wilson": [
+          0.726348,
+          0.807839
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 270,
+        "total": 408,
+        "rate": 0.661765,
+        "ci95_wilson": [
+          0.614538,
+          0.705973
+        ]
+      },
+      "R_repro_name": {
+        "count": 209,
+        "total": 408,
+        "rate": 0.512255,
+        "ci95_wilson": [
+          0.463865,
+          0.560416
+        ]
+      },
+      "R_repro_full": {
+        "count": 191,
+        "total": 408,
+        "rate": 0.468137,
+        "ci95_wilson": [
+          0.420242,
+          0.516627
+        ]
+      }
+    },
+    "GNPS-MSMLS": {
+      "library": "GNPS-MSMLS",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 357,
+      "n_gnps2_matched_spectra": 848,
+      "R_repro_stereo": {
+        "count": 345,
+        "total": 357,
+        "rate": 0.966387,
+        "ci95_wilson": [
+          0.942174,
+          0.980669
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 151,
+        "total": 357,
+        "rate": 0.422969,
+        "ci95_wilson": [
+          0.372809,
+          0.474769
+        ]
+      },
+      "R_repro_name": {
+        "count": 273,
+        "total": 357,
+        "rate": 0.764706,
+        "ci95_wilson": [
+          0.718031,
+          0.805745
+        ]
+      },
+      "R_repro_full": {
+        "count": 267,
+        "total": 357,
+        "rate": 0.747899,
+        "ci95_wilson": [
+          0.70038,
+          0.79014
+        ]
+      }
+    },
+    "RESPECT": {
+      "library": "RESPECT",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 357,
+      "n_gnps2_matched_spectra": 559,
+      "R_repro_stereo": {
+        "count": 332,
+        "total": 357,
+        "rate": 0.929972,
+        "ci95_wilson": [
+          0.898669,
+          0.95212
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 128,
+        "total": 357,
+        "rate": 0.358543,
+        "ci95_wilson": [
+          0.310545,
+          0.409554
+        ]
+      },
+      "R_repro_name": {
+        "count": 198,
+        "total": 357,
+        "rate": 0.554622,
+        "ci95_wilson": [
+          0.502756,
+          0.605324
+        ]
+      },
+      "R_repro_full": {
+        "count": 194,
+        "total": 357,
+        "rate": 0.543417,
+        "ci95_wilson": [
+          0.491559,
+          0.594352
+        ]
+      }
+    },
+    "PSU-MSMLS": {
+      "library": "PSU-MSMLS",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 321,
+      "n_gnps2_matched_spectra": 532,
+      "R_repro_stereo": {
+        "count": 307,
+        "total": 321,
+        "rate": 0.956386,
+        "ci95_wilson": [
+          0.928133,
+          0.973845
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 143,
+        "total": 321,
+        "rate": 0.445483,
+        "ci95_wilson": [
+          0.392075,
+          0.50018
+        ]
+      },
+      "R_repro_name": {
+        "count": 239,
+        "total": 321,
+        "rate": 0.744548,
+        "ci95_wilson": [
+          0.694143,
+          0.78917
+        ]
+      },
+      "R_repro_full": {
+        "count": 234,
+        "total": 321,
+        "rate": 0.728972,
+        "ci95_wilson": [
+          0.677852,
+          0.774676
+        ]
+      }
+    },
+    "GNPS-EMBL-MCF": {
+      "library": "GNPS-EMBL-MCF",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 303,
+      "n_gnps2_matched_spectra": 481,
+      "R_repro_stereo": {
+        "count": 291,
+        "total": 303,
+        "rate": 0.960396,
+        "ci95_wilson": [
+          0.932062,
+          0.977202
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 153,
+        "total": 303,
+        "rate": 0.50495,
+        "ci95_wilson": [
+          0.448946,
+          0.560831
+        ]
+      },
+      "R_repro_name": {
+        "count": 216,
+        "total": 303,
+        "rate": 0.712871,
+        "ci95_wilson": [
+          0.659515,
+          0.760898
+        ]
+      },
+      "R_repro_full": {
+        "count": 211,
+        "total": 303,
+        "rate": 0.69637,
+        "ci95_wilson": [
+          0.642403,
+          0.74542
+        ]
+      }
+    },
+    "MULTIPLEX-SYNTHESIS-LIBRARY-FILTERED-PARTITION-2": {
+      "library": "MULTIPLEX-SYNTHESIS-LIBRARY-FILTERED-PARTITION-2",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 265,
+      "n_gnps2_matched_spectra": 6674,
+      "R_repro_stereo": {
+        "count": 206,
+        "total": 265,
+        "rate": 0.777358,
+        "ci95_wilson": [
+          0.723508,
+          0.823282
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 121,
+        "total": 265,
+        "rate": 0.456604,
+        "ci95_wilson": [
+          0.397678,
+          0.51677
+        ]
+      },
+      "R_repro_name": {
+        "count": 0,
+        "total": 265,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.014289
+        ]
+      },
+      "R_repro_full": {
+        "count": 0,
+        "total": 265,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.014289
+        ]
+      }
+    },
+    "MULTIPLEX-SYNTHESIS-LIBRARY-ALL-PARTITION-3": {
+      "library": "MULTIPLEX-SYNTHESIS-LIBRARY-ALL-PARTITION-3",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 259,
+      "n_gnps2_matched_spectra": 4343,
+      "R_repro_stereo": {
+        "count": 199,
+        "total": 259,
+        "rate": 0.76834,
+        "ci95_wilson": [
+          0.713263,
+          0.815572
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 123,
+        "total": 259,
+        "rate": 0.474903,
+        "ci95_wilson": [
+          0.414899,
+          0.535642
+        ]
+      },
+      "R_repro_name": {
+        "count": 0,
+        "total": 259,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.014615
+        ]
+      },
+      "R_repro_full": {
+        "count": 0,
+        "total": 259,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.014615
+        ]
+      }
+    },
+    "GNPS-SCIEX-LIBRARY": {
+      "library": "GNPS-SCIEX-LIBRARY",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 255,
+      "n_gnps2_matched_spectra": 260,
+      "R_repro_stereo": {
+        "count": 232,
+        "total": 255,
+        "rate": 0.909804,
+        "ci95_wilson": [
+          0.868298,
+          0.939146
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 169,
+        "total": 255,
+        "rate": 0.662745,
+        "ci95_wilson": [
+          0.602684,
+          0.717975
+        ]
+      },
+      "R_repro_name": {
+        "count": 155,
+        "total": 255,
+        "rate": 0.607843,
+        "ci95_wilson": [
+          0.546743,
+          0.665742
+        ]
+      },
+      "R_repro_full": {
+        "count": 146,
+        "total": 255,
+        "rate": 0.572549,
+        "ci95_wilson": [
+          0.511196,
+          0.631749
+        ]
+      }
+    },
+    "GNPS-NIH-CLINICALCOLLECTION1": {
+      "library": "GNPS-NIH-CLINICALCOLLECTION1",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 241,
+      "n_gnps2_matched_spectra": 288,
+      "R_repro_stereo": {
+        "count": 215,
+        "total": 241,
+        "rate": 0.892116,
+        "ci95_wilson": [
+          0.846621,
+          0.925307
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 161,
+        "total": 241,
+        "rate": 0.66805,
+        "ci95_wilson": [
+          0.606369,
+          0.724458
+        ]
+      },
+      "R_repro_name": {
+        "count": 139,
+        "total": 241,
+        "rate": 0.576763,
+        "ci95_wilson": [
+          0.513661,
+          0.637457
+        ]
+      },
+      "R_repro_full": {
+        "count": 128,
+        "total": 241,
+        "rate": 0.53112,
+        "ci95_wilson": [
+          0.468123,
+          0.593142
+        ]
+      }
+    },
+    "MULTIPLEX-SYNTHESIS-LIBRARY-ALL-PARTITION-7": {
+      "library": "MULTIPLEX-SYNTHESIS-LIBRARY-ALL-PARTITION-7",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 239,
+      "n_gnps2_matched_spectra": 1523,
+      "R_repro_stereo": {
+        "count": 204,
+        "total": 239,
+        "rate": 0.853556,
+        "ci95_wilson": [
+          0.803146,
+          0.892781
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 137,
+        "total": 239,
+        "rate": 0.573222,
+        "ci95_wilson": [
+          0.509844,
+          0.634283
+        ]
+      },
+      "R_repro_name": {
+        "count": 0,
+        "total": 239,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.015819
+        ]
+      },
+      "R_repro_full": {
+        "count": 0,
+        "total": 239,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.015819
+        ]
+      }
+    },
+    "LEAFBOT": {
+      "library": "LEAFBOT",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 236,
+      "n_gnps2_matched_spectra": 611,
+      "R_repro_stereo": {
+        "count": 201,
+        "total": 236,
+        "rate": 0.851695,
+        "ci95_wilson": [
+          0.800732,
+          0.891392
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 92,
+        "total": 236,
+        "rate": 0.389831,
+        "ci95_wilson": [
+          0.329847,
+          0.453344
+        ]
+      },
+      "R_repro_name": {
+        "count": 196,
+        "total": 236,
+        "rate": 0.830508,
+        "ci95_wilson": [
+          0.777438,
+          0.872991
+        ]
+      },
+      "R_repro_full": {
+        "count": 170,
+        "total": 236,
+        "rate": 0.720339,
+        "ci95_wilson": [
+          0.659897,
+          0.773722
+        ]
+      }
+    },
+    "MULTIPLEX-SYNTHESIS-LIBRARY-ALL-PARTITION-2": {
+      "library": "MULTIPLEX-SYNTHESIS-LIBRARY-ALL-PARTITION-2",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 236,
+      "n_gnps2_matched_spectra": 4763,
+      "R_repro_stereo": {
+        "count": 168,
+        "total": 236,
+        "rate": 0.711864,
+        "ci95_wilson": [
+          0.651054,
+          0.765888
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 104,
+        "total": 236,
+        "rate": 0.440678,
+        "ci95_wilson": [
+          0.378789,
+          0.504467
+        ]
+      },
+      "R_repro_name": {
+        "count": 0,
+        "total": 236,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.016017
+        ]
+      },
+      "R_repro_full": {
+        "count": 0,
+        "total": 236,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.016017
+        ]
+      }
+    },
+    "MULTIPLEX-SYNTHESIS-LIBRARY-ALL-PARTITION-1": {
+      "library": "MULTIPLEX-SYNTHESIS-LIBRARY-ALL-PARTITION-1",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 230,
+      "n_gnps2_matched_spectra": 5041,
+      "R_repro_stereo": {
+        "count": 173,
+        "total": 230,
+        "rate": 0.752174,
+        "ci95_wilson": [
+          0.692539,
+          0.803524
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 107,
+        "total": 230,
+        "rate": 0.465217,
+        "ci95_wilson": [
+          0.401856,
+          0.529721
+        ]
+      },
+      "R_repro_name": {
+        "count": 0,
+        "total": 230,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.016428
+        ]
+      },
+      "R_repro_full": {
+        "count": 0,
+        "total": 230,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.016428
+        ]
+      }
+    },
+    "MULTIPLEX-SYNTHESIS-LIBRARY-FILTERED-PARTITION-1": {
+      "library": "MULTIPLEX-SYNTHESIS-LIBRARY-FILTERED-PARTITION-1",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 230,
+      "n_gnps2_matched_spectra": 9252,
+      "R_repro_stereo": {
+        "count": 161,
+        "total": 230,
+        "rate": 0.7,
+        "ci95_wilson": [
+          0.637888,
+          0.755541
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 96,
+        "total": 230,
+        "rate": 0.417391,
+        "ci95_wilson": [
+          0.355529,
+          0.481967
+        ]
+      },
+      "R_repro_name": {
+        "count": 0,
+        "total": 230,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.016428
+        ]
+      },
+      "R_repro_full": {
+        "count": 0,
+        "total": 230,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.016428
+        ]
+      }
+    },
+    "MULTIPLEX-SYNTHESIS-LIBRARY-FILTERED-PARTITION-3": {
+      "library": "MULTIPLEX-SYNTHESIS-LIBRARY-FILTERED-PARTITION-3",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 196,
+      "n_gnps2_matched_spectra": 6728,
+      "R_repro_stereo": {
+        "count": 174,
+        "total": 196,
+        "rate": 0.887755,
+        "ci95_wilson": [
+          0.835905,
+          0.924697
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 95,
+        "total": 196,
+        "rate": 0.484694,
+        "ci95_wilson": [
+          0.415697,
+          0.554279
+        ]
+      },
+      "R_repro_name": {
+        "count": 0,
+        "total": 196,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.019223
+        ]
+      },
+      "R_repro_full": {
+        "count": 0,
+        "total": 196,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.019223
+        ]
+      }
+    },
+    "MULTIPLEX-SYNTHESIS-LIBRARY-ALL-PARTITION-5": {
+      "library": "MULTIPLEX-SYNTHESIS-LIBRARY-ALL-PARTITION-5",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 190,
+      "n_gnps2_matched_spectra": 4569,
+      "R_repro_stereo": {
+        "count": 168,
+        "total": 190,
+        "rate": 0.884211,
+        "ci95_wilson": [
+          0.830913,
+          0.922279
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 95,
+        "total": 190,
+        "rate": 0.5,
+        "ci95_wilson": [
+          0.429613,
+          0.570387
+        ]
+      },
+      "R_repro_name": {
+        "count": 0,
+        "total": 190,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.019818
+        ]
+      },
+      "R_repro_full": {
+        "count": 0,
+        "total": 190,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.019818
+        ]
+      }
+    },
+    "SUMNER": {
+      "library": "SUMNER",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 190,
+      "n_gnps2_matched_spectra": 484,
+      "R_repro_stereo": {
+        "count": 175,
+        "total": 190,
+        "rate": 0.921053,
+        "ci95_wilson": [
+          0.873841,
+          0.951576
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 120,
+        "total": 190,
+        "rate": 0.631579,
+        "ci95_wilson": [
+          0.561015,
+          0.696928
+        ]
+      },
+      "R_repro_name": {
+        "count": 109,
+        "total": 190,
+        "rate": 0.573684,
+        "ci95_wilson": [
+          0.50259,
+          0.641858
+        ]
+      },
+      "R_repro_full": {
+        "count": 108,
+        "total": 190,
+        "rate": 0.568421,
+        "ci95_wilson": [
+          0.497327,
+          0.636804
+        ]
+      }
+    },
+    "MULTIPLEX-SYNTHESIS-LIBRARY-ALL-PARTITION-4": {
+      "library": "MULTIPLEX-SYNTHESIS-LIBRARY-ALL-PARTITION-4",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 181,
+      "n_gnps2_matched_spectra": 4523,
+      "R_repro_stereo": {
+        "count": 158,
+        "total": 181,
+        "rate": 0.872928,
+        "ci95_wilson": [
+          0.816543,
+          0.913813
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 88,
+        "total": 181,
+        "rate": 0.486188,
+        "ci95_wilson": [
+          0.414421,
+          0.558529
+        ]
+      },
+      "R_repro_name": {
+        "count": 0,
+        "total": 181,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.020782
+        ]
+      },
+      "R_repro_full": {
+        "count": 0,
+        "total": 181,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.020782
+        ]
+      }
+    },
+    "GNPS-NUTRI-METAB-FEM-POS": {
+      "library": "GNPS-NUTRI-METAB-FEM-POS",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 180,
+      "n_gnps2_matched_spectra": 1732,
+      "R_repro_stereo": {
+        "count": 164,
+        "total": 180,
+        "rate": 0.911111,
+        "ci95_wilson": [
+          0.860496,
+          0.944545
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 100,
+        "total": 180,
+        "rate": 0.555556,
+        "ci95_wilson": [
+          0.482556,
+          0.626233
+        ]
+      },
+      "R_repro_name": {
+        "count": 102,
+        "total": 180,
+        "rate": 0.566667,
+        "ci95_wilson": [
+          0.493629,
+          0.636918
+        ]
+      },
+      "R_repro_full": {
+        "count": 96,
+        "total": 180,
+        "rate": 0.533333,
+        "ci95_wilson": [
+          0.460518,
+          0.604756
+        ]
+      }
+    },
+    "GNPS-NIH-NATURALPRODUCTSLIBRARY_ROUND2_NEGATIVE": {
+      "library": "GNPS-NIH-NATURALPRODUCTSLIBRARY_ROUND2_NEGATIVE",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 158,
+      "n_gnps2_matched_spectra": 218,
+      "R_repro_stereo": {
+        "count": 75,
+        "total": 158,
+        "rate": 0.474684,
+        "ci95_wilson": [
+          0.398349,
+          0.55222
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 17,
+        "total": 158,
+        "rate": 0.107595,
+        "ci95_wilson": [
+          0.068269,
+          0.165549
+        ]
+      },
+      "R_repro_name": {
+        "count": 46,
+        "total": 158,
+        "rate": 0.291139,
+        "ci95_wilson": [
+          0.225932,
+          0.366262
+        ]
+      },
+      "R_repro_full": {
+        "count": 36,
+        "total": 158,
+        "rate": 0.227848,
+        "ci95_wilson": [
+          0.169364,
+          0.299251
+        ]
+      }
+    },
+    "CMMC-FOOD-BIOMARKERS": {
+      "library": "CMMC-FOOD-BIOMARKERS",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 154,
+      "n_gnps2_matched_spectra": 580,
+      "R_repro_stereo": {
+        "count": 140,
+        "total": 154,
+        "rate": 0.909091,
+        "ci95_wilson": [
+          0.853195,
+          0.945075
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 74,
+        "total": 154,
+        "rate": 0.480519,
+        "ci95_wilson": [
+          0.403049,
+          0.558938
+        ]
+      },
+      "R_repro_name": {
+        "count": 0,
+        "total": 154,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.024337
+        ]
+      },
+      "R_repro_full": {
+        "count": 0,
+        "total": 154,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.024337
+        ]
+      }
+    },
+    "GNPS-COLLECTIONS-PESTICIDES-POSITIVE": {
+      "library": "GNPS-COLLECTIONS-PESTICIDES-POSITIVE",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 151,
+      "n_gnps2_matched_spectra": 570,
+      "R_repro_stereo": {
+        "count": 141,
+        "total": 151,
+        "rate": 0.933775,
+        "ci95_wilson": [
+          0.882393,
+          0.963633
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 122,
+        "total": 151,
+        "rate": 0.807947,
+        "ci95_wilson": [
+          0.737794,
+          0.862821
+        ]
+      },
+      "R_repro_name": {
+        "count": 85,
+        "total": 151,
+        "rate": 0.562914,
+        "ci95_wilson": [
+          0.483209,
+          0.639497
+        ]
+      },
+      "R_repro_full": {
+        "count": 83,
+        "total": 151,
+        "rate": 0.549669,
+        "ci95_wilson": [
+          0.470062,
+          0.626811
+        ]
+      }
+    },
+    "GNPS-NIH-CLINICALCOLLECTION2": {
+      "library": "GNPS-NIH-CLINICALCOLLECTION2",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 146,
+      "n_gnps2_matched_spectra": 164,
+      "R_repro_stereo": {
+        "count": 134,
+        "total": 146,
+        "rate": 0.917808,
+        "ci95_wilson": [
+          0.861835,
+          0.952359
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 99,
+        "total": 146,
+        "rate": 0.678082,
+        "ci95_wilson": [
+          0.59857,
+          0.748464
+        ]
+      },
+      "R_repro_name": {
+        "count": 100,
+        "total": 146,
+        "rate": 0.684932,
+        "ci95_wilson": [
+          0.605659,
+          0.754722
+        ]
+      },
+      "R_repro_full": {
+        "count": 96,
+        "total": 146,
+        "rate": 0.657534,
+        "ci95_wilson": [
+          0.577408,
+          0.729583
+        ]
+      }
+    },
+    "GNPS-NUTRI-METAB-FEM-NEG": {
+      "library": "GNPS-NUTRI-METAB-FEM-NEG",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 135,
+      "n_gnps2_matched_spectra": 1513,
+      "R_repro_stereo": {
+        "count": 126,
+        "total": 135,
+        "rate": 0.933333,
+        "ci95_wilson": [
+          0.878155,
+          0.964533
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 76,
+        "total": 135,
+        "rate": 0.562963,
+        "ci95_wilson": [
+          0.478696,
+          0.643746
+        ]
+      },
+      "R_repro_name": {
+        "count": 90,
+        "total": 135,
+        "rate": 0.666667,
+        "ci95_wilson": [
+          0.583508,
+          0.740603
+        ]
+      },
+      "R_repro_full": {
+        "count": 87,
+        "total": 135,
+        "rate": 0.644444,
+        "ci95_wilson": [
+          0.560725,
+          0.720171
+        ]
+      }
+    },
+    "WINE-DB-ORBITRAP": {
+      "library": "WINE-DB-ORBITRAP",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 120,
+      "n_gnps2_matched_spectra": 218,
+      "R_repro_stereo": {
+        "count": 110,
+        "total": 120,
+        "rate": 0.916667,
+        "ci95_wilson": [
+          0.853378,
+          0.954106
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 41,
+        "total": 120,
+        "rate": 0.341667,
+        "ci95_wilson": [
+          0.262904,
+          0.430252
+        ]
+      },
+      "R_repro_name": {
+        "count": 91,
+        "total": 120,
+        "rate": 0.758333,
+        "ci95_wilson": [
+          0.674499,
+          0.826142
+        ]
+      },
+      "R_repro_full": {
+        "count": 89,
+        "total": 120,
+        "rate": 0.741667,
+        "ci95_wilson": [
+          0.656715,
+          0.811626
+        ]
+      }
+    },
+    "WINE-DB-QTOF": {
+      "library": "WINE-DB-QTOF",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 117,
+      "n_gnps2_matched_spectra": 723,
+      "R_repro_stereo": {
+        "count": 107,
+        "total": 117,
+        "rate": 0.91453,
+        "ci95_wilson": [
+          0.849792,
+          0.952913
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 40,
+        "total": 117,
+        "rate": 0.34188,
+        "ci95_wilson": [
+          0.262185,
+          0.431629
+        ]
+      },
+      "R_repro_name": {
+        "count": 86,
+        "total": 117,
+        "rate": 0.735043,
+        "ci95_wilson": [
+          0.648533,
+          0.806608
+        ]
+      },
+      "R_repro_full": {
+        "count": 84,
+        "total": 117,
+        "rate": 0.717949,
+        "ci95_wilson": [
+          0.630489,
+          0.791551
+        ]
+      }
+    },
+    "GNPS-SAM-SIK-KANG-LEGACY-LIBRARY": {
+      "library": "GNPS-SAM-SIK-KANG-LEGACY-LIBRARY",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 104,
+      "n_gnps2_matched_spectra": 161,
+      "R_repro_stereo": {
+        "count": 81,
+        "total": 104,
+        "rate": 0.778846,
+        "ci95_wilson": [
+          0.689956,
+          0.847871
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 48,
+        "total": 104,
+        "rate": 0.461538,
+        "ci95_wilson": [
+          0.36881,
+          0.557007
+        ]
+      },
+      "R_repro_name": {
+        "count": 79,
+        "total": 104,
+        "rate": 0.759615,
+        "ci95_wilson": [
+          0.669189,
+          0.831546
+        ]
+      },
+      "R_repro_full": {
+        "count": 66,
+        "total": 104,
+        "rate": 0.634615,
+        "ci95_wilson": [
+          0.53881,
+          0.72083
+        ]
+      }
+    },
+    "GNPS-LIPID-MAPS-STANDARDS-SPECTRA-DB": {
+      "library": "GNPS-LIPID-MAPS-STANDARDS-SPECTRA-DB",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 102,
+      "n_gnps2_matched_spectra": 625,
+      "R_repro_stereo": {
+        "count": 78,
+        "total": 102,
+        "rate": 0.764706,
+        "ci95_wilson": [
+          0.673718,
+          0.836479
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 33,
+        "total": 102,
+        "rate": 0.323529,
+        "ci95_wilson": [
+          0.240579,
+          0.41929
+        ]
+      },
+      "R_repro_name": {
+        "count": 26,
+        "total": 102,
+        "rate": 0.254902,
+        "ci95_wilson": [
+          0.180297,
+          0.347299
+        ]
+      },
+      "R_repro_full": {
+        "count": 23,
+        "total": 102,
+        "rate": 0.22549,
+        "ci95_wilson": [
+          0.155217,
+          0.31569
+        ]
+      }
+    },
+    "NEO-MSMS": {
+      "library": "NEO-MSMS",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 95,
+      "n_gnps2_matched_spectra": 191,
+      "R_repro_stereo": {
+        "count": 58,
+        "total": 95,
+        "rate": 0.610526,
+        "ci95_wilson": [
+          0.510002,
+          0.702459
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 34,
+        "total": 95,
+        "rate": 0.357895,
+        "ci95_wilson": [
+          0.26875,
+          0.458085
+        ]
+      },
+      "R_repro_name": {
+        "count": 23,
+        "total": 95,
+        "rate": 0.242105,
+        "ci95_wilson": [
+          0.167088,
+          0.337168
+        ]
+      },
+      "R_repro_full": {
+        "count": 16,
+        "total": 95,
+        "rate": 0.168421,
+        "ci95_wilson": [
+          0.106413,
+          0.256203
+        ]
+      }
+    },
+    "GNPS-NIH-NATURALPRODUCTSLIBRARY": {
+      "library": "GNPS-NIH-NATURALPRODUCTSLIBRARY",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 93,
+      "n_gnps2_matched_spectra": 96,
+      "R_repro_stereo": {
+        "count": 85,
+        "total": 93,
+        "rate": 0.913978,
+        "ci95_wilson": [
+          0.839347,
+          0.955767
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 59,
+        "total": 93,
+        "rate": 0.634409,
+        "ci95_wilson": [
+          0.533011,
+          0.725143
+        ]
+      },
+      "R_repro_name": {
+        "count": 49,
+        "total": 93,
+        "rate": 0.526882,
+        "ci95_wilson": [
+          0.42637,
+          0.625261
+        ]
+      },
+      "R_repro_full": {
+        "count": 48,
+        "total": 93,
+        "rate": 0.516129,
+        "ci95_wilson": [
+          0.415955,
+          0.615023
+        ]
+      }
+    },
+    "ECRFS_DB": {
+      "library": "ECRFS_DB",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 77,
+      "n_gnps2_matched_spectra": 79,
+      "R_repro_stereo": {
+        "count": 77,
+        "total": 77,
+        "rate": 1.0,
+        "ci95_wilson": [
+          0.952482,
+          1.0
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 68,
+        "total": 77,
+        "rate": 0.883117,
+        "ci95_wilson": [
+          0.792549,
+          0.937274
+        ]
+      },
+      "R_repro_name": {
+        "count": 43,
+        "total": 77,
+        "rate": 0.558442,
+        "ci95_wilson": [
+          0.447382,
+          0.663947
+        ]
+      },
+      "R_repro_full": {
+        "count": 43,
+        "total": 77,
+        "rate": 0.558442,
+        "ci95_wilson": [
+          0.447382,
+          0.663947
+        ]
+      }
+    },
+    "MULTIPLEX-SYNTHESIS-LIBRARY-ALL-PARTITION-6": {
+      "library": "MULTIPLEX-SYNTHESIS-LIBRARY-ALL-PARTITION-6",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 65,
+      "n_gnps2_matched_spectra": 232,
+      "R_repro_stereo": {
+        "count": 57,
+        "total": 65,
+        "rate": 0.876923,
+        "ci95_wilson": [
+          0.775485,
+          0.936295
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 34,
+        "total": 65,
+        "rate": 0.523077,
+        "ci95_wilson": [
+          0.403796,
+          0.639782
+        ]
+      },
+      "R_repro_name": {
+        "count": 0,
+        "total": 65,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.055802
+        ]
+      },
+      "R_repro_full": {
+        "count": 0,
+        "total": 65,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.055802
+        ]
+      }
+    },
+    "PHENOLICSDB": {
+      "library": "PHENOLICSDB",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 58,
+      "n_gnps2_matched_spectra": 269,
+      "R_repro_stereo": {
+        "count": 57,
+        "total": 58,
+        "rate": 0.982759,
+        "ci95_wilson": [
+          0.908591,
+          0.99695
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 25,
+        "total": 58,
+        "rate": 0.431034,
+        "ci95_wilson": [
+          0.311818,
+          0.558819
+        ]
+      },
+      "R_repro_name": {
+        "count": 35,
+        "total": 58,
+        "rate": 0.603448,
+        "ci95_wilson": [
+          0.474932,
+          0.719112
+        ]
+      },
+      "R_repro_full": {
+        "count": 35,
+        "total": 58,
+        "rate": 0.603448,
+        "ci95_wilson": [
+          0.474932,
+          0.719112
+        ]
+      }
+    },
+    "CEMBIO_OXYLIPINS": {
+      "library": "CEMBIO_OXYLIPINS",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 49,
+      "n_gnps2_matched_spectra": 50,
+      "R_repro_stereo": {
+        "count": 36,
+        "total": 49,
+        "rate": 0.734694,
+        "ci95_wilson": [
+          0.597377,
+          0.837887
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 19,
+        "total": 49,
+        "rate": 0.387755,
+        "ci95_wilson": [
+          0.26429,
+          0.52754
+        ]
+      },
+      "R_repro_name": {
+        "count": 19,
+        "total": 49,
+        "rate": 0.387755,
+        "ci95_wilson": [
+          0.26429,
+          0.52754
+        ]
+      },
+      "R_repro_full": {
+        "count": 15,
+        "total": 49,
+        "rate": 0.306122,
+        "ci95_wilson": [
+          0.195155,
+          0.445279
+        ]
+      }
+    },
+    "MULTIPLEX-SYNTHESIS-LIBRARY-FILTERED-PARTITION-4": {
+      "library": "MULTIPLEX-SYNTHESIS-LIBRARY-FILTERED-PARTITION-4",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 48,
+      "n_gnps2_matched_spectra": 239,
+      "R_repro_stereo": {
+        "count": 42,
+        "total": 48,
+        "rate": 0.875,
+        "ci95_wilson": [
+          0.752995,
+          0.941429
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 25,
+        "total": 48,
+        "rate": 0.520833,
+        "ci95_wilson": [
+          0.383292,
+          0.655287
+        ]
+      },
+      "R_repro_name": {
+        "count": 0,
+        "total": 48,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.0741
+        ]
+      },
+      "R_repro_full": {
+        "count": 0,
+        "total": 48,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.0741
+        ]
+      }
+    },
+    "BILELIB19": {
+      "library": "BILELIB19",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 47,
+      "n_gnps2_matched_spectra": 702,
+      "R_repro_stereo": {
+        "count": 33,
+        "total": 47,
+        "rate": 0.702128,
+        "ci95_wilson": [
+          0.560223,
+          0.813487
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 10,
+        "total": 47,
+        "rate": 0.212766,
+        "ci95_wilson": [
+          0.119897,
+          0.34904
+        ]
+      },
+      "R_repro_name": {
+        "count": 11,
+        "total": 47,
+        "rate": 0.234043,
+        "ci95_wilson": [
+          0.136033,
+          0.372243
+        ]
+      },
+      "R_repro_full": {
+        "count": 9,
+        "total": 47,
+        "rate": 0.191489,
+        "ci95_wilson": [
+          0.104159,
+          0.32544
+        ]
+      }
+    },
+    "TUEBINGEN-NATURAL-PRODUCT-COLLECTION": {
+      "library": "TUEBINGEN-NATURAL-PRODUCT-COLLECTION",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 47,
+      "n_gnps2_matched_spectra": 122,
+      "R_repro_stereo": {
+        "count": 38,
+        "total": 47,
+        "rate": 0.808511,
+        "ci95_wilson": [
+          0.67456,
+          0.895841
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 23,
+        "total": 47,
+        "rate": 0.489362,
+        "ci95_wilson": [
+          0.352756,
+          0.627575
+        ]
+      },
+      "R_repro_name": {
+        "count": 23,
+        "total": 47,
+        "rate": 0.489362,
+        "ci95_wilson": [
+          0.352756,
+          0.627575
+        ]
+      },
+      "R_repro_full": {
+        "count": 18,
+        "total": 47,
+        "rate": 0.382979,
+        "ci95_wilson": [
+          0.257907,
+          0.525734
+        ]
+      }
+    },
+    "MIADB": {
+      "library": "MIADB",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 43,
+      "n_gnps2_matched_spectra": 69,
+      "R_repro_stereo": {
+        "count": 19,
+        "total": 43,
+        "rate": 0.44186,
+        "ci95_wilson": [
+          0.304333,
+          0.588924
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 4,
+        "total": 43,
+        "rate": 0.093023,
+        "ci95_wilson": [
+          0.036772,
+          0.216027
+        ]
+      },
+      "R_repro_name": {
+        "count": 34,
+        "total": 43,
+        "rate": 0.790698,
+        "ci95_wilson": [
+          0.647944,
+          0.885772
+        ]
+      },
+      "R_repro_full": {
+        "count": 16,
+        "total": 43,
+        "rate": 0.372093,
+        "ci95_wilson": [
+          0.243763,
+          0.521402
+        ]
+      }
+    },
+    "GNPS-COLLECTIONS-PESTICIDES-NEGATIVE": {
+      "library": "GNPS-COLLECTIONS-PESTICIDES-NEGATIVE",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 38,
+      "n_gnps2_matched_spectra": 63,
+      "R_repro_stereo": {
+        "count": 35,
+        "total": 38,
+        "rate": 0.921053,
+        "ci95_wilson": [
+          0.792006,
+          0.972785
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 33,
+        "total": 38,
+        "rate": 0.868421,
+        "ci95_wilson": [
+          0.726731,
+          0.942461
+        ]
+      },
+      "R_repro_name": {
+        "count": 19,
+        "total": 38,
+        "rate": 0.5,
+        "ci95_wilson": [
+          0.348499,
+          0.651501
+        ]
+      },
+      "R_repro_full": {
+        "count": 19,
+        "total": 38,
+        "rate": 0.5,
+        "ci95_wilson": [
+          0.348499,
+          0.651501
+        ]
+      }
+    },
+    "GNPS-IIMN-PROPOGATED": {
+      "library": "GNPS-IIMN-PROPOGATED",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 36,
+      "n_gnps2_matched_spectra": 125,
+      "R_repro_stereo": {
+        "count": 28,
+        "total": 36,
+        "rate": 0.777778,
+        "ci95_wilson": [
+          0.619153,
+          0.882837
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 18,
+        "total": 36,
+        "rate": 0.5,
+        "ci95_wilson": [
+          0.344743,
+          0.655257
+        ]
+      },
+      "R_repro_name": {
+        "count": 10,
+        "total": 36,
+        "rate": 0.277778,
+        "ci95_wilson": [
+          0.158483,
+          0.439925
+        ]
+      },
+      "R_repro_full": {
+        "count": 8,
+        "total": 36,
+        "rate": 0.222222,
+        "ci95_wilson": [
+          0.117163,
+          0.380847
+        ]
+      }
+    },
+    "IQAMDB": {
+      "library": "IQAMDB",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 36,
+      "n_gnps2_matched_spectra": 40,
+      "R_repro_stereo": {
+        "count": 17,
+        "total": 36,
+        "rate": 0.472222,
+        "ci95_wilson": [
+          0.31986,
+          0.629941
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 11,
+        "total": 36,
+        "rate": 0.305556,
+        "ci95_wilson": [
+          0.180045,
+          0.468563
+        ]
+      },
+      "R_repro_name": {
+        "count": 21,
+        "total": 36,
+        "rate": 0.583333,
+        "ci95_wilson": [
+          0.422003,
+          0.728594
+        ]
+      },
+      "R_repro_full": {
+        "count": 11,
+        "total": 36,
+        "rate": 0.305556,
+        "ci95_wilson": [
+          0.180045,
+          0.468563
+        ]
+      }
+    },
+    "HCE-CELL-LYSATE-LIPIDS": {
+      "library": "HCE-CELL-LYSATE-LIPIDS",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 32,
+      "n_gnps2_matched_spectra": 32,
+      "R_repro_stereo": {
+        "count": 9,
+        "total": 32,
+        "rate": 0.28125,
+        "ci95_wilson": [
+          0.155646,
+          0.453745
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 5,
+        "total": 32,
+        "rate": 0.15625,
+        "ci95_wilson": [
+          0.068644,
+          0.317541
+        ]
+      },
+      "R_repro_name": {
+        "count": 4,
+        "total": 32,
+        "rate": 0.125,
+        "ci95_wilson": [
+          0.049701,
+          0.280683
+        ]
+      },
+      "R_repro_full": {
+        "count": 4,
+        "total": 32,
+        "rate": 0.125,
+        "ci95_wilson": [
+          0.049701,
+          0.280683
+        ]
+      }
+    },
+    "PYRROLIZIDINE-ALKALOID-SPECTRAL-LIBRARY": {
+      "library": "PYRROLIZIDINE-ALKALOID-SPECTRAL-LIBRARY",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 31,
+      "n_gnps2_matched_spectra": 83,
+      "R_repro_stereo": {
+        "count": 5,
+        "total": 31,
+        "rate": 0.16129,
+        "ci95_wilson": [
+          0.070926,
+          0.326344
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 2,
+        "total": 31,
+        "rate": 0.064516,
+        "ci95_wilson": [
+          0.017875,
+          0.207186
+        ]
+      },
+      "R_repro_name": {
+        "count": 12,
+        "total": 31,
+        "rate": 0.387097,
+        "ci95_wilson": [
+          0.237331,
+          0.561759
+        ]
+      },
+      "R_repro_full": {
+        "count": 2,
+        "total": 31,
+        "rate": 0.064516,
+        "ci95_wilson": [
+          0.017875,
+          0.207186
+        ]
+      }
+    },
+    "ZENOTOF-STEROID-LIBRARY": {
+      "library": "ZENOTOF-STEROID-LIBRARY",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 31,
+      "n_gnps2_matched_spectra": 721,
+      "R_repro_stereo": {
+        "count": 27,
+        "total": 31,
+        "rate": 0.870968,
+        "ci95_wilson": [
+          0.711476,
+          0.948657
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 4,
+        "total": 31,
+        "rate": 0.129032,
+        "ci95_wilson": [
+          0.051343,
+          0.288524
+        ]
+      },
+      "R_repro_name": {
+        "count": 23,
+        "total": 31,
+        "rate": 0.741935,
+        "ci95_wilson": [
+          0.567539,
+          0.862983
+        ]
+      },
+      "R_repro_full": {
+        "count": 21,
+        "total": 31,
+        "rate": 0.677419,
+        "ci95_wilson": [
+          0.50141,
+          0.814306
+        ]
+      }
+    },
+    "GNPS-IOBA-NHC": {
+      "library": "GNPS-IOBA-NHC",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 30,
+      "n_gnps2_matched_spectra": 38,
+      "R_repro_stereo": {
+        "count": 3,
+        "total": 30,
+        "rate": 0.1,
+        "ci95_wilson": [
+          0.0346,
+          0.256211
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 0,
+        "total": 30,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.113513
+        ]
+      },
+      "R_repro_name": {
+        "count": 0,
+        "total": 30,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.113513
+        ]
+      },
+      "R_repro_full": {
+        "count": 0,
+        "total": 30,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.113513
+        ]
+      }
+    },
+    "LDB_NEGATIVE": {
+      "library": "LDB_NEGATIVE",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 21,
+      "n_gnps2_matched_spectra": 57,
+      "R_repro_stereo": {
+        "count": 20,
+        "total": 21,
+        "rate": 0.952381,
+        "ci95_wilson": [
+          0.773306,
+          0.991544
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 15,
+        "total": 21,
+        "rate": 0.714286,
+        "ci95_wilson": [
+          0.500436,
+          0.861861
+        ]
+      },
+      "R_repro_name": {
+        "count": 11,
+        "total": 21,
+        "rate": 0.52381,
+        "ci95_wilson": [
+          0.323695,
+          0.71656
+        ]
+      },
+      "R_repro_full": {
+        "count": 10,
+        "total": 21,
+        "rate": 0.47619,
+        "ci95_wilson": [
+          0.28344,
+          0.676305
+        ]
+      }
+    },
+    "GNPS-N-ACYL-LIPIDS-MASSQL": {
+      "library": "GNPS-N-ACYL-LIPIDS-MASSQL",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 18,
+      "n_gnps2_matched_spectra": 370,
+      "R_repro_stereo": {
+        "count": 16,
+        "total": 18,
+        "rate": 0.888889,
+        "ci95_wilson": [
+          0.672002,
+          0.96898
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 10,
+        "total": 18,
+        "rate": 0.555556,
+        "ci95_wilson": [
+          0.337164,
+          0.754405
+        ]
+      },
+      "R_repro_name": {
+        "count": 0,
+        "total": 18,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.175879
+        ]
+      },
+      "R_repro_full": {
+        "count": 0,
+        "total": 18,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.175879
+        ]
+      }
+    },
+    "DEREPLICATOR_IDENTIFIED_LIBRARY": {
+      "library": "DEREPLICATOR_IDENTIFIED_LIBRARY",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 16,
+      "n_gnps2_matched_spectra": 16,
+      "R_repro_stereo": {
+        "count": 4,
+        "total": 16,
+        "rate": 0.25,
+        "ci95_wilson": [
+          0.101821,
+          0.494983
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 3,
+        "total": 16,
+        "rate": 0.1875,
+        "ci95_wilson": [
+          0.065916,
+          0.430089
+        ]
+      },
+      "R_repro_name": {
+        "count": 1,
+        "total": 16,
+        "rate": 0.0625,
+        "ci95_wilson": [
+          0.011119,
+          0.283287
+        ]
+      },
+      "R_repro_full": {
+        "count": 1,
+        "total": 16,
+        "rate": 0.0625,
+        "ci95_wilson": [
+          0.011119,
+          0.283287
+        ]
+      }
+    },
+    "ELIXDB-LICHEN-DATABASE": {
+      "library": "ELIXDB-LICHEN-DATABASE",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 16,
+      "n_gnps2_matched_spectra": 16,
+      "R_repro_stereo": {
+        "count": 15,
+        "total": 16,
+        "rate": 0.9375,
+        "ci95_wilson": [
+          0.716713,
+          0.988881
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 12,
+        "total": 16,
+        "rate": 0.75,
+        "ci95_wilson": [
+          0.505017,
+          0.898179
+        ]
+      },
+      "R_repro_name": {
+        "count": 8,
+        "total": 16,
+        "rate": 0.5,
+        "ci95_wilson": [
+          0.279996,
+          0.720004
+        ]
+      },
+      "R_repro_full": {
+        "count": 8,
+        "total": 16,
+        "rate": 0.5,
+        "ci95_wilson": [
+          0.279996,
+          0.720004
+        ]
+      }
+    },
+    "USER-CONTRIBUTED-GNPS2": {
+      "library": "USER-CONTRIBUTED-GNPS2",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 16,
+      "n_gnps2_matched_spectra": 23,
+      "R_repro_stereo": {
+        "count": 11,
+        "total": 16,
+        "rate": 0.6875,
+        "ci95_wilson": [
+          0.444044,
+          0.858354
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 11,
+        "total": 16,
+        "rate": 0.6875,
+        "ci95_wilson": [
+          0.444044,
+          0.858354
+        ]
+      },
+      "R_repro_name": {
+        "count": 6,
+        "total": 16,
+        "rate": 0.375,
+        "ci95_wilson": [
+          0.184812,
+          0.61359
+        ]
+      },
+      "R_repro_full": {
+        "count": 5,
+        "total": 16,
+        "rate": 0.3125,
+        "ci95_wilson": [
+          0.141646,
+          0.555956
+        ]
+      }
+    },
+    "LDB_POSITIVE": {
+      "library": "LDB_POSITIVE",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 15,
+      "n_gnps2_matched_spectra": 34,
+      "R_repro_stereo": {
+        "count": 15,
+        "total": 15,
+        "rate": 1.0,
+        "ci95_wilson": [
+          0.796117,
+          1.0
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 13,
+        "total": 15,
+        "rate": 0.866667,
+        "ci95_wilson": [
+          0.62118,
+          0.962639
+        ]
+      },
+      "R_repro_name": {
+        "count": 6,
+        "total": 15,
+        "rate": 0.4,
+        "ci95_wilson": [
+          0.198245,
+          0.642532
+        ]
+      },
+      "R_repro_full": {
+        "count": 6,
+        "total": 15,
+        "rate": 0.4,
+        "ci95_wilson": [
+          0.198245,
+          0.642532
+        ]
+      }
+    },
+    "MMV_POSITIVE": {
+      "library": "MMV_POSITIVE",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 15,
+      "n_gnps2_matched_spectra": 15,
+      "R_repro_stereo": {
+        "count": 10,
+        "total": 15,
+        "rate": 0.666667,
+        "ci95_wilson": [
+          0.417135,
+          0.848237
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 8,
+        "total": 15,
+        "rate": 0.533333,
+        "ci95_wilson": [
+          0.30117,
+          0.751905
+        ]
+      },
+      "R_repro_name": {
+        "count": 6,
+        "total": 15,
+        "rate": 0.4,
+        "ci95_wilson": [
+          0.198245,
+          0.642532
+        ]
+      },
+      "R_repro_full": {
+        "count": 5,
+        "total": 15,
+        "rate": 0.333333,
+        "ci95_wilson": [
+          0.151763,
+          0.582865
+        ]
+      }
+    },
+    "GNPS-COLLECTIONS-MISC": {
+      "library": "GNPS-COLLECTIONS-MISC",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 14,
+      "n_gnps2_matched_spectra": 16,
+      "R_repro_stereo": {
+        "count": 9,
+        "total": 14,
+        "rate": 0.642857,
+        "ci95_wilson": [
+          0.387644,
+          0.836553
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 7,
+        "total": 14,
+        "rate": 0.5,
+        "ci95_wilson": [
+          0.267992,
+          0.732008
+        ]
+      },
+      "R_repro_name": {
+        "count": 5,
+        "total": 14,
+        "rate": 0.357143,
+        "ci95_wilson": [
+          0.163447,
+          0.612356
+        ]
+      },
+      "R_repro_full": {
+        "count": 3,
+        "total": 14,
+        "rate": 0.214286,
+        "ci95_wilson": [
+          0.075714,
+          0.475892
+        ]
+      }
+    },
+    "UM-NPDC": {
+      "library": "UM-NPDC",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 14,
+      "n_gnps2_matched_spectra": 42,
+      "R_repro_stereo": {
+        "count": 8,
+        "total": 14,
+        "rate": 0.571429,
+        "ci95_wilson": [
+          0.325906,
+          0.786192
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 1,
+        "total": 14,
+        "rate": 0.071429,
+        "ci95_wilson": [
+          0.012722,
+          0.314687
+        ]
+      },
+      "R_repro_name": {
+        "count": 8,
+        "total": 14,
+        "rate": 0.571429,
+        "ci95_wilson": [
+          0.325906,
+          0.786192
+        ]
+      },
+      "R_repro_full": {
+        "count": 7,
+        "total": 14,
+        "rate": 0.5,
+        "ci95_wilson": [
+          0.267992,
+          0.732008
+        ]
+      }
+    },
+    "GNPS-SYNTHESIS-CARNITINES": {
+      "library": "GNPS-SYNTHESIS-CARNITINES",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 13,
+      "n_gnps2_matched_spectra": 169,
+      "R_repro_stereo": {
+        "count": 12,
+        "total": 13,
+        "rate": 0.923077,
+        "ci95_wilson": [
+          0.66686,
+          0.98629
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 6,
+        "total": 13,
+        "rate": 0.461538,
+        "ci95_wilson": [
+          0.232061,
+          0.708562
+        ]
+      },
+      "R_repro_name": {
+        "count": 0,
+        "total": 13,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.228095
+        ]
+      },
+      "R_repro_full": {
+        "count": 0,
+        "total": 13,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.228095
+        ]
+      }
+    },
+    "AASDB": {
+      "library": "AASDB",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 11,
+      "n_gnps2_matched_spectra": 22,
+      "R_repro_stereo": {
+        "count": 4,
+        "total": 11,
+        "rate": 0.363636,
+        "ci95_wilson": [
+          0.151665,
+          0.646199
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 1,
+        "total": 11,
+        "rate": 0.090909,
+        "ci95_wilson": [
+          0.016232,
+          0.377358
+        ]
+      },
+      "R_repro_name": {
+        "count": 5,
+        "total": 11,
+        "rate": 0.454545,
+        "ci95_wilson": [
+          0.212713,
+          0.719908
+        ]
+      },
+      "R_repro_full": {
+        "count": 2,
+        "total": 11,
+        "rate": 0.181818,
+        "ci95_wilson": [
+          0.051368,
+          0.476981
+        ]
+      }
+    },
+    "GNPS-ION-MOBILITY-LIBRARY-FILTERED": {
+      "library": "GNPS-ION-MOBILITY-LIBRARY-FILTERED",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 11,
+      "n_gnps2_matched_spectra": 19,
+      "R_repro_stereo": {
+        "count": 10,
+        "total": 11,
+        "rate": 0.909091,
+        "ci95_wilson": [
+          0.622642,
+          0.983768
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 6,
+        "total": 11,
+        "rate": 0.545455,
+        "ci95_wilson": [
+          0.280092,
+          0.787287
+        ]
+      },
+      "R_repro_name": {
+        "count": 5,
+        "total": 11,
+        "rate": 0.454545,
+        "ci95_wilson": [
+          0.212713,
+          0.719908
+        ]
+      },
+      "R_repro_full": {
+        "count": 5,
+        "total": 11,
+        "rate": 0.454545,
+        "ci95_wilson": [
+          0.212713,
+          0.719908
+        ]
+      }
+    },
+    "ECG-ACYL-AMIDES-C4-C24-LIBRARY": {
+      "library": "ECG-ACYL-AMIDES-C4-C24-LIBRARY",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 9,
+      "n_gnps2_matched_spectra": 21,
+      "R_repro_stereo": {
+        "count": 5,
+        "total": 9,
+        "rate": 0.555556,
+        "ci95_wilson": [
+          0.266651,
+          0.811221
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 5,
+        "total": 9,
+        "rate": 0.555556,
+        "ci95_wilson": [
+          0.266651,
+          0.811221
+        ]
+      },
+      "R_repro_name": {
+        "count": 0,
+        "total": 9,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.299145
+        ]
+      },
+      "R_repro_full": {
+        "count": 0,
+        "total": 9,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.299145
+        ]
+      }
+    },
+    "GLUCURONIDE-REACTIONS-NEGATIVE": {
+      "library": "GLUCURONIDE-REACTIONS-NEGATIVE",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 9,
+      "n_gnps2_matched_spectra": 12,
+      "R_repro_stereo": {
+        "count": 0,
+        "total": 9,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.299145
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 0,
+        "total": 9,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.299145
+        ]
+      },
+      "R_repro_name": {
+        "count": 0,
+        "total": 9,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.299145
+        ]
+      },
+      "R_repro_full": {
+        "count": 0,
+        "total": 9,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.299145
+        ]
+      }
+    },
+    "GNPS-ALKYLAMINES-LIBRARY": {
+      "library": "GNPS-ALKYLAMINES-LIBRARY",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 9,
+      "n_gnps2_matched_spectra": 18,
+      "R_repro_stereo": {
+        "count": 8,
+        "total": 9,
+        "rate": 0.888889,
+        "ci95_wilson": [
+          0.565,
+          0.980109
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 5,
+        "total": 9,
+        "rate": 0.555556,
+        "ci95_wilson": [
+          0.266651,
+          0.811221
+        ]
+      },
+      "R_repro_name": {
+        "count": 0,
+        "total": 9,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.299145
+        ]
+      },
+      "R_repro_full": {
+        "count": 0,
+        "total": 9,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.299145
+        ]
+      }
+    },
+    "GLUCURONIDE-REACTIONS-POSITIVE": {
+      "library": "GLUCURONIDE-REACTIONS-POSITIVE",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 6,
+      "n_gnps2_matched_spectra": 12,
+      "R_repro_stereo": {
+        "count": 0,
+        "total": 6,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.390334
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 0,
+        "total": 6,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.390334
+        ]
+      },
+      "R_repro_name": {
+        "count": 0,
+        "total": 6,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.390334
+        ]
+      },
+      "R_repro_full": {
+        "count": 0,
+        "total": 6,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.390334
+        ]
+      }
+    },
+    "GNPS-XENORHABDUS-PHOTORHABDUS-COMPOUNDS-LIBRARY": {
+      "library": "GNPS-XENORHABDUS-PHOTORHABDUS-COMPOUNDS-LIBRARY",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 2,
+      "n_gnps2_matched_spectra": 2,
+      "R_repro_stereo": {
+        "count": 1,
+        "total": 2,
+        "rate": 0.5,
+        "ci95_wilson": [
+          0.094531,
+          0.905469
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 1,
+        "total": 2,
+        "rate": 0.5,
+        "ci95_wilson": [
+          0.094531,
+          0.905469
+        ]
+      },
+      "R_repro_name": {
+        "count": 1,
+        "total": 2,
+        "rate": 0.5,
+        "ci95_wilson": [
+          0.094531,
+          0.905469
+        ]
+      },
+      "R_repro_full": {
+        "count": 0,
+        "total": 2,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.65762
+        ]
+      }
+    },
+    "3-HYDROXY-ACYL-AMIDES-LIBRARY": {
+      "library": "3-HYDROXY-ACYL-AMIDES-LIBRARY",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 1,
+      "n_gnps2_matched_spectra": 2,
+      "R_repro_stereo": {
+        "count": 1,
+        "total": 1,
+        "rate": 1.0,
+        "ci95_wilson": [
+          0.206549,
+          1.0
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 0,
+        "total": 1,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.793451
+        ]
+      },
+      "R_repro_name": {
+        "count": 1,
+        "total": 1,
+        "rate": 1.0,
+        "ci95_wilson": [
+          0.206549,
+          1.0
+        ]
+      },
+      "R_repro_full": {
+        "count": 1,
+        "total": 1,
+        "rate": 1.0,
+        "ci95_wilson": [
+          0.206549,
+          1.0
+        ]
+      }
+    },
+    "MMV_NEGATIVE": {
+      "library": "MMV_NEGATIVE",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 1,
+      "n_gnps2_matched_spectra": 1,
+      "R_repro_stereo": {
+        "count": 1,
+        "total": 1,
+        "rate": 1.0,
+        "ci95_wilson": [
+          0.206549,
+          1.0
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 1,
+        "total": 1,
+        "rate": 1.0,
+        "ci95_wilson": [
+          0.206549,
+          1.0
+        ]
+      },
+      "R_repro_name": {
+        "count": 0,
+        "total": 1,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.793451
+        ]
+      },
+      "R_repro_full": {
+        "count": 0,
+        "total": 1,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.793451
+        ]
+      }
+    },
+    "PNNL-LIPIDS-POSITIVE": {
+      "library": "PNNL-LIPIDS-POSITIVE",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 1,
+      "n_gnps2_matched_spectra": 1,
+      "R_repro_stereo": {
+        "count": 1,
+        "total": 1,
+        "rate": 1.0,
+        "ci95_wilson": [
+          0.206549,
+          1.0
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 0,
+        "total": 1,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.793451
+        ]
+      },
+      "R_repro_name": {
+        "count": 0,
+        "total": 1,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.793451
+        ]
+      },
+      "R_repro_full": {
+        "count": 0,
+        "total": 1,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.793451
+        ]
+      }
+    },
+    "XANTHONES-DB": {
+      "library": "XANTHONES-DB",
+      "is_import_library": false,
+      "n_shared_connectivity_keys": 1,
+      "n_gnps2_matched_spectra": 7,
+      "R_repro_stereo": {
+        "count": 1,
+        "total": 1,
+        "rate": 1.0,
+        "ci95_wilson": [
+          0.206549,
+          1.0
+        ]
+      },
+      "R_repro_stereo_exact_set": {
+        "count": 1,
+        "total": 1,
+        "rate": 1.0,
+        "ci95_wilson": [
+          0.206549,
+          1.0
+        ]
+      },
+      "R_repro_name": {
+        "count": 0,
+        "total": 1,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.793451
+        ]
+      },
+      "R_repro_full": {
+        "count": 0,
+        "total": 1,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.793451
+        ]
+      }
+    }
+  }
+}
