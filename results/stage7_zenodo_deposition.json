@@ -27,5 +27,12 @@
     "traceaudit_minimal_report.schema.json"
   ],
   "github_repository": "https://github.com/hyinli/traceaudit",
-  "github_push_status": "pending_credentials"
+  "github_push_status": "pushed",
+  "github_head_commit": "e59b5d1",
+  "github_exclusions": [
+    "data/ (3 GB raw spectral archives)",
+    "results/*.csv (including 113 MB audit table)",
+    "manuscript/ (unpublished drafts; removed from HEAD but still present in earlier commits)",
+    ".github/workflows/tests.yml (PAT lacks workflow scope; retained locally)"
+  ]
 }
